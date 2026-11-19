@@ -1,0 +1,57 @@
+{
+  "per_task": [
+    {
+      "task_group": "pusht",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          131.54390774249916,
+          55.72470309590772
+        ],
+        "max_rewards": [
+          1.0,
+          0.5978632720614446
+        ],
+        "successes": [
+          true,
+          false
+        ],
+        "done_steps": [
+          263,
+          300
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/_official_smoke/videos/pusht_0/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/_official_smoke/videos/pusht_0/eval_episode_1.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    }
+  ],
+  "per_group": {
+    "pusht": {
+      "avg_sum_reward": 93.63430541920344,
+      "avg_max_reward": 0.7989316360307224,
+      "pc_success": 50.0,
+      "n_episodes": 2,
+      "video_paths": [
+        "/mnt/f/vla/outputs/eval/_official_smoke/videos/pusht_0/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/_official_smoke/videos/pusht_0/eval_episode_1.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 93.63430541920344,
+    "avg_max_reward": 0.7989316360307224,
+    "pc_success": 50.0,
+    "n_episodes": 2,
+    "eval_s": 128.93722796440125,
+    "eval_ep_s": 64.4686142206192,
+    "video_paths": [
+      "/mnt/f/vla/outputs/eval/_official_smoke/videos/pusht_0/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/_official_smoke/videos/pusht_0/eval_episode_1.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

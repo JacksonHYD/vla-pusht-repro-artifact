@@ -9,50 +9,67 @@ Configuration, Compute and Sampling in a Robot Learning Benchmark"*.
 
 | Path | Contents |
 |---|---|
-| `paper/` | manuscript source, compiled PDF (10 pages) and figures |
-| `results/eval/` | 65 `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every evaluation reported in the paper |
-| `patches/` | 15 source changes against LeRobot `7e241bd6`, without which the numbers are not reproducible |
+| `paper/` | manuscript source and figures |
+| `results/eval/` | 141 `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every evaluation reported in the paper |
+| `patches/` | four source patches against LeRobot `7e241bd6`, without which the numbers are not reproducible |
 | `scripts/` | training, evaluation and statistics scripts |
 | `训练结果汇总.md` | the consolidated result tables |
 | `噪声地板表.md` | the evaluation noise-floor analysis |
 
 ## Headline numbers
 
-Every cell is averaged over three training seeds (seeds 100k / 300k / 400k), each
-evaluated on 200 episodes under the same protocol.
+Every cell is averaged over **five** training seeds, each evaluated on 200 episodes
+under the same deterministic protocol (300-step horizon, `n_action_steps=8`,
+batch 22 synchronous, fixed evaluation seed).
 
 | Setting | Success (mean ± seed sd) |
 |---|---|
-| Diffusion Policy, library defaults | **37.2 ± 3.7 %** |
-| GroupNorm and random backbone only | **25.3 ± 2.8 %** |
-| + `crop_shape=[84,84]` only | **59.5 ± 5.4 %** |
-| + GroupNorm and random backbone | **63.2 ± 6.5 %** |
-| published reference (500 episodes) | 65.4 % |
+| Diffusion Policy, library defaults | **33.8 ± 5.8 %** |
+| GroupNorm and random backbone only | **24.8 ± 2.3 %** |
+| `crop_shape=[84,84]` only | **58.0 ± 5.3 %** |
+| GroupNorm, random backbone and crop (published recipe) | **65.2 ± 6.3 %** |
+| published reference, re-measured (200 episodes) | 64.5 % |
+| published reference (500 episodes, as published) | 65.4 % |
 
-Seed-to-seed spread is 2.8–6.5 pp per cell (pooled 4.8 pp), comparable to the
-3.1–3.5 pp binomial standard error of a 200-episode evaluation and an order of
-magnitude below the effects. The two configuration fields are not independent:
-`crop_shape` is worth 22.3 pp without GroupNorm and 37.8 pp with it, while
-GroupNorm with a random backbone costs 11.8 pp alone and gains 3.7 pp once
-cropping is on (interaction +15.5 pp, 2.8 seed standard errors).
+Seed-to-seed spread is 2.3–6.3 pp per cell (pooled 5.2 pp), comparable to the
+3.1–3.5 pp binomial standard error of a 200-episode evaluation and well below the
+effects. The two fields are not independent: `crop_shape` is worth 24.2 pp without
+GroupNorm and 40.4 pp with it, while GroupNorm with a random backbone costs 9.0 pp
+alone and gains 7.2 pp once cropping is on (interaction +16.2 pp, 95 % interval
+[+7.9, +24.3]).
 
-Reproduce with `train_seed_block.sh` (12 runs, 120k steps each) and
-`eval_seed_block.sh` (200 episodes per checkpoint).
+### Crop size: a plateau, not a magic number
 
-## Citation
+200 paired episodes per point, one training seed each:
 
-```bibtex
-@software{huang_pusht_repro_2026,
-  author    = {Huang, Yandong},
-  title     = {PushT reproduction artifact: configuration, compute and sampling
-               in a robot learning benchmark},
-  year      = {2026},
-  publisher = {Zenodo},
-  version   = {v1.0.0},
-  doi       = {10.5281/zenodo.24034427},
-  url       = {https://doi.org/10.5281/zenodo.24034427}
-}
-```
+| `crop_shape` | 64 | 72 | 84 | 96 |
+|---|---|---|---|---|
+| Success | 51.5 % | 58.0 % | 58.5 % | 35.0 % |
+
+On a 96-pixel frame a crop of 96 is the identity transform, and that arm is
+statistically indistinguishable from no crop at all (33.0 %, exact McNemar
+`p = 0.73`). Crop 84 against crop 96 is decisive (76 vs 29 discordant,
+`p = 5e-6`).
+
+### Training budget matters only below the operating point
+
+Full-recipe policy, 200 paired episodes per checkpoint, one seed:
+
+| steps | 40k | 80k | 120k | 160k | 200k |
+|---|---|---|---|---|---|
+| Success | 39.0 % | 52.5 % | 63.5 % | 57.0 % | 61.0 % |
+| `p` vs 120k | 1.2e-7 | 0.025 | — | 0.21 | 0.67 |
+
+## Hardware
+
+Thirteen of the twenty training runs used a single RTX 4060 Laptop (8 GiB); seven
+used an NVIDIA A10 (24 GiB). The two machines are not a confound: the `crop=84`
+checkpoint retrained on the A10 scores 58.5 % against 55.0 % for the same
+configuration and seed on the 4060 (43 vs 50 discordant, exact McNemar `p = 0.53`).
+
+One Diffusion Policy cell takes ~7.3 h on the 4060 (120k steps, batch 64) and
+~4 h on the A10 with two jobs sharing the card; 200 evaluation episodes take
+~16 min on the 4060.
 
 ## Reproducing
 
@@ -66,21 +83,23 @@ pip install -e .
 Then, from the root of this artifact:
 
 ```bash
-# train one cell of the 2x2 (~7.3 h on one RTX 4060 Laptop)
+# the 2x2 (five seeds per cell, one script call per cell)
 bash scripts/train_ablation_2x2.sh
 
-# evaluate every cell at 200 episodes (~80 min)
+# 200-episode evaluation of every cell (~80 min per cell on a 4060)
 bash scripts/eval_2x2_200ep.sh
+
+# the crop-size sweep (64/72/84/96)
+bash scripts/train_dose.sh
+bash scripts/eval_dose_200ep.sh
 ```
+
+`scripts/seeds_summary.py` reads `outputs/eval/*/eval_info.json` and prints the
+2x2 with seed means, standard deviations, main effects and the seed-bootstrap
+interval for the interaction.
 
 Every evaluation writes `outputs/eval/<tag>/eval_info.json`; `scripts/eval_stat.py`
 prints a one-line summary for a given run.
-
-## Hardware
-
-A single consumer GPU (RTX 4060 Laptop, 8 GiB) was used for every experiment in
-the paper. Training one Diffusion Policy cell takes about 7.3 hours; evaluating 200
-episodes takes about 20 minutes.
 
 ## Note on the patches
 
@@ -89,3 +108,25 @@ disabled), per-batch RNG seeding, ACT with no robot-state input, and per-episode
 `done_steps` recording. `patches/README.md` documents each change and how it was
 verified. Two independent evaluations of the same checkpoint are bit-identical
 with the patches applied.
+
+## Data
+
+Main benchmark: `lerobot/pusht` (206 episodes, 25 650 frames, 96×96), as published.
+The second-benchmark data used in the robustness check is a local copy of LIBERO-10
+(1 693 episodes, 273 465 frames, two 256×256 cameras), converted to LeRobot format;
+`scripts/train_libero.sh` takes the dataset root as `DATA`.
+
+## Citation
+
+```bibtex
+@software{huang_pusht_repro_2026,
+  author    = {Huang, Yandong},
+  title     = {PushT reproduction artifact: configuration, compute and sampling
+               in a robot learning benchmark},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.1.0},
+  doi       = {10.5281/zenodo.24034427},
+  url       = {https://doi.org/10.5281/zenodo.24034427}
+}
+```

@@ -1,0 +1,153 @@
+{
+  "per_task": [
+    {
+      "task_group": "bin-picking-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          172.73647949158774,
+          27.429363455110693,
+          198.4582672167083,
+          32.28398440575994,
+          145.01248554914923,
+          32.01919310557249,
+          31.231378220141984,
+          30.739195146320448,
+          30.87650831866932,
+          131.04478881040188,
+          30.32744232294821,
+          138.03726657860193,
+          65.76576780701348,
+          56.40719141950935,
+          117.07785548035282,
+          167.25249147229607,
+          131.04115859872908,
+          32.063077410181485,
+          167.25255230758356,
+          29.88329695921354
+        ],
+        "max_rewards": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          0.3321566787123589,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "done_steps": [
+          118,
+          95,
+          112,
+          108,
+          113,
+          103,
+          99,
+          105,
+          106,
+          153,
+          108,
+          215,
+          99,
+          500,
+          101,
+          110,
+          104,
+          155,
+          106,
+          98
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_4.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_5.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_6.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_7.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_8.mp4",
+          "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    }
+  ],
+  "per_group": {
+    "bin-picking-v3": {
+      "avg_sum_reward": 88.34698720379257,
+      "avg_max_reward": 9.516607833935618,
+      "pc_success": 95.0,
+      "n_episodes": 20,
+      "video_paths": [
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_5.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_6.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_7.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_8.mp4",
+        "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_9.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 88.34698720379257,
+    "avg_max_reward": 9.516607833935618,
+    "pc_success": 95.0,
+    "n_episodes": 20,
+    "eval_s": 1676.5900974273682,
+    "eval_ep_s": 83.8295049071312,
+    "video_paths": [
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_5.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_6.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_7.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_8.mp4",
+      "/mnt/f/vla/outputs/eval/mw_bp_pilot_idx37/videos/bin-picking-v3_0/eval_episode_9.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

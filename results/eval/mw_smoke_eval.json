@@ -1,0 +1,71 @@
+{
+  "per_task": [
+    {
+      "task_group": "button-press-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          278.6770959696763,
+          48.02921139040994,
+          290.0508706019036,
+          44.684661311381355
+        ],
+        "max_rewards": [
+          1.164983816413678,
+          1.4739465541670156,
+          1.4195033264239034,
+          1.4881974974326067
+        ],
+        "successes": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "done_steps": [
+          500,
+          62,
+          500,
+          62
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_3.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    }
+  ],
+  "per_group": {
+    "button-press-v3": {
+      "avg_sum_reward": 165.3604598183428,
+      "avg_max_reward": 1.386657798609301,
+      "pc_success": 50.0,
+      "n_episodes": 4,
+      "video_paths": [
+        "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_3.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 165.3604598183428,
+    "avg_max_reward": 1.386657798609301,
+    "pc_success": 50.0,
+    "n_episodes": 4,
+    "eval_s": 393.80244183540344,
+    "eval_ep_s": 98.45061057806015,
+    "video_paths": [
+      "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/mw_smoke_eval/videos/button-press-v3_0/eval_episode_3.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

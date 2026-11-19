@@ -1,0 +1,153 @@
+{
+  "per_task": [
+    {
+      "task_group": "window-open-v3",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          90.23395151591015,
+          67.3502208715551,
+          79.92405272975189,
+          77.57324115788879,
+          79.15645789986006,
+          102.31613557615908,
+          85.96818553042387,
+          94.82040783291657,
+          107.5516529586188,
+          82.30176171392145,
+          91.93347462479832,
+          311.30326643018327,
+          94.40043488785068,
+          64.14354159940908,
+          102.40769127406465,
+          82.84355487603129,
+          85.73997475929386,
+          89.98259089665177,
+          83.71346205441532,
+          86.59011317512868
+        ],
+        "max_rewards": [
+          5.088715625014384,
+          3.0132522219877926,
+          4.260319792518474,
+          4.098008035703096,
+          4.106363234430631,
+          6.273545190152547,
+          4.761811025880712,
+          5.61522166389504,
+          5.454864164231095,
+          4.456626187353611,
+          5.298797047908121,
+          9.009125371662481,
+          5.674847891038923,
+          2.8371555896142056,
+          5.806970553265377,
+          4.985990912396037,
+          4.6102706635529405,
+          5.594469261562258,
+          4.401344660170691,
+          4.657306230711406
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "done_steps": [
+          89,
+          85,
+          85,
+          89,
+          87,
+          94,
+          87,
+          88,
+          100,
+          93,
+          98,
+          156,
+          93,
+          87,
+          104,
+          79,
+          86,
+          81,
+          93,
+          87
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_4.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_5.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_6.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_7.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_8.mp4",
+          "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_9.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    }
+  ],
+  "per_group": {
+    "window-open-v3": {
+      "avg_sum_reward": 98.01270861824162,
+      "avg_max_reward": 5.0002502661524915,
+      "pc_success": 100.0,
+      "n_episodes": 20,
+      "video_paths": [
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_5.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_6.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_7.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_8.mp4",
+        "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_9.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 98.01270861824162,
+    "avg_max_reward": 5.0002502661524915,
+    "pc_success": 100.0,
+    "n_episodes": 20,
+    "eval_s": 493.346551656723,
+    "eval_ep_s": 24.66732761859894,
+    "video_paths": [
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_5.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_6.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_7.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_8.mp4",
+      "/mnt/f/vla/outputs/eval/mw_wo_pilot_ep20/videos/window-open-v3_0/eval_episode_9.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}

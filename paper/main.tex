@@ -31,48 +31,49 @@ Robot Learning Benchmark}
 A reported success rate is a function of the method, of how it was configured,
 and of how it was measured, yet only the first is usually written down. Taking
 one widely used open-source stack (LeRobot v0.6.1) and its reference task
-(PushT), we use a $2\times2$ factorial design with 200 paired episodes per cell to
+(PushT), we use a $2\times2$ factorial design with 200 paired episodes and five
+training seeds per cell to
 decompose the gap between the published success rate (65.4\%) and what the library
-yields out of the box (37.2\%). A single configuration field, \texttt{crop\_shape},
-accounts for the dominant share: enabling it alone raises success from 37.2\% to
-59.5\% ($+22.3$ percentage points, pp), and with the remaining fields of the
-published recipe that cell reaches 63.2\%. The two settings interact: GroupNorm
-with a random backbone costs 11.8 pp on its own but adds 3.7 pp once cropping is
-enabled, an interaction of $+15.5$ pp (2.8 seed standard errors) that a
-one-factor-at-a-time sweep would read as a useless change. Averaged over three
-training seeds per cell, the seed-to-seed standard deviation is 2.8--6.5 pp,
-comparable to the 3.4 pp sampling error of a 200-episode evaluation. Three separate experiments show that training
-budget is not the lever: $2\times$, $5\times$ and $6\times$ more optimization
-produce no measurable gain. We further measure the evaluation noise floor with
+yields out of the box under a deterministic evaluation protocol (33.8\%). A single configuration field, \texttt{crop\_shape},
+accounts for the dominant share: enabling it alone raises success from 33.8\% to
+58.0\% ($+24.2$ percentage points, pp), and with the remaining fields of the
+published recipe that cell reaches 65.2\%, against 64.5\% for the released
+reference checkpoint under the same protocol. The two settings interact: GroupNorm
+with a random backbone costs 9.0 pp on its own but adds 7.2 pp once cropping is
+enabled, an interaction of $+16.2$ pp (95\% interval $[+7.9, +24.3]$) that a
+one-factor-at-a-time sweep would read as a useless change. The gain belongs to
+cropping rather than to the particular crop size: success is 51.5, 58.0 and 58.5\%
+at crops of 64, 72 and 84 pixels, and falls to 35.0\% when the crop spans the full
+96-pixel frame, statistically indistinguishable from not cropping at all
+(33.0\%, $p=0.73$). Averaged over five training seeds per cell, the seed-to-seed
+standard deviation is 2.3--6.3 pp (pooled 5.2 pp),
+comparable to the 3.4 pp sampling error of a 200-episode evaluation. Training budget is not the lever beyond the operating point: $2\times$ and
+$6\times$ more optimization produce no measurable gain, whereas cutting the budget to
+one third costs 24.5 pp. We further measure the evaluation noise floor with
 eleven disjoint blocks of 50 initial states: the observed block-to-block spread
 ($\pm6.0$ pp) matches the binomial prediction ($\pm6.2$ pp; $\chi^2=9.4$, df$=10$,
 $p=0.50$), so uncertainty is fully accounted for by sample size alone. Finally, the
 same configuration choice is enough to move a method comparison from
 indistinguishable ($p=0.51$) to decisive ($p<0.0001$), which suggests that
 configurations must be reconciled before any cross-method claim is made.
-Taken together, the measurements yield a cost-normalized ordering of
-interventions: the two largest gains we can produce come from changes that cost no
-additional compute at all, while the only compute-expensive option we test is
-measurably ineffective.
+The two largest gains we can produce cost no additional compute, and
+compute spent beyond the operating point is measurably ineffective. The two fields
+that carry this gap are also among the least documented: of nineteen method papers we
+examined, two state the normalization layer and six the input crop or resolution.
 \end{abstract}
 
-\begingroup   % \captionof outside a float leaks \parindent=0 to the rest of the document
-\vspace{0.4em}
-\enlargethispage{1.5\baselineskip}
-\begin{center}
-\includegraphics[width=0.55\linewidth]{figs/fig2_factorial.pdf}
-\end{center}
-\vspace{-1.4em}
-\captionof{figure}{Headline result. Same code, same data, same training budget: the
-measured success rate differs by thirty percentage points depending only on which
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.52\linewidth]{figs/fig2_factorial.pdf}
+\caption{Headline result. Same code, same data, same training budget: the measured
+success rate differs by thirty percentage points depending only on which
 configuration fields match the published recipe. Grey, library defaults; blue,
 \texttt{crop\_shape} enabled, the rightmost bar additionally restoring GroupNorm and
-a randomly initialized backbone (the full published recipe). Error bars are Wilson
-95\% intervals over 200 paired episodes; exact counts and paired tests are in
-Tables~\ref{tab:factorial} and~\ref{tab:paired}.}
+a randomly initialized backbone (the full published recipe). Bars are five-seed
+means; error bars are one standard deviation across training seeds. Exact counts and
+paired tests are in Tables~\ref{tab:factorial} and~\ref{tab:paired}.}
 \label{fig:factorial}
-\vspace{0.4em}
-\endgroup
+\end{figure}
 
 \section{Introduction}
 
@@ -80,10 +81,11 @@ A practitioner who installs an open-source robot learning library and trains the
 reference policy on the reference task expects to land near the published number.
 In our case they do not: the published Diffusion Policy \cite{chi-dp} result on
 PushT is 65.4\% \cite{lerobot-dp}, whereas the same library with its shipped defaults yields
-37.2\%, a gap of 28 percentage points, with a training loss that
+33.8\%, a gap of 31.6 percentage points, with a training loss that
 looks entirely healthy. The two numbers come from different checkpoints, 175k and
-120k; the budget study in \S\ref{sec:budget} shows that doubling ours moves the
-default cell by 2.0 pp, so the checkpoint difference cannot carry the gap.
+120k; the budget study in \S\ref{sec:budget} shows that doubling and extending ours
+moves the default cell by at most 2.0 pp, so the checkpoint difference cannot carry
+the gap.
 
 \begin{figure}[t]
 \centering
@@ -105,10 +107,15 @@ and the library neither reports nor warns about the consequences.
 
 This paper makes five contributions:
 \begin{enumerate}
-  \item A $2\times2$ factorial decomposition of the reproduction gap, three
+  \item A $2\times2$ factorial decomposition of the reproduction gap, five
         training seeds per cell and 200 paired episodes each, attributing it to two
         coupled configuration fields of which one dominates (\S\ref{sec:factorial}).
-  \item Three independent demonstrations that training budget is not the lever
+  \item A crop-size dose--response over four values showing that the gain is a
+        property of cropping rather than of the particular size: a plateau between
+        72 and 84 pixels and a collapse to the no-crop level once the crop spans the
+        whole frame (\S\ref{sec:dose}).
+  \item Four budget comparisons across two model families showing that training
+        budget moves success only below the operating point and is inert above it
         (\S\ref{sec:budget}).
   \item To our knowledge, the first reported evaluation noise floor for this benchmark: eleven
         disjoint seed blocks, with overdispersion formally tested
@@ -143,12 +150,30 @@ different \emph{physical} laboratories and proposes local relative ranking. Our
 setting has zero physical variation (one machine, one room, identical hardware)
 and still exhibits a larger shift.
 
+\textbf{What is written down.} We inspected nineteen imitation-learning and
+vision-language-action method papers published between 2021 and 2025
+(Appendix~\ref{app:audit}). Five state the input crop or resolution with a value (two
+more only in part), seven state how many actions are executed open-loop (six more
+only in part), fourteen state how the vision backbone was initialized (three more
+only in part), and one states the normalization layer with a value (two more only in
+part). The field they describe most carefully is the one that is their subject, a
+pretrained vision backbone, which our design cannot separate from GroupNorm. The two
+fields our factorial separates, the input crop and the normalization layer, are the
+two they state least often. The released card for the reference
+checkpoint repeats the pattern in miniature: all four fields are present in its
+configuration file and none appears in the human-readable text.
+
 \textbf{Variance and statistical rigor.} In deep reinforcement learning, seed
 choice, implementation details and the reporting protocol are known to move
 measured performance by enough to change conclusions
 \cite{henderson,engstrom,agarwal,bouthillier}. Those studies compare
 algorithms within one stack; the variation we report arises before training, in
-configuration fields the library treats as incidental. \cite{bouthillier}
+configuration fields the library treats as incidental. Seed choice alone moves
+reported performance across several fields \cite{colas,picard,dodge}, hyperparameter
+and initialization choices can reorder methods \cite{lucic,musgrave}, and published
+benchmark numbers do not always transfer to fresh data \cite{recht}. Reporting
+checklists exist \cite{pineau}, yet as Appendix~\ref{app:audit} shows the specific
+fields that decide a reproduction are not among what is routinely written down. \cite{bouthillier}
 argue that benchmark variance should be estimated rather than assumed small,
 which \S\ref{sec:noise} does here.
 
@@ -169,7 +194,7 @@ executed open-loop (\S\ref{sec:na}).
 \section{Experimental Setup}
 \label{sec:setup}
 
-\textbf{Stack.} LeRobot v0.6.1 with four local source patches (see the
+\textbf{Stack.} LeRobot v0.6.1 \cite{lerobot} with four local source patches (see the
 reproducibility statement). Training and evaluation run on a single consumer GPU
 (RTX 4060 Laptop, 8~GiB).
 
@@ -192,11 +217,32 @@ and action sampling drew from a global RNG whose state carried over between
 evaluation batches. Both are patched. With the patches, two independent evaluations
 of the same checkpoint are bit-identical.
 
-\textbf{Design.} Twelve training runs --- four configurations crossed with three
+\textbf{Design.} Twenty training runs --- four configurations crossed with five
 training seeds --- share dataset, batch size (64), step count (120k) and horizon;
 they differ only in whether \texttt{crop\_shape} is $[84,84]$ and whether GroupNorm
 is enabled together with randomly initialized backbone weights (the two are bound
-in code and cannot be separated).
+in code and cannot be separated). \texttt{crop\_shape} acts inside the vision
+encoder rather than on the dataset: each $96\times96$ frame is randomly cropped to
+$84\times84$ during training and center-cropped to the same size at evaluation, so
+the field is as much a training-time augmentation as a change of input.
+
+\begin{table}[t]
+\centering
+\caption{The four fields in which the library defaults (column 2) differ from the
+published checkpoint (column 3). The fourth is inert with a single camera; the
+first three carry the gap.}
+\label{tab:config}
+\begin{tabular}{lccc}
+\toprule
+Field & Library default & Published & This study (full recipe) \\
+\midrule
+\texttt{crop\_shape} & none & $[84,84]$ & $[84,84]$ \\
+\texttt{use\_group\_norm} & false & true & true \\
+\texttt{pretrained\_backbone\_weights} & ImageNet & none & none \\
+\texttt{use\_separate\_rgb\_encoder} & true & false & true \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \section{Results}
 
@@ -205,7 +251,7 @@ in code and cannot be separated).
 
 \begin{table}[t]
 \centering
-\caption{Success rate (\%), averaged over three training seeds per cell; each
+\caption{Success rate (\%), averaged over five training seeds per cell; each
 seed contributes 200 episodes on the same initial states. $\pm$ is one standard
 deviation across seeds.}
 \label{tab:factorial}
@@ -213,28 +259,36 @@ deviation across seeds.}
 \toprule
  & crop off & crop on \\
 \midrule
-GroupNorm off (ImageNet backbone) & $37.2\pm3.7$ & $59.5\pm5.4$ \\
-GroupNorm on (random backbone)    & $25.3\pm2.8$ & $\mathbf{63.2\pm6.5}$ \\
+GroupNorm off (ImageNet backbone) & $33.8\pm5.8$ & $58.0\pm5.3$ \\
+GroupNorm on (random backbone)    & $24.8\pm2.3$ & $\mathbf{65.2\pm6.3}$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:factorial} reports the $2\times2$, averaged over three training
-seeds per cell. Seed-to-seed standard deviations range from 2.8 to 6.5 pp (pooled
-4.8 pp), the same order as the 3.1--3.5 pp binomial standard error of a 200-episode
-evaluation and an order of magnitude below the effects below. Main effects are
-$-4.1$ pp for GroupNorm with a random backbone and $+30.1$ pp for
-\texttt{crop\_shape}; the interaction is $+15.5$ pp with a seed standard error of
-5.6 pp, 2.8 standard errors from zero.
+Table~\ref{tab:factorial} reports the $2\times2$, averaged over five training
+seeds per cell. Seed-to-seed standard deviations range from 2.3 to 6.3 pp (pooled
+descriptively to 5.2 pp; four degrees of freedom per cell do not support a test of
+homogeneity), the same order as the 3.1--3.5 pp binomial standard error of a 200-episode
+evaluation and several times smaller than the effects below. Main effects are
+$-0.9$ pp for GroupNorm with a random backbone and $+32.3$ pp for
+\texttt{crop\_shape}; the interaction is $+16.2$ pp, with a 95\% interval of
+$[+7.9, +24.3]$ obtained by resampling the five training seeds within each cell
+(20000 draws). The interval excludes zero, and the corresponding interval for the
+crop main effect is $[+28.3, +36.3]$.
 
 The two settings are not independent switches. GroupNorm with a random backbone
-alone costs 11.8 pp, yet in the crop-on column it gains 3.7 pp;
-\texttt{crop\_shape} is worth 22.3 pp without GroupNorm and 37.8 pp with it. A
+alone costs 9.0 pp, yet in the crop-on column it gains 7.2 pp;
+\texttt{crop\_shape} is worth 24.2 pp without GroupNorm and 40.4 pp with it. A
 sweep that started from the defaults and changed one field at a time would have
 measured the GroupNorm change as harmful and stopped, and a practitioner who changed
-only the crop would capture two thirds of the available gain. Paired McNemar tests
-on a single seed pair (Table~\ref{tab:paired}) confirm that both crop contrasts are
-decisive while neither GroupNorm contrast is.
+only the crop would capture about three quarters of the gain the full recipe
+provides. Per-seed paired tests sharpen this. The crop contrast is decisive in every
+training-seed pair we have: five with GroupNorm off ($p\le10^{-5}$) and four with
+GroupNorm on ($p\le10^{-11}$). The GroupNorm contrast is decisive in three of the
+five crop-off seeds ($p=0.0009$, $0.0005$, $0.047$) and absent in the other two
+($p=0.36$, $1.0$); with crop on it is decisive in one of four pairs ($p=0.018$) and
+absent in the rest ($p=0.082$, $0.45$, $0.53$). Table~\ref{tab:paired} reports the
+seed-100000 pair only, which is the conservative one for GroupNorm.
 
 Replication across seeds is marginal, not per-episode. Two seeds of the crop-on
 cell agree on only 104 of 200 outcomes even though their rates differ by three
@@ -244,8 +298,12 @@ expect to reproduce.
 
 \begin{table}[t]
 \centering
-\caption{Paired exact McNemar tests over 200 shared initial states, computed on
-the seed-100000 checkpoint pair, where pairing is exact.}
+\caption{Paired exact McNemar tests over 200 shared initial states. They are
+checkpoint-conditional, computed on the seed-100000 pair where pairing is exact, and
+are not estimates of the seed-averaged effect in Table~\ref{tab:factorial}. No
+correction for multiple
+comparisons is applied; the decisive contrasts are orders of magnitude below any
+reasonable threshold, and the two that are not decisive are reported as such.}
 \label{tab:paired}
 \begin{tabular}{lccc}
 \toprule
@@ -260,12 +318,27 @@ default $\rightarrow$ full recipe & 20 & 81 & $<0.0001$ \\
 \end{tabular}
 \end{table}
 
-Two consequences follow. First, the configuration field that separates a 37.2\%
+Two consequences follow. First, the configuration field that separates a 33.8\%
 measurement from the published 65.4\% is one whose effect is invisible in the
-training loss. Second, no \emph{single} field closes the gap on its own:
-\texttt{crop\_shape} is necessary and accounts for most of it, and only the full
-published recipe reaches 63.2\%, statistically indistinguishable from the published
-figure measured over 500 episodes.
+training loss. Second, \texttt{crop\_shape} alone recovers most of the gap. The crop-only cell
+averages 58.0\% against 65.2\% for the full recipe; on the seed-100000 pair, where
+pairing is exact, the difference resolves to 34 versus 51 discordant outcomes
+(exact McNemar $p=0.082$), so the remaining fields are not individually necessary at
+this sample size, and the 7.2 pp gap between the two cell means is within the
+seed-to-seed spread. Re-measuring the released reference checkpoint under this protocol settles the
+question: it scores 129/200 $=64.5\%$, against 127/200 $=63.5\%$ for our full-recipe
+cell on the same 200 initial states (37 versus 35 discordant, exact McNemar
+$p=0.91$). Measured with one ruler the two agree; the published 65.4\% came from 500
+episodes on a different harness.
+
+The recipe itself is not new. The Diffusion Policy paper specifies an input crop
+(Appendix~A.3, with per-task sizes in its Table~7), GroupNorm in place of BatchNorm
+for stable training under an exponential moving average, and a vision encoder
+trained from scratch rather than from ImageNet weights \cite{chi-dp}. What we
+measure is the distance between that documented recipe and the defaults the library
+actually ships, together with the fact that a run under the defaults is
+indistinguishable from a healthy one by every signal a practitioner normally
+checks: the loss converges, the episode budget is unchanged, and nothing warns.
 
 \textbf{An upstream fix that misses this field.} The library's default for the
 image encoder and for GroupNorm was changed in a merged pull request in May 2026,
@@ -273,13 +346,14 @@ whose motivation was that the defaults were ``designed for the easier PushT task
 \cite{pr3202}. \texttt{crop\_shape} was not among the changed fields, yet it is the
 dominant factor here.
 
-\subsection{Training budget is not the lever}
+\subsection{Training budget matters only below the operating point}
 \label{sec:budget}
 
 \begin{table}[t]
 \centering
 \caption{Success rate (\%) at two training budgets, 200 episodes each, on the
-seed-100000 checkpoints (the other cells' budgets were not retrained).}
+seed-100000 checkpoints (the other cells' budgets were not retrained). Single seed
+throughout: these rows are exploratory and carry no seed-level uncertainty.}
 \label{tab:budget}
 \begin{tabular}{lcc}
 \toprule
@@ -292,14 +366,75 @@ crop only          & 55.0 (110/200) & 55.0 (110/200) \\
 \end{tabular}
 \end{table}
 
+\begin{table}[t]
+\centering
+\caption{The full-recipe policy across five training budgets, 200 paired episodes
+per checkpoint (single training seed). $p$ is the exact McNemar test against the
+120k checkpoint, the budget used everywhere else in this paper.}
+\label{tab:curve}
+\begin{tabular}{lccccc}
+\toprule
+Training steps & 40k & 80k & 120k & 160k & 200k \\
+\midrule
+Success (\%)   & 39.0 & 52.5 & \textbf{63.5} & 57.0 & 61.0 \\
+$p$ vs 120k    & $1.2\times10^{-7}$ & 0.025 & --- & 0.21 & 0.67 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 Table~\ref{tab:budget} compares two training budgets at matched evaluation. The
 crop-only cell produces \emph{exactly} the same number of successes at both budgets
-(110/200). Two further observations point the same way: the full-recipe cell is
-non-monotonic across five checkpoints (42.0, 48.0, 62.0, 48.0, 64.0\%) and flat
-within the $\pm13$ pp interval of a 50-episode evaluation; and an ACT policy
-trained for $6\times$ longer (0.8M $\rightarrow$ 4.8M samples) moves from 27.0\% to
-29.5\% (31 vs 36 discordant, $p=0.63$). Two model families, three budget
-multipliers, no measurable gain.
+(110/200). The five-checkpoint sweep for the full recipe, re-measured at 200 episodes
+rather than 50 (Table~\ref{tab:curve}), is the sharper test: success rises steeply to
+120k steps and then stops. Against the 120k checkpoint on the same 200 initial
+states, 40k and 80k are decisively worse (68 versus 19 and 55 versus 33 discordant
+outcomes, $p=1.2\times10^{-7}$ and $p=0.025$), whereas 160k and 200k are
+indistinguishable from it (52 versus 39, $p=0.21$; 47 versus 42, $p=0.67$) and the
+sequence is non-monotonic above 120k. Budget therefore matters below the operating
+point and not above it, which is what this paper needs: the gap we attribute to
+configuration is not a gap that more training would close. The same holds for a
+second model family: an ACT policy trained for $6\times$ longer (0.8M $\rightarrow$
+4.8M samples) moves from 27.0\% to 29.5\% (31 vs 36 discordant, $p=0.63$).
+
+\subsection{The crop size is a plateau, not a magic number}
+\label{sec:dose}
+
+\begin{table}[t]
+\centering
+\caption{Crop-size sweep, 200 paired episodes per point, one training seed
+(100000) each. All four arms share the configuration of the crop-on, GroupNorm-off
+cell; only \texttt{crop\_shape} changes. On a 96-pixel frame, a crop of 96 is the
+identity transform.}
+\label{tab:dose}
+\begin{tabular}{lcccc}
+\toprule
+\texttt{crop\_shape} & $[64,64]$ & $[72,72]$ & $[84,84]$ & $[96,96]$ \\
+\midrule
+Success (\%)    & 51.5 & 58.0 & 58.5 & 35.0 \\
+Wilson 95\%     & [44.6, 58.3] & [51.1, 64.6] & [51.6, 65.1] & [28.7, 41.8] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:dose} separates two claims that the factorial design cannot:
+that cropping helps, and that 84 pixels is the value that helps. The second is
+false. The field behaves as a training-time augmentation and a border removal, not
+as a change of resolution: at $[96,96]$ the transform is the identity on a
+96-pixel frame, and that arm lands at 35.0\%, statistically indistinguishable from
+the 33.0\% of the no-crop cell (35 versus 39 discordant outcomes, exact McNemar
+$p=0.73$). The benefit is a plateau rather than a peak: 72 and 84 pixels agree to
+within 0.5 pp, and the drop from 84 to 96 (76 versus 29 discordant, $p=5\times10^{-6}$)
+accounts for essentially the whole effect of the field. What the curve does not
+resolve is where the plateau ends on the small side; 64 pixels costs 6.5 pp against
+72, a difference this design cannot separate from seed noise with one seed per point
+(see the limitations).
+
+\textbf{Hardware control.} The $[84,84]$ arm was retrained on a second GPU
+(NVIDIA A10, 24~GiB) so that the training here is internally consistent; it scores
+58.5\%, against 55.0\% for the same configuration and seed trained on the RTX 4060
+(43 versus 50 discordant, $p=0.53$). Seven of the twenty runs in
+Table~\ref{tab:factorial} were produced on that machine, and this control is why we
+treat them as interchangeable with the rest.
 
 \subsection{The evaluation noise floor}
 \label{sec:noise}
@@ -309,7 +444,9 @@ configuration, give success rates of 28, 32, 18, 14, 28, 28, 18, 28, 28, 30 and
 30\%. The block-to-block standard deviation is $\pm6.0$ pp against a binomial
 prediction of $\pm6.2$ pp (ratio $0.97$); a $\chi^2$ overdispersion test gives
 $\chi^2=9.4$ with df$=10$ ($p=0.50$). There is no evidence of extra-binomial
-variance: at $n=50$, uncertainty is entirely attributable to sample size. This is,
+variance: at $n=50$, uncertainty is entirely attributable to sample size. The
+measurement uses one checkpoint (ACT, $n_{\mathrm{action\_steps}}=10$); whether
+other checkpoints exhibit extra-binomial variance is untested. This is,
 to our knowledge, the measurement called for by \cite{mirrer} and by the variance-reporting
 framework of \cite{bouthillier}, but not previously
 reported, and it justifies the use of binomial / Wilson intervals throughout. This
@@ -323,7 +460,8 @@ measured, not how reproducible a training run is.
 \centering
 \includegraphics[width=0.62\linewidth]{figs/fig1_noise_floor.pdf}
 \caption{Evaluation noise floor. Eleven disjoint blocks of 50 initial states, same
-checkpoint and configuration. Bars are per-block success rates; the shaded band is
+checkpoint and configuration. Points are per-block success rates (eleven blocks on
+a twelve-point axis because the block for seed 2000 was not run); the shaded band is
 the 95\% binomial interval implied by $n=50$ at the pooled rate (25.6\%). All eleven
 blocks fall inside the band, so the spread is accounted for by sample size alone
 ($\chi^2=9.4$, df$=10$, $p=0.50$).}
@@ -362,10 +500,10 @@ Policy are purely visuomotor), the ordering is
 (33 vs 28 discordant, $p=0.61$), while ten against fifty is decisive (40 vs 6,
 $p<0.0001$). Both architectures peak between five and ten actions executed
 open-loop and fall by a factor of three to four by fifty, even though the
-prediction horizons (100 and 50) and model sizes (80M and 450M) differ by a factor
-of five, which suggests the quantity is set by the task's temporal scale rather
-than by the architecture. For ACT the peak is resolved: ten beats eight (41 vs 21,
-$p=0.015$) and twenty is borderline (43 vs 26, $p=0.053$). All settings use the
+prediction horizons differ by a factor of two (100 and 50) and the model sizes by a
+factor of five (80M and 450M), which is consistent with the quantity being set by
+the task's temporal scale rather than by the architecture. For ACT the peak is resolved: ten beats eight (41 vs 21,
+$p=0.015$) and twenty against ten is borderline (43 vs 26, $p=0.053$). All settings use the
 same 200-episode protocol as the rest of the paper.
 
 \begin{figure}[t]
@@ -398,27 +536,29 @@ Intervention & $\Delta$ success & Extra GPU-h & Nature of change \\
 \midrule
 \texttt{n\_action\_steps} 50$\rightarrow$10 (SmolVLA) & $+17$ pp & 0 & inference-time \\
 \texttt{n\_action\_steps} 1$\rightarrow$10 (ACT)      & $+27$ pp & 0 & inference-time \\
-\texttt{crop\_shape} none$\rightarrow[84,84]$         & $+22$--$38$ pp & 0 & configuration \\
-episode budget 300$\rightarrow$600                     & $+32$ pp & 0 & task definition \\
+\texttt{crop\_shape} none$\rightarrow[84,84]$         & $+24$--$40$ pp & 0 & configuration \\
+episode budget 300$\rightarrow$600 ($n$=50, one seed)  & $+32$ pp & 0 & task definition \\
 \midrule
+training $\times3$ (DP, 40k$\rightarrow$120k, full recipe) & $+24.5$ pp & $+9.7$ & optimization \\
 training $\times2$ (DP, 60k$\rightarrow$120k)          & $+2.0$ pp (n.s.) & $+7.3$ & optimization \\
 training $\times6$ (ACT, 0.8M$\rightarrow$4.8M)        & $+2.5$ pp (n.s.) & $+10$ & optimization \\
 \midrule
-dataset reduced to $1/4$                               & $-24$ pp & --- & data \\
+dataset reduced to $1/4$ ($n$=100)                     & $-15$ pp & --- & data \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 The two largest gains that survive scrutiny are obtained by changing a value in a
 configuration file or an inference-time parameter. Neither costs a single
-additional GPU-hour. The one intervention that does cost compute, longer
-optimization, produces differences that our sample sizes cannot distinguish from
-zero, at two different multipliers and in two different model families.
+additional GPU-hour. Compute does buy success, but only below the operating point:
+tripling the budget from 40k to 120k steps is worth 24.5 pp, whereas doubling or
+sextupling it above 120k is indistinguishable from zero in two different model
+families.
 
 We deliberately exclude the 300$\rightarrow$600 episode result from the ``gain''
 column even though it is the largest number in the table: raising the horizon
 changes the task definition, so the resulting success rate is not comparable to the
-published 300-step protocol. It is nevertheless informative: a third of the failures
+published 300-step protocol. It is nevertheless informative: half of the failures
 at the standard horizon are cases the policy could have solved given more steps,
 which is itself an argument that the reported number is protocol-dependent.
 
@@ -440,13 +580,14 @@ information gained to time spent. Each addresses a specific symptom.
         saturating score can rank methods differently from the success rate.
   \item \textbf{Diff configurations against the reference artifact.} Field-by-field
         comparison of the stored training configuration against the published
-        checkpoint's configuration located all four fields in which the two differ, one of them inert with a
-        single camera.
+        checkpoint's configuration located all four fields in which the two differ
+        (Table~\ref{tab:config});
+        one is inert with a single camera, and the remaining three carry the gap.
         Visual inspection of two YAML files does not scale; a sorted diff does.
   \item \textbf{Use a factorial rather than one-factor-at-a-time.} A single-factor
         sweep would have concluded that the normalization change was useless or
-        harmful (it costs 11.8 pp in the crop-off cell and gains 3.7 pp in the
-        crop-on cell, averaging $-4.1$ pp) and stopped. The $2\times2$ revealed that the
+        harmful (it costs 9.0 pp in the crop-off cell and gains 7.2 pp in the
+        crop-on cell, averaging $-0.9$ pp) and stopped. The $2\times2$ revealed that the
         effect of the input crop depends on the normalization choice.
   \item \textbf{Pair the evaluations and report $n$ with an interval.} Reusing the
         same initial states across configurations multiplies the sensitivity of the
@@ -484,22 +625,38 @@ argument for doing them before spending compute.
 \textbf{Single task, simulation only.} All experiments use PushT. Generalization to
 other environments is untested and is the most important open question.
 
-\textbf{Three training seeds per cell.} Three seeds bound the seed-to-seed spread
-to 2.8--6.5 pp per cell, but three points give only two degrees of freedom, so each
-standard deviation is itself uncertain by roughly half. A tighter bound would need
-five or more seeds per cell.
+\textbf{Five training seeds per cell.} Five seeds bound the seed-to-seed spread
+to 2.3--6.3 pp per cell, but five points give four degrees of freedom, so each
+standard deviation is itself uncertain by roughly a third. The cells are also not
+perfectly matched: the full-recipe cell uses seeds 100k/300k/400k/500k/600k while the
+others use 100k--500k, so three of the four contrasts have fewer than five exact
+per-seed pairs.
+
+\textbf{The crop-size sweep is single-seed.} Each of the four crop sizes is one
+training run, so Table~\ref{tab:dose} supports a statement about the shape of the
+curve (a plateau and a cliff) but not about differences of a few points within the
+plateau.
+
+\textbf{The budget study is single-seed.} Table~\ref{tab:budget},
+Table~\ref{tab:curve} and the ACT budgets use one training seed each. They are
+reported as exploratory, and their null result above 120k steps should be read
+alongside the 2.3--6.3 pp seed-to-seed spread measured in \S\ref{sec:factorial}
+rather than as a precision measurement.
 
 \textbf{ACT was not configuration-tuned}, as discussed in \S\ref{sec:method}.
 
-\textbf{The reproduction target is a single published number} for a single
-checkpoint, and its own value (65.4\%) was measured with 500 episodes and a
-175k-step checkpoint.
+\textbf{The reproduction target is one published number.} It was measured with 500
+episodes, and the released weights are in an older format: the current library
+refuses to load them until a migration step is run, and the bundled migration script
+does not complete on this checkpoint, so we finished the conversion by hand and
+record how. We therefore report the same-protocol value (64.5\% over 200 episodes)
+next to the published 65.4\% rather than treating the two as interchangeable.
 
 \section{Reproducibility Statement}
 
 \begin{sloppypar}
 
-All training and evaluation scripts, the raw per-episode results for 65 evaluation
+All training and evaluation scripts, the raw per-episode results for 146 evaluation
 runs, the exported source patches, and the result tables are available at
 \url{https://github.com/JacksonHYD/vla-pusht-repro-artifact}, archived at
 \href{https://doi.org/10.5281/zenodo.24034427}{\nolinkurl{10.5281/zenodo.24034427}}. Model weights are
@@ -507,7 +664,9 @@ archived at \url{https://huggingface.co/JacksonHYD/pusht-repro-checkpoints}. The
 four source patches (deterministic convolution, per-batch RNG seeding, state-less
 ACT, per-episode step recording) are provided as a \texttt{.patch} file against
 LeRobot commit \texttt{7e241bd6}; without them the numbers below are not
-reproducible.
+reproducible. Twenty training runs are reported: thirteen ran on a single RTX 4060
+Laptop and seven on an NVIDIA A10; \S\ref{sec:dose} reports a same-seed,
+same-configuration control for that difference ($p=0.53$).
 
 \end{sloppypar}
 
@@ -595,6 +754,86 @@ Reinforcement Learning with Action Chunking. NeurIPS 2025. arXiv:2507.07969.
 huggingface/lerobot pull request \#3202, ``feat(policy): use pretrained vision
 encoder weights by default for diffusion and vqbet'', merged 2026-05-07.
 
+
+\bibitem{colas}
+C.~Colas, O.~Sigaud, F.~Stulp.
+\emph{How Many Random Seeds? Statistical Power Analysis in Deep Reinforcement
+Learning Experiments}. arXiv:1806.08295, 2018.
+
+\bibitem{picard}
+D.~Picard. \emph{Torch.manual\_seed(3407) is all you need: On the influence of
+random seeds in deep learning architectures for computer vision}. arXiv:2109.08203,
+2021.
+
+\bibitem{pineau}
+J.~Pineau, P.~Vincent-Lamarre, K.~Sinha, V.~Larivi\`ere, A.~Courtier, Y.~Dodge,
+S.~A.~Gururangan, J.~Ford, J.~Gebru, S.~Lu, N.~Riedel, M.~Smith, J.~Sohl-Dickstein.
+\emph{Improving Reproducibility in Machine Learning Research}. arXiv:2003.12206,
+2020.
+
+\bibitem{musgrave}
+K.~Musgrave, S.~Belongie, S.-N.~Lim. \emph{A Metric Learning Reality Check}.
+arXiv:2003.08505, 2020.
+
+\bibitem{dodge}
+J.~Dodge, G.~Ilharco, R.~Schwartz, A.~Farhadi, H.~Hajishirzi, N.~Smith.
+\emph{Fine-Tuning Pretrained Language Models: Weight Initializations, Data Orders,
+and Early Stopping}. arXiv:2002.06305, 2020.
+
+\bibitem{lucic}
+M.~Lucic, K.~Kurach, M.~Michalski, S.~Gelly, O.~Bousquet.
+\emph{Are GANs Created Equal? A Large-Scale Study}. arXiv:1711.10337, 2017.
+
+\bibitem{recht}
+B.~Recht, R.~Roelofs, L.~Schmidt, V.~Shankar.
+\emph{Do ImageNet Classifiers Generalize to ImageNet?} arXiv:1902.10811, 2019.
+
 \end{thebibliography}
+
+\appendix
+
+\section{Configuration-reporting audit}
+\label{app:audit}
+
+A field counts as reported only if the paper states a value (or a table from which
+the value follows). A passing mention, a value that appears only in a description of
+another method, or a string inside a dataset name does not count. Partial marks
+denote a value given for only part of the setup.
+
+\captionof{table}{Which of the four configuration fields each paper states with a value.
+Full credit is 1, partial credit 0.5, and the totals below are sums of credit.}
+\label{tab:audit}
+
+\begin{center}
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Paper & Crop or input size & Actions open-loop & Backbone init & Normalization \\
+\midrule
+Diffusion Policy (2023) & yes & yes & yes & yes \\
+ACT (2023) & no & partial & no & no \\
+SmolVLA (2025) & no & partial & yes & no \\
+RoboMimic (2021) & partial & no & no & no \\
+RT-1 (2022) & partial & no & yes & no \\
+RT-2 (2023) & no & no & yes & no \\
+OpenVLA (2024) & no & partial & yes & no \\
+Octo (2024) & yes & partial & yes & no \\
+pi0 (2024) & no & yes & yes & no \\
+VQ-BeT (2024) & no & yes & partial & no \\
+BeT (2022) & no & no & yes & partial \\
+HPT (2024) & no & no & yes & no \\
+RDT-1B (2024) & no & yes & yes & partial \\
+TinyVLA (2024) & no & no & yes & no \\
+CogACT (2024) & yes & yes & yes & no \\
+GR00T N1 (2025) & yes & yes & yes & no \\
+Q-chunking (2025) & no & partial & partial & no \\
+Mobile ALOHA (2024) & yes & partial & yes & no \\
+DiT-Policy (2024) & no & yes & partial & no \\
+\midrule
+Total (of 19) & 6.0 & 10.0 & 15.5 & 2.0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
 
 \end{document}
