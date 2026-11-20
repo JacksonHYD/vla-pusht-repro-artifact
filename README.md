@@ -63,6 +63,19 @@ Full-recipe policy, 200 paired episodes per checkpoint, one seed:
 | Success | 39.0 % | 52.5 % | 63.5 % | 57.0 % | 61.0 % |
 | `p` vs 120k | 1.2e-7 | 0.025 | — | 0.21 | 0.67 |
 
+### A second benchmark reverses the sign
+
+LIBERO-10, 50 paired episodes per arm, 60k steps, one seed:
+
+| Arm | Success | p vs defaults |
+|---|---|---|
+| library defaults | **74.0 %** (37/50) | --- |
+| GroupNorm + random backbone | 34.0 % (17/50) | 3.6e-5 |
+| + `crop_shape=[224,224]` (recipe) | 32.0 % (16/50) | 5.7e-6 |
+
+The recipe that gains 31 pp on PushT costs 42 pp here; the damage is attributable to
+GroupNorm with a randomly initialized backbone, not to the crop.
+
 ## Hardware
 
 Thirteen of the twenty training runs used a single RTX 4060 Laptop (8 GiB); seven

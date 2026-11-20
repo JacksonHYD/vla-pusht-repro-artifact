@@ -45,7 +45,10 @@ one-factor-at-a-time sweep would read as a useless change. The gain belongs to
 cropping rather than to the particular crop size: success is 54.8 (two seeds), 58.0
 and 58.5\% at crops of 64, 72 and 84 pixels, and falls to 31.0\% (two seeds) when the
 crop spans the full 96-pixel frame, no better than not cropping at all
-(33.0\%, $p=0.73$ at the shared seed). Averaged over five training seeds per cell, the seed-to-seed
+(33.0\%, $p=0.73$ at the shared seed). The direction of the effect is not a property
+of the fields: on a second benchmark (LIBERO-10) the same recipe \emph{loses} 42 pp
+against the library defaults (32.0\% versus 74.0\%, paired $p=5.7\times10^{-6}$), so
+configuration gains do not transfer between benchmarks even in sign. Averaged over five training seeds per cell, the seed-to-seed
 standard deviation is 2.3--6.3 pp (pooled 5.2 pp),
 comparable to the 3.4 pp sampling error of a 200-episode evaluation. Training budget is not the lever beyond the operating point: $2\times$ and
 $6\times$ more optimization produce no measurable gain, whereas cutting the budget to
@@ -114,6 +117,10 @@ This paper makes five contributions:
         property of cropping rather than of the particular size: a plateau between
         72 and 84 pixels and a collapse to the no-crop level once the crop spans the
         whole frame (\S\ref{sec:dose}).
+  \item A cross-benchmark check on LIBERO-10 showing that the same recipe
+        \emph{loses} 42 pp there while gaining 31 pp on PushT, with the damage
+        attributable to GroupNorm with a randomly initialized backbone rather than
+        to the crop (\S\ref{sec:libero}).
   \item Four budget comparisons across two model families showing that training
         budget moves success only below the operating point and is inert above it
         (\S\ref{sec:budget}).
@@ -441,6 +448,53 @@ plateau ends on the small side, or whether 72 and 84 are distinguishable at all
 Table~\ref{tab:factorial} were produced on that machine, and this control is why we
 treat them as interchangeable with the rest.
 
+\subsection{A second benchmark reverses the sign}
+\label{sec:libero}
+
+Everything above holds the task fixed. To ask whether the configuration effect is a
+property of the fields or of PushT, we repeated the defaults-versus-recipe contrast
+on LIBERO-10 \cite{libero} (ten tasks, $256\times256$, two cameras), training with
+the same policy for 60k steps at batch 16 and evaluating five episodes per task
+(50 per arm, shared initial states).
+
+\begin{table}[t]
+\centering
+\caption{LIBERO-10, 50 paired episodes per arm, one training seed (100000), 60k
+steps. The three arms differ only in the named configuration fields. $p$ is the
+exact McNemar test against the library defaults.}
+\label{tab:libero}
+\begin{tabular}{lccc}
+\toprule
+Arm & Success & Wilson 95\% & $p$ vs defaults \\
+\midrule
+library defaults & 74.0\% (37/50) & [60.4, 84.1] & --- \\
+GroupNorm + random backbone & 34.0\% (17/50) & [22.4, 47.8] & $3.6\times10^{-5}$ \\
+\quad + \texttt{crop\_shape}$=[224,224]$ (recipe) & 32.0\% (16/50) & [20.8, 45.8] & $5.7\times10^{-6}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On PushT the published recipe beats the library defaults by 31.4 pp (65.2 against
+33.8). On LIBERO the same two fields cost 42 pp: 32.0\% against 74.0\%, 22 versus 1
+discordant episodes ($p=5.7\times10^{-6}$). The sign of the effect reverses, and both
+directions are decisive. A practice that is worth thirty points on one benchmark
+costs forty on another; neither number is knowable without measuring it.
+
+The decomposition names the culprit. GroupNorm with a random backbone alone scores
+34.0\%, statistically identical to the full recipe (17 versus 16 successes, exact
+McNemar $p=1$), so the normalization-and-initialization pair is what transfers badly;
+the crop is inert here. The crop is at least not a confound of resolution:
+$[224,224]$ on a 256-pixel frame retains 76.6\% of the image, the same fraction as
+$[84,84]$ on PushT's 96-pixel frames, and at 20k steps the crop alone moved LIBERO by
+$-10$ pp (30\% against 40\%; $p=0.62$ over 20 episodes), i.e.\ nothing detectable.
+
+Three caveats bound the claim. Each LIBERO arm is a single training seed, so this is
+one realized model per arm rather than a statement about the seed distribution. All
+arms share one budget, chosen after a pilot: at 20k steps the recipe scored 5\%, at
+60k it scored 35\% (20 episodes each, $p=0.031$), so 60k is the cheapest budget at
+which the comparison is not simply measuring undertraining. And LIBERO is a second
+simulated benchmark, not a real robot.
+
 \subsection{The evaluation noise floor}
 \label{sec:noise}
 
@@ -627,8 +681,11 @@ argument for doing them before spending compute.
 
 \section{Limitations}
 
-\textbf{Single task, simulation only.} All experiments use PushT. Generalization to
-other environments is untested and is the most important open question.
+\textbf{Simulation only, and the second benchmark is thin.} Every experiment is in
+simulation. PushT carries the quantitative claims; LIBERO-10 is a single-seed,
+single-budget check whose role is to show that the sign of the configuration effect
+is benchmark-specific (\S\ref{sec:libero}), not to estimate its size on LIBERO.
+Generalization to other environments and to real hardware remains untested.
 
 \textbf{Five training seeds per cell.} Five seeds bound the seed-to-seed spread
 to 2.3--6.3 pp per cell, but five points give four degrees of freedom, so each
@@ -662,7 +719,7 @@ next to the published 65.4\% rather than treating the two as interchangeable.
 
 \begin{sloppypar}
 
-All training and evaluation scripts, the raw per-episode results for 146 evaluation
+All training and evaluation scripts, the raw per-episode results for 155 evaluation
 runs, the exported source patches, and the result tables are available at
 \url{https://github.com/JacksonHYD/vla-pusht-repro-artifact}, archived at
 \href{https://doi.org/10.5281/zenodo.24034427}{\nolinkurl{10.5281/zenodo.24034427}}. Model weights are
@@ -670,13 +727,18 @@ archived at \url{https://huggingface.co/JacksonHYD/pusht-repro-checkpoints}. The
 four source patches (deterministic convolution, per-batch RNG seeding, state-less
 ACT, per-episode step recording) are provided as a \texttt{.patch} file against
 LeRobot commit \texttt{7e241bd6}; without them the numbers below are not
-reproducible. Twenty training runs are reported: thirteen ran on a single RTX 4060
-Laptop and seven on an NVIDIA A10; \S\ref{sec:dose} reports a same-seed,
+reproducible. Twenty-five training runs are reported: fifteen ran on a single RTX 4060
+Laptop and ten on an NVIDIA A10; \S\ref{sec:dose} reports a same-seed,
 same-configuration control for that difference ($p=0.53$).
 
 \end{sloppypar}
 
 \begin{thebibliography}{99}
+
+\bibitem{libero}
+B. Liu, Y. Zhu, C. Gao, Y. Feng, Q. Liu, Y. Zhu, and P. Stone.
+\emph{LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning.}
+NeurIPS Datasets and Benchmarks, 2023.
 
 \bibitem{lerobot-dp}
 LeRobot. \emph{diffusion\_pusht} model card, huggingface.co/lerobot/diffusion\_pusht.
