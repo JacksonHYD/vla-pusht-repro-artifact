@@ -687,6 +687,22 @@ information gained to time spent. Each addresses a specific symptom.
 
 \section{Discussion}
 
+\textbf{What is, and is not, new.} The ingredients are not new. Random cropping is
+standard augmentation, BatchNorm's train/evaluation mismatch is textbook, and the
+published Diffusion Policy paper states both. A reader may therefore suspect that we
+have put numbers on folklore that everyone already applies. Three observations argue
+otherwise. The library's shipped defaults differ from the published recipe precisely
+in the field that turns out to matter most, and the upstream change that corrected
+two of the four fields left \texttt{crop\_shape} untouched \cite{pr3202}. Users who
+hit the resulting shortfall cannot diagnose it: the open issue that reports a low
+PushT score under the original training arguments has no answer eight months after it
+was filed \cite{gh3221}. And the papers we audited rarely state the values---of
+nineteen, six give the input crop or resolution and two the normalization layer
+(Appendix~\ref{app:audit})---so a reader cannot check whether two reported numbers
+were measured under the same convention. What is new here is not that these fields
+matter, but how much, that they interact, and that the sign of the effect depends on
+the benchmark.
+
 The distinction that matters is between two kinds of mismatch. An
 \emph{implementation defect} loses or reorders information: a field is dropped, a
 key is resorted, a code path is skipped. Such defects are in principle detectable
