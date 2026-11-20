@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""fig8：效应量森林图 —— 主效应、交互项与四个简单效应，种子层 bootstrap 95% 区间。
+"""fig8：效应量森林图 —— 主效应、交互项与四个简单效应。
 
-主效应与交互项用正文里的值（seed 层重采样 20000 次）；四个简单效应由同一方法算出：
-  crop @ GN关 +24.2 [18.3, 30.4]   crop @ GN开 +40.4 [35.2, 45.6]
-  GN @ crop关  -9.0 [-13.6, -4.0]  GN @ crop开  +7.2 [ 0.7, 13.5]
+数值**不写死**：从 figs/effects.json 读，那份由 paper/effect_sizes.py 用同一次
+bootstrap（种子层重采样 20000 次）算出，保证正文、表格与图完全一致。
+先跑：python paper/effect_sizes.py
 """
+import json
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -17,28 +19,30 @@ plt.rcParams.update({
 })
 
 BLUE, GREY, DARK = "#2B6CB0", "#8A8F98", "#2D3748"
+E = json.load(open("/mnt/f/vla/paper/figs/effects.json"))
 
-rows = [
-    ("", None, None, None),
-    ("crop (main)", 32.3, 28.3, 36.3),
-    ("GN + random backbone (main)", -0.9, -4.9, 3.1),
-    ("crop $\\times$ GN (interaction)", 16.2, 7.9, 24.3),
-    ("", None, None, None),
-    ("crop effect, GN off", 24.2, 18.3, 30.4),
-    ("crop effect, GN on", 40.4, 35.2, 45.6),
-    ("GN effect, crop off", -9.0, -13.6, -4.0),
-    ("GN effect, crop on", 7.2, 0.7, 13.5),
-]
-headers = {0: "main effects", 4: "simple effects"}
+order = [("crop_main", None), ("gn_main", None), ("interaction", None),
+         ("crop_gn_off", "simple effects"), ("crop_gn_on", None),
+         ("gn_crop_off", None), ("gn_crop_on", None)]
+
+rows = [("", None, None, None)]
+rows.append(("", None, None, None))                     # 组标题占一行
+for key, header in order:
+    if header:
+        rows.append(("", None, None, None))
+    d = E[key]
+    rows.append((d["label"], d["point"], d["lo"], d["hi"]))
 
 n = len(rows)
 fig, ax = plt.subplots(figsize=(122 * MM, 50 * MM))
 
+headers = {1: "main effects", 4: "simple effects"}
 for i, (label, pt, lo, hi) in enumerate(rows):
     y = n - 1 - i
     if pt is None:
-        ax.text(0.01, y, headers[i], transform=ax.get_yaxis_transform(),
-                fontsize=6.5, style="italic", color=GREY, ha="left", va="center")
+        if i in headers:
+            ax.text(0.01, y, headers[i], transform=ax.get_yaxis_transform(),
+                    fontsize=6.5, style="italic", color=GREY, ha="left", va="center")
         continue
     ax.errorbar(pt, y, xerr=[[pt - lo], [hi - pt]], fmt="o", ms=3.2, color=BLUE,
                 ecolor=BLUE, elinewidth=0.9, capsize=2.0, capthick=0.8, zorder=3)
@@ -60,4 +64,4 @@ ax.spines["left"].set_visible(False)
 fig.tight_layout()
 out = "/mnt/f/vla/paper/figs/fig8_forest.pdf"
 fig.savefig(out)
-print("saved", out)
+print("saved", out, "| interaction", E["interaction"])

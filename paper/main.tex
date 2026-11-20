@@ -40,7 +40,7 @@ accounts for the dominant share: enabling it alone raises success from 33.8\% to
 published recipe that cell reaches 65.2\%, against 64.5\% for the released
 reference checkpoint under the same protocol. The two settings interact: GroupNorm
 with a random backbone costs 9.0 pp on its own but adds 7.2 pp once cropping is
-enabled, an interaction of $+16.2$ pp (95\% interval $[+7.9, +24.3]$) that a
+enabled, an interaction of $+16.2$ pp (95\% interval $[+8.1, +24.2]$) that a
 one-factor-at-a-time sweep would read as a useless change. The gain belongs to
 cropping rather than to the particular crop size: success is 54.8 (two seeds), 58.0
 and 58.5\% at crops of 64, 72 and 84 pixels, and falls to 31.0\% (two seeds) when the
@@ -313,7 +313,7 @@ evaluation and several times smaller than the effects below; Figure~\ref{fig:see
 plots every seed against its cell mean. Main effects are
 $-0.9$ pp for GroupNorm with a random backbone and $+32.3$ pp for
 \texttt{crop\_shape}; the interaction is $+16.2$ pp, with a 95\% interval of
-$[+7.9, +24.3]$ obtained by resampling the five training seeds within each cell
+$[+8.1, +24.2]$ obtained by resampling the five training seeds within each cell
 (20000 draws). The interval excludes zero, and the corresponding interval for the
 crop main effect is $[+28.3, +36.3]$.
 

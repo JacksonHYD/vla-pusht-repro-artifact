@@ -1,0 +1,90 @@
+{
+ "crop_main": {
+  "label": "crop (main)",
+  "point": 32.3,
+  "lo": 28.3,
+  "hi": 36.3
+ },
+ "gn_main": {
+  "label": "GN + random backbone (main)",
+  "point": -0.9,
+  "lo": -4.9,
+  "hi": 3.1
+ },
+ "interaction": {
+  "label": "crop x GN (interaction)",
+  "point": 16.2,
+  "lo": 8.1,
+  "hi": 24.2
+ },
+ "crop_gn_off": {
+  "label": "crop effect, GN off",
+  "point": 24.2,
+  "lo": 18.3,
+  "hi": 30.4
+ },
+ "crop_gn_on": {
+  "label": "crop effect, GN on",
+  "point": 40.4,
+  "lo": 35.2,
+  "hi": 45.6
+ },
+ "gn_crop_off": {
+  "label": "GN effect, crop off",
+  "point": -9.0,
+  "lo": -13.6,
+  "hi": -4.0
+ },
+ "gn_crop_on": {
+  "label": "GN effect, crop on",
+  "point": 7.2,
+  "lo": 0.7,
+  "hi": 13.5
+ },
+ "cells": {
+  "b": {
+   "mean": 33.8,
+   "sd": 5.77,
+   "values": [
+    33.0,
+    25.5,
+    40.0,
+    38.5,
+    32.0
+   ]
+  },
+  "c": {
+   "mean": 58.0,
+   "sd": 5.28,
+   "values": [
+    55.00000000000001,
+    57.99999999999999,
+    65.5,
+    60.0,
+    51.5
+   ]
+  },
+  "g": {
+   "mean": 24.8,
+   "sd": 2.25,
+   "values": [
+    28.499999999999996,
+    25.0,
+    24.5,
+    23.0,
+    23.0
+   ]
+  },
+  "gc": {
+   "mean": 65.2,
+   "sd": 6.34,
+   "values": [
+    63.5,
+    69.5,
+    56.49999999999999,
+    63.5,
+    73.0
+   ]
+  }
+ }
+}

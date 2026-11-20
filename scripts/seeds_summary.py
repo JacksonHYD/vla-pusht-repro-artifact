@@ -83,11 +83,12 @@ if all(len(v) >= 2 for v in vals.values()):
 
     # 种子层 bootstrap：每格有放回地抽 5 个种子，重算交互项。
     # 这是论文里那个区间该用的口径——不确定性来自"换一批训练种子"，不是换评测初始状态。
+    # 抽样方式与 paper/effect_sizes.py 保持一致（同 seed、同 20000 次、同调用形式），
+    # 这样本文件和论文里的区间逐位相同，不会出现"两处差 0.2pp"的情况。
     random.seed(0)
     boots = []
-    for _ in range(10000):
-        s = {c: [random.choice(v) for _ in v] for c, v in vals.items()}
-        b = {c: st.mean(x) for c, x in s.items()}
+    for _ in range(20000):
+        b = {c: sum(random.choices(v, k=len(v))) / len(v) for c, v in vals.items()}
         boots.append((b[("GN开", "crop开")] - b[("GN开", "crop关")])
                      - (b[("GN关", "crop开")] - b[("GN关", "crop关")]))
     boots.sort()
