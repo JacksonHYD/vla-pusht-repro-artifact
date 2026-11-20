@@ -88,7 +88,9 @@ PushT is 65.4\% \cite{lerobot-dp}, whereas the same library with its shipped def
 looks entirely healthy. The two numbers come from different checkpoints, 175k and
 120k; the budget study in \S\ref{sec:budget} shows that doubling and extending ours
 moves the default cell by at most 2.0 pp, so the checkpoint difference cannot carry
-the gap.
+the gap. The symptom is not unrecorded: an open upstream issue reports a low PushT
+success rate under the original training arguments and has received no diagnosis
+since March 2026 \cite{gh3221}.
 
 \begin{figure}[t]
 \centering
@@ -156,6 +158,16 @@ RB2 \cite{rb2} quantifies a 20\% change when the same experiment is run in two
 different \emph{physical} laboratories and proposes local relative ranking. Our
 setting has zero physical variation (one machine, one room, identical hardware)
 and still exhibits a larger shift.
+
+\textbf{Auditing a benchmark's inputs.} A recent line of work audits what a
+benchmark supplies rather than the policies it scores: simulator contact artifacts
+that corrupt success labels \cite{simfail}, and instruction--trajectory mismatches
+in the demonstrations themselves \cite{instrtraj}. A separate literature asks how
+much of an imitation-learning result is attributable to hyperparameter choice
+\cite{hpselect,pragmatic}. Our question differs from both. The data, the simulator,
+the algorithm and the training budget are held fixed; what varies is the library
+configuration under which a published number is reproduced, and what we measure is
+the distance between two conventions that are both legal and both undocumented.
 
 \textbf{What is written down.} We inspected nineteen imitation-learning and
 vision-language-action method papers published between 2021 and 2025
@@ -437,7 +449,8 @@ The benefit is a plateau rather than a peak: 72 and 84 pixels agree to within
 accounts for essentially the whole effect of the field. The second seed at the two
 extremes shows the shape is not a single-seed artifact: 96 stays 27--35\% while 64
 moves 51.5--58.0\%, a spread consistent with the 2.3--6.3 pp seed-to-seed variation
-measured in \S\ref{sec:factorial}. What the curve does not resolve is where the
+measured in \S\ref{sec:factorial}; Figure~\ref{fig:dose_libero}(a) plots the sweep
+against the no-crop reference. What the curve does not resolve is where the
 plateau ends on the small side, or whether 72 and 84 are distinguishable at all
 (see the limitations).
 
@@ -450,6 +463,17 @@ treat them as interchangeable with the rest.
 
 \subsection{A second benchmark reverses the sign}
 \label{sec:libero}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/fig4_dose_libero.pdf}
+\caption{(a) Crop-size dose--response on PushT, 200 paired episodes per point, with
+two training seeds at the extremes; the dotted line is the no-crop cell (33.0\%).
+(b) The same contrast on LIBERO-10, 50 paired episodes per arm, one seed: the fields
+that are worth 31 pp on PushT cost 42 pp here. Error bars in (b) are Wilson 95\%
+intervals.}
+\label{fig:dose_libero}
+\end{figure}
 
 Everything above holds the task fixed. To ask whether the configuration effect is a
 property of the fields or of PushT, we repeated the defaults-versus-recipe contrast
@@ -739,6 +763,29 @@ same-configuration control for that difference ($p=0.53$).
 B. Liu, Y. Zhu, C. Gao, Y. Feng, Q. Liu, Y. Zhu, and P. Stone.
 \emph{LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning.}
 NeurIPS Datasets and Benchmarks, 2023.
+
+\bibitem{gh3221}
+Hugging Face. \emph{pusht task success rate is low after trained 300k in original
+arguments.} LeRobot issue 3221, opened March 2026, unresolved at the time of
+writing. \url{https://github.com/huggingface/lerobot/issues/3221}
+
+\bibitem{simfail}
+A. Zhou, J. Wu, X. Zhou, Y. Huo, et al.
+\emph{When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in
+Simulated Robot Benchmarks.} arXiv:2610.41857, 2026.
+
+\bibitem{instrtraj}
+S. Holk, R. Takanami, T. Matsushima, Y. Iwasawa, et al.
+\emph{Auditing Instruction--Trajectory Mismatches in Multimodal Robot
+Demonstrations.} arXiv:2608.07895, 2026.
+
+\bibitem{hpselect}
+L. Hussenot, M. Andrychowicz, D. Vincent, R. Dadashi, et al.
+\emph{Hyperparameter Selection for Imitation Learning.} arXiv:2105.12034, 2021.
+
+\bibitem{pragmatic}
+K. Arulkumaran and D. Ogawa Lillrank.
+\emph{A Pragmatic Look at Deep Imitation Learning.} arXiv:2108.01867, 2021.
 
 \bibitem{lerobot-dp}
 LeRobot. \emph{diffusion\_pusht} model card, huggingface.co/lerobot/diffusion\_pusht.
