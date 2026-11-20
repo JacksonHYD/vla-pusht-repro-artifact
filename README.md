@@ -40,11 +40,14 @@ alone and gains 7.2 pp once cropping is on (interaction +16.2 pp, 95 % interval
 
 ### Crop size: a plateau, not a magic number
 
-200 paired episodes per point, one training seed each:
+200 paired episodes per point; the two extreme values are trained with two seeds,
+the plateau values with one:
 
 | `crop_shape` | 64 | 72 | 84 | 96 |
 |---|---|---|---|---|
-| Success | 51.5 % | 58.0 % | 58.5 % | 35.0 % |
+| seed 100k | 51.5 % | 58.0 % | 58.5 % | 35.0 % |
+| seed 200k | 58.0 % | --- | --- | 27.0 % |
+| mean ± sd | 54.8 ± 4.6 | 58.0 | 58.5 | 31.0 ± 5.7 |
 
 On a 96-pixel frame a crop of 96 is the identity transform, and that arm is
 statistically indistinguishable from no crop at all (33.0 %, exact McNemar

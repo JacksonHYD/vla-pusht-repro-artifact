@@ -42,10 +42,10 @@ reference checkpoint under the same protocol. The two settings interact: GroupNo
 with a random backbone costs 9.0 pp on its own but adds 7.2 pp once cropping is
 enabled, an interaction of $+16.2$ pp (95\% interval $[+7.9, +24.3]$) that a
 one-factor-at-a-time sweep would read as a useless change. The gain belongs to
-cropping rather than to the particular crop size: success is 51.5, 58.0 and 58.5\%
-at crops of 64, 72 and 84 pixels, and falls to 35.0\% when the crop spans the full
-96-pixel frame, statistically indistinguishable from not cropping at all
-(33.0\%, $p=0.73$). Averaged over five training seeds per cell, the seed-to-seed
+cropping rather than to the particular crop size: success is 54.8 (two seeds), 58.0
+and 58.5\% at crops of 64, 72 and 84 pixels, and falls to 31.0\% (two seeds) when the
+crop spans the full 96-pixel frame, no better than not cropping at all
+(33.0\%, $p=0.73$ at the shared seed). Averaged over five training seeds per cell, the seed-to-seed
 standard deviation is 2.3--6.3 pp (pooled 5.2 pp),
 comparable to the 3.4 pp sampling error of a 200-episode evaluation. Training budget is not the lever beyond the operating point: $2\times$ and
 $6\times$ more optimization produce no measurable gain, whereas cutting the budget to
@@ -401,17 +401,19 @@ second model family: an ACT policy trained for $6\times$ longer (0.8M $\rightarr
 
 \begin{table}[t]
 \centering
-\caption{Crop-size sweep, 200 paired episodes per point, one training seed
-(100000) each. All four arms share the configuration of the crop-on, GroupNorm-off
-cell; only \texttt{crop\_shape} changes. On a 96-pixel frame, a crop of 96 is the
-identity transform.}
+\caption{Crop-size sweep, 200 paired episodes per point. All arms share the
+configuration of the crop-on, GroupNorm-off cell; only \texttt{crop\_shape} changes.
+The two extreme values (64 and 96) are trained with two seeds, the plateau values
+with one. On a 96-pixel frame, a crop of 96 is the identity transform.}
 \label{tab:dose}
 \begin{tabular}{lcccc}
 \toprule
 \texttt{crop\_shape} & $[64,64]$ & $[72,72]$ & $[84,84]$ & $[96,96]$ \\
 \midrule
-Success (\%)    & 51.5 & 58.0 & 58.5 & 35.0 \\
-Wilson 95\%     & [44.6, 58.3] & [51.1, 64.6] & [51.6, 65.1] & [28.7, 41.8] \\
+seed 100k       & 51.5 & 58.0 & 58.5 & 35.0 \\
+seed 200k       & 58.0 & --- & --- & 27.0 \\
+\midrule
+mean $\pm$ sd   & $54.8\pm4.6$ & 58.0 & 58.5 & $\mathbf{31.0\pm5.7}$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -420,13 +422,16 @@ Table~\ref{tab:dose} separates two claims that the factorial design cannot:
 that cropping helps, and that 84 pixels is the value that helps. The second is
 false. The field behaves as a training-time augmentation and a border removal, not
 as a change of resolution: at $[96,96]$ the transform is the identity on a
-96-pixel frame, and that arm lands at 35.0\%, statistically indistinguishable from
-the 33.0\% of the no-crop cell (35 versus 39 discordant outcomes, exact McNemar
-$p=0.73$). The benefit is a plateau rather than a peak: 72 and 84 pixels agree to
-within 0.5 pp, and the drop from 84 to 96 (76 versus 29 discordant, $p=5\times10^{-6}$)
-accounts for essentially the whole effect of the field. What the curve does not
-resolve is where the plateau ends on the small side; 64 pixels costs 6.5 pp against
-72, a difference this design cannot separate from seed noise with one seed per point
+96-pixel frame, and that arm averages 31.0\% over two seeds, no better than---and
+numerically below---the 33.0\% of the no-crop cell (at seed 100k, 35 versus 39
+discordant outcomes, exact McNemar $p=0.73$; at seed 200k the arm scores 27.0\%).
+The benefit is a plateau rather than a peak: 72 and 84 pixels agree to within
+0.5 pp, and the drop from 84 to 96 (76 versus 29 discordant, $p=5\times10^{-6}$)
+accounts for essentially the whole effect of the field. The second seed at the two
+extremes shows the shape is not a single-seed artifact: 96 stays 27--35\% while 64
+moves 51.5--58.0\%, a spread consistent with the 2.3--6.3 pp seed-to-seed variation
+measured in \S\ref{sec:factorial}. What the curve does not resolve is where the
+plateau ends on the small side, or whether 72 and 84 are distinguishable at all
 (see the limitations).
 
 \textbf{Hardware control.} The $[84,84]$ arm was retrained on a second GPU
@@ -632,10 +637,11 @@ perfectly matched: the full-recipe cell uses seeds 100k/300k/400k/500k/600k whil
 others use 100k--500k, so three of the four contrasts have fewer than five exact
 per-seed pairs.
 
-\textbf{The crop-size sweep is single-seed.} Each of the four crop sizes is one
-training run, so Table~\ref{tab:dose} supports a statement about the shape of the
-curve (a plateau and a cliff) but not about differences of a few points within the
-plateau.
+\textbf{The crop-size sweep is only partially replicated.} The two extreme values,
+64 and 96 pixels, are trained with two seeds; the plateau values 72 and 84 with one
+each. Table~\ref{tab:dose} therefore supports the shape of the curve (a plateau and a
+cliff, both reproduced across seeds at the extremes) but not differences of a few
+points within the plateau, nor the exact width of the plateau's left edge.
 
 \textbf{The budget study is single-seed.} Table~\ref{tab:budget},
 Table~\ref{tab:curve} and the ACT budgets use one training seed each. They are
