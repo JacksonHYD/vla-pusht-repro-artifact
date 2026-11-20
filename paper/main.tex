@@ -318,8 +318,10 @@ $[+7.9, +24.3]$ obtained by resampling the five training seeds within each cell
 crop main effect is $[+28.3, +36.3]$.
 
 The two settings are not independent switches. GroupNorm with a random backbone
-alone costs 9.0 pp, yet in the crop-on column it gains 7.2 pp;
-\texttt{crop\_shape} is worth 24.2 pp without GroupNorm and 40.4 pp with it. A
+alone costs 9.0 pp $[-13.6, -4.0]$, yet in the crop-on column it gains 7.2 pp
+$[+0.7, +13.5]$; \texttt{crop\_shape} is worth 24.2 pp $[+18.3, +30.4]$ without
+GroupNorm and 40.4 pp $[+35.2, +45.6]$ with it. Figure~\ref{fig:forest} collects all
+seven intervals. A
 sweep that started from the defaults and changed one field at a time would have
 measured the GroupNorm change as harmful and stopped, and a practitioner who changed
 only the crop would capture about three quarters of the gain the full recipe
@@ -330,6 +332,17 @@ five crop-off seeds ($p=0.0009$, $0.0005$, $0.047$) and absent in the other two
 ($p=0.36$, $1.0$); with crop on it is decisive in one of four pairs ($p=0.018$) and
 absent in the rest ($p=0.082$, $0.45$, $0.53$). Table~\ref{tab:paired} reports the
 seed-100000 pair only, which is the conservative one for GroupNorm.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\linewidth]{figs/fig8_forest.pdf}
+\caption{Every effect in Table~\ref{tab:factorial}, with a 95\% interval obtained by
+resampling the five training seeds within each cell (20000 draws). The two main
+effects point in opposite directions and the interaction is positive; the crop effect
+is larger in the cell where GroupNorm is on. Intervals that cross zero are drawn as
+such rather than trimmed.}
+\label{fig:forest}
+\end{figure}
 
 Replication across seeds is marginal, not per-episode. Two seeds of the crop-on
 cell agree on only 104 of 200 outcomes even though their rates differ by three
