@@ -284,11 +284,33 @@ GroupNorm on (random backbone)    & $24.8\pm2.3$ & $\mathbf{65.2\pm6.3}$ \\
 \end{tabular}
 \end{table}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/fig5_seeds_budget.pdf}
+\caption{(a) Every training seed, five per cell, with the cell mean (bar) and one
+standard deviation (whisker): the between-cell differences are four to seven times
+the within-cell spread. (b) The full-recipe policy against training budget, 200 paired
+episodes per checkpoint; the dotted line is the library default at 120k steps and the
+small labels are exact McNemar tests against the 120k checkpoint.}
+\label{fig:seeds}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\linewidth]{figs/fig6_loss.pdf}
+\caption{Training loss of the four configurations (seed 100000, moving average). All
+four decay below $0.01$ and none of them orders the configurations correctly: the
+full recipe, which is 31 pp better at evaluation, ends with a loss about three times
+the default cell's. A practitioner watching the loss would see four healthy runs.}
+\label{fig:loss}
+\end{figure}
+
 Table~\ref{tab:factorial} reports the $2\times2$, averaged over five training
 seeds per cell. Seed-to-seed standard deviations range from 2.3 to 6.3 pp (pooled
 descriptively to 5.2 pp; four degrees of freedom per cell do not support a test of
 homogeneity), the same order as the 3.1--3.5 pp binomial standard error of a 200-episode
-evaluation and several times smaller than the effects below. Main effects are
+evaluation and several times smaller than the effects below; Figure~\ref{fig:seeds}(a)
+plots every seed against its cell mean. Main effects are
 $-0.9$ pp for GroupNorm with a random backbone and $+32.3$ pp for
 \texttt{crop\_shape}; the interaction is $+16.2$ pp, with a 95\% interval of
 $[+7.9, +24.3]$ obtained by resampling the five training seeds within each cell
@@ -357,7 +379,8 @@ trained from scratch rather than from ImageNet weights \cite{chi-dp}. What we
 measure is the distance between that documented recipe and the defaults the library
 actually ships, together with the fact that a run under the defaults is
 indistinguishable from a healthy one by every signal a practitioner normally
-checks: the loss converges, the episode budget is unchanged, and nothing warns.
+checks: the loss converges, the episode budget is unchanged, and nothing warns
+(Figure~\ref{fig:loss}).
 
 \textbf{An upstream fix that misses this field.} The library's default for the
 image encoder and for GroupNorm was changed in a merged pull request in May 2026,
@@ -403,7 +426,7 @@ $p$ vs 120k    & $1.2\times10^{-7}$ & 0.025 & --- & 0.21 & 0.67 \\
 
 Table~\ref{tab:budget} compares two training budgets at matched evaluation. The
 crop-only cell produces \emph{exactly} the same number of successes at both budgets
-(110/200). The five-checkpoint sweep for the full recipe, re-measured at 200 episodes
+(110/200). The five-checkpoint sweep for the full recipe (Figure~\ref{fig:seeds}b), re-measured at 200 episodes
 rather than 50 (Table~\ref{tab:curve}), is the sharper test: success rises steeply to
 120k steps and then stops. Against the 120k checkpoint on the same 200 initial
 states, 40k and 80k are decisively worse (68 versus 19 and 55 versus 33 discordant
@@ -929,7 +952,8 @@ B.~Recht, R.~Roelofs, L.~Schmidt, V.~Shankar.
 A field counts as reported only if the paper states a value (or a table from which
 the value follows). A passing mention, a value that appears only in a description of
 another method, or a string inside a dataset name does not count. Partial marks
-denote a value given for only part of the setup.
+denote a value given for only part of the setup. Figure~\ref{fig:audit} summarises the
+outcome and Table~\ref{tab:audit} gives the per-paper detail.
 
 \captionof{table}{Which of the four configuration fields each paper states with a value.
 Full credit is 1, partial credit 0.5, and the totals below are sums of credit.}
@@ -966,5 +990,14 @@ Total (of 19) & 6.0 & 10.0 & 15.5 & 2.0 \\
 \end{tabular}
 \end{center}
 
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.62\linewidth]{figs/fig7_audit.pdf}
+\caption{Reporting rate for the four fields, nineteen papers, partial credit for a
+value given for only part of the setup. The two fields our factorial separates are
+the two that are almost never stated: the normalization layer is documented by two
+papers and the input crop by six.}
+\label{fig:audit}
+\end{figure}
 
 \end{document}
