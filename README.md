@@ -10,7 +10,7 @@ Configuration, Compute and Sampling in a Robot Learning Benchmark"*.
 | Path | Contents |
 |---|---|
 | `paper/` | manuscript source and figures |
-| `results/eval/` | 141 `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every evaluation reported in the paper |
+| `results/eval/` | 180 `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every evaluation reported in the paper |
 | `patches/` | four source patches against LeRobot `7e241bd6`, without which the numbers are not reproducible |
 | `scripts/` | training, evaluation and statistics scripts |
 | `训练结果汇总.md` | the consolidated result tables |
