@@ -46,8 +46,9 @@ cropping rather than to the particular crop size: success is 54.8 (two seeds), 5
 and 58.5\% at crops of 64, 72 and 84 pixels, and falls to 31.0\% (two seeds) when the
 crop spans the full 96-pixel frame, no better than not cropping at all
 (33.0\%, $p=0.73$ at the shared seed). The direction of the effect is not a property
-of the fields: on a second benchmark (LIBERO-10) the same recipe \emph{loses} 42 pp
-against the library defaults (32.0\% versus 74.0\%, paired $p=5.7\times10^{-6}$), so
+of the fields: on a second benchmark (LIBERO-10) the same recipe \emph{loses} 37 pp
+against the library defaults (33.0\% versus 70.0\% over two training seeds; the
+per-seed jumps are decisive at $p=5.7\times10^{-6}$ and $8.6\times10^{-4}$), so
 configuration gains do not transfer between benchmarks even in sign. Averaged over five training seeds per cell, the seed-to-seed
 standard deviation is 2.3--6.3 pp (pooled 5.2 pp),
 comparable to the 3.4 pp sampling error of a 200-episode evaluation. Training budget is not the lever beyond the operating point: $2\times$ and
@@ -120,7 +121,7 @@ This paper makes five contributions:
         72 and 84 pixels and a collapse to the no-crop level once the crop spans the
         whole frame (\S\ref{sec:dose}).
   \item A cross-benchmark check on LIBERO-10 showing that the same recipe
-        \emph{loses} 42 pp there while gaining 31 pp on PushT, with the damage
+        \emph{loses} 37 pp there while gaining 31 pp on PushT, with the damage
         attributable to GroupNorm with a randomly initialized backbone rather than
         to the crop (\S\ref{sec:libero}).
   \item Four budget comparisons across two model families showing that training
@@ -505,9 +506,10 @@ treat them as interchangeable with the rest.
 \includegraphics[width=\linewidth]{figs/fig4_dose_libero.pdf}
 \caption{(a) Crop-size dose--response on PushT, 200 paired episodes per point, with
 two training seeds at the extremes; the dotted line is the no-crop cell (33.0\%).
-(b) The same contrast on LIBERO-10, 50 paired episodes per arm, one seed: the fields
-that are worth 31 pp on PushT cost 42 pp here. Error bars in (b) are Wilson 95\%
-intervals.}
+(b) The same contrast on LIBERO-10, 50 paired episodes per arm: the two
+configurations that carry the claim are each trained with two seeds (small dots),
+the GroupNorm-only arm with one. The fields that are worth 31 pp on PushT cost 37 pp
+here.}
 \label{fig:dose_libero}
 \end{figure}
 
@@ -519,41 +521,46 @@ the same policy for 60k steps at batch 16 and evaluating five episodes per task
 
 \begin{table}[t]
 \centering
-\caption{LIBERO-10, 50 paired episodes per arm, one training seed (100000), 60k
-steps. The three arms differ only in the named configuration fields. $p$ is the
-exact McNemar test against the library defaults.}
+\caption{LIBERO-10, 50 paired episodes per arm, 60k training steps. The three arms
+differ only in the named configuration fields. $p$ is the exact McNemar test against
+the library defaults at the same training seed; both seeds are decisive for the
+recipe.}
 \label{tab:libero}
-\begin{tabular}{lccc}
+\begin{tabular}{lcccc}
 \toprule
-Arm & Success & Wilson 95\% & $p$ vs defaults \\
+Arm & seed 100k & seed 200k & mean & $p$ vs defaults \\
 \midrule
-library defaults & 74.0\% (37/50) & [60.4, 84.1] & --- \\
-GroupNorm + random backbone & 34.0\% (17/50) & [22.4, 47.8] & $3.6\times10^{-5}$ \\
-\quad + \texttt{crop\_shape}$=[224,224]$ (recipe) & 32.0\% (16/50) & [20.8, 45.8] & $5.7\times10^{-6}$ \\
+library defaults & 74.0\% & 66.0\% & $70.0\pm5.7$ & --- \\
+GroupNorm + random backbone & 34.0\% & --- & 34.0 & $3.6\times10^{-5}$ \\
+\quad + \texttt{crop\_shape}$=[224,224]$ (recipe) & 32.0\% & 34.0\% & $33.0\pm1.4$ & $5.7\times10^{-6}$ / $8.6\times10^{-4}$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 On PushT the published recipe beats the library defaults by 31.4 pp (65.2 against
-33.8). On LIBERO the same two fields cost 42 pp: 32.0\% against 74.0\%, 22 versus 1
-discordant episodes ($p=5.7\times10^{-6}$). The sign of the effect reverses, and both
-directions are decisive. A practice that is worth thirty points on one benchmark
-costs forty on another; neither number is knowable without measuring it.
+33.8). On LIBERO the same two fields cost 37 pp: 33.0\% against 70.0\%, averaged over
+two training seeds. The per-seed gaps are 42 pp (22 versus 1 discordant episodes,
+$p=5.7\times10^{-6}$) and 32 pp (19 versus 3, $p=8.6\times10^{-4}$), so the direction
+does not depend on which seed is drawn. A practice that is worth thirty points on one
+benchmark costs thirty-five on another; neither number is knowable without measuring
+it.
 
 The decomposition names the culprit. GroupNorm with a random backbone alone scores
-34.0\%, statistically identical to the full recipe (17 versus 16 successes, exact
-McNemar $p=1$), so the normalization-and-initialization pair is what transfers badly;
-the crop is inert here. The crop is at least not a confound of resolution:
-$[224,224]$ on a 256-pixel frame retains 76.6\% of the image, the same fraction as
-$[84,84]$ on PushT's 96-pixel frames, and at 20k steps the crop alone moved LIBERO by
-$-10$ pp (30\% against 40\%; $p=0.62$ over 20 episodes), i.e.\ nothing detectable.
+34.0\%, statistically identical to the full recipe at the shared seed (17 versus 16
+successes, exact McNemar $p=1$), so the normalization-and-initialization pair is what
+transfers badly; the crop is inert here. The crop is at least not a confound of
+resolution: $[224,224]$ on a 256-pixel frame retains 76.6\% of the image, the same
+fraction as $[84,84]$ on PushT's 96-pixel frames, and at 20k steps the crop alone
+moved LIBERO by $-10$ pp (30\% against 40\%; $p=0.62$ over 20 episodes), i.e.\
+nothing detectable.
 
-Three caveats bound the claim. Each LIBERO arm is a single training seed, so this is
-one realized model per arm rather than a statement about the seed distribution. All
-arms share one budget, chosen after a pilot: at 20k steps the recipe scored 5\%, at
-60k it scored 35\% (20 episodes each, $p=0.031$), so 60k is the cheapest budget at
-which the comparison is not simply measuring undertraining. And LIBERO is a second
-simulated benchmark, not a real robot.
+Two caveats bound the claim. The two configurations that carry it are trained with two
+seeds each ($70.0\pm5.7$ and $33.0\pm1.4$); the GroupNorm-only arm has one, which is
+enough to place it next to the recipe but not to pin its own spread. All arms share
+one budget, chosen after a pilot: at 20k steps the recipe scored 5\%, at 60k it scored
+35\% (20 episodes each, $p=0.031$), so 60k is the cheapest budget at which the
+comparison is not simply measuring undertraining. LIBERO is also a second simulated
+benchmark, not a real robot.
 
 \subsection{The evaluation noise floor}
 \label{sec:noise}
@@ -758,7 +765,7 @@ argument for doing them before spending compute.
 \section{Limitations}
 
 \textbf{Simulation only, and the second benchmark is thin.} Every experiment is in
-simulation. PushT carries the quantitative claims; LIBERO-10 is a single-seed,
+simulation. PushT carries the quantitative claims; LIBERO-10 is a two-seed,
 single-budget check whose role is to show that the sign of the configuration effect
 is benchmark-specific (\S\ref{sec:libero}), not to estimate its size on LIBERO.
 Generalization to other environments and to real hardware remains untested.

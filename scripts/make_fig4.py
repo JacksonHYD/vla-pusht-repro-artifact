@@ -70,27 +70,27 @@ ax1.legend(frameon=False, fontsize=6, loc="lower left")
 ax1.set_title("(a) crop dose--response", fontsize=7.5, pad=3)
 
 # ---------------- (b) LIBERO ----------------
-arms = [("defaults", "libero_default_s100k_60k_ep5_t10"),
-        ("GN + random\nbackbone", "libero_gn_s100k_60k_ep5_t10"),
-        ("recipe\n(+crop 224)", "libero_recipe224_s100k_60k_ep5_t10")]
-vals, lo_e, hi_e = [], [], []
-for _, tag in arms:
-    r, n = rate(tag)
-    k = round(r * n / 100)
-    lo, hi = wilson(k, n)
-    vals.append(r)
-    lo_e.append(r - lo)
-    hi_e.append(hi - r)
+arms = [("defaults", ["libero_default_s100k_60k_ep5_t10", "libero_default_s200k_60k_ep5_t10"]),
+        ("GN + random\nbackbone", ["libero_gn_s100k_60k_ep5_t10"]),
+        ("recipe\n(+crop 224)", ["libero_recipe224_s100k_60k_ep5_t10",
+                                  "libero_recipe224_s200k_60k_ep5_t10"])]
+means, dots = [], []
+for _, tags in arms:
+    v = [rate(t)[0] for t in tags]
+    means.append(sum(v) / len(v))
+    dots.append(v)
 
-ax2.bar(range(3), vals, width=0.55, color=[GREY, BLUE, BLUE], zorder=2,
-        yerr=[lo_e, hi_e], capsize=2.0,
-        error_kw={"lw": 0.7, "ecolor": "k", "capthick": 0.7})
-for i, v in enumerate(vals):
-    ax2.text(i, v + hi_e[i] + 2.5, "%.1f" % v, ha="center", va="bottom", fontsize=6.5)
+ax2.bar(range(3), means, width=0.55, color=[GREY, BLUE, BLUE], zorder=2)
+for i, v in enumerate(dots):
+    xs = [i + (j - (len(v) - 1) / 2) * 0.18 for j in range(len(v))]
+    ax2.scatter(xs, v, s=10, color="white", edgecolors="k", linewidths=0.6, zorder=4)
+ax2.text(0, means[0] + 3, "%.1f" % means[0], ha="center", va="bottom", fontsize=6.5)
+ax2.text(1, means[1] + 3, "%.1f" % means[1], ha="center", va="bottom", fontsize=6.5)
+ax2.text(2, means[2] + 3, "%.1f" % means[2], ha="center", va="bottom", fontsize=6.5)
 ax2.set_xticks(range(3))
 ax2.set_xticklabels([a[0] for a in arms], fontsize=6.5)
 ax2.set_ylim(0, 100)
-ax2.set_ylabel("success rate (%), 50 episodes")
+ax2.set_ylabel("success rate (%), 50 episodes", labelpad=2)
 ax2.set_title("(b) LIBERO-10, same recipe", fontsize=7.5, pad=3)
 
 for ax in (ax1, ax2):
@@ -99,4 +99,4 @@ for ax in (ax1, ax2):
 
 fig.tight_layout(w_pad=1.6)
 fig.savefig(OUT)
-print("saved", OUT, "| dose means", mean, "| libero", vals)
+print("saved", OUT, "| dose means", mean, "| libero", means, "| dots", dots)

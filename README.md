@@ -65,16 +65,18 @@ Full-recipe policy, 200 paired episodes per checkpoint, one seed:
 
 ### A second benchmark reverses the sign
 
-LIBERO-10, 50 paired episodes per arm, 60k steps, one seed:
+LIBERO-10, 50 paired episodes per arm, 60k steps; the two configurations that
+carry the claim use two training seeds each:
 
-| Arm | Success | p vs defaults |
-|---|---|---|
-| library defaults | **74.0 %** (37/50) | --- |
-| GroupNorm + random backbone | 34.0 % (17/50) | 3.6e-5 |
-| + `crop_shape=[224,224]` (recipe) | 32.0 % (16/50) | 5.7e-6 |
+| Arm | seed 100k | seed 200k | mean | p vs defaults |
+|---|---|---|---|---|
+| library defaults | 74.0 % | 66.0 % | **70.0 ± 5.7** | --- |
+| GroupNorm + random backbone | 34.0 % | --- | 34.0 | 3.6e-5 |
+| + `crop_shape=[224,224]` (recipe) | 32.0 % | 34.0 % | **33.0 ± 1.4** | 5.7e-6 / 8.6e-4 |
 
-The recipe that gains 31 pp on PushT costs 42 pp here; the damage is attributable to
-GroupNorm with a randomly initialized backbone, not to the crop.
+The recipe that gains 31 pp on PushT costs 37 pp here, and both seeds are decisive;
+the damage is attributable to GroupNorm with a randomly initialized backbone, not to
+the crop.
 
 ## Hardware
 
