@@ -71,12 +71,14 @@ carry the claim use two training seeds each:
 | Arm | seed 100k | seed 200k | mean | p vs defaults |
 |---|---|---|---|---|
 | library defaults | 74.0 % | 66.0 % | **70.0 ± 5.7** | --- |
-| GroupNorm + random backbone | 34.0 % | --- | 34.0 | 3.6e-5 |
+| + random backbone (BatchNorm) | 54.0 % | --- | 54.0 | 0.021 |
+| + GroupNorm | 34.0 % | --- | 34.0 | 3.6e-5 |
 | + `crop_shape=[224,224]` (recipe) | 32.0 % | 34.0 % | **33.0 ± 1.4** | 5.7e-6 / 8.6e-4 |
 
-The recipe that gains 31 pp on PushT costs 37 pp here, and both seeds are decisive;
-the damage is attributable to GroupNorm with a randomly initialized backbone, not to
-the crop.
+The recipe that gains 31 pp on PushT costs 37 pp here, and both seeds are decisive.
+Adding one field at a time splits the shortfall into two equal 20 pp steps: random
+initialization (with BatchNorm) costs 20 pp, and swapping BatchNorm for GroupNorm
+costs another 20 pp (p = 0.021 each). The crop adds nothing at this budget.
 
 ## Hardware
 
