@@ -694,6 +694,14 @@ perfectly matched: the full-recipe cell uses seeds 100k/300k/400k/500k/600k whil
 others use 100k--500k, so contrasts involving the full recipe have fewer than five exact
 training-seed pairs.
 
+\textbf{Training is not bit-reproducible.} Two runs with the same configuration and
+seed (\texttt{crop\_shape}$=[84,84]$, seed 100000, 120k steps) scored 55.0\% and
+58.5\% on the same 200 initial states. Evaluation is bit-identical across processes
+because of the patches; training is not, and we did not attempt to pin it, so
+runtime kernel selection and the order of data-loading operations remain free to
+differ. The 3.5 pp gap lies inside the 2.3--6.3 pp seed-to-seed spread, which means
+the seed-level intervals here cover both changing the seed and repeating the run.
+
 \textbf{The crop-size sweep is only partially replicated.} The two extreme values,
 64 and 96 pixels, are trained with two seeds; the intermediate values 72 and 84 with one
 each. The contrast between the two extremes appears in both seeds (Table~\ref{tab:dose}).
