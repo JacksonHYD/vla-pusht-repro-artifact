@@ -52,7 +52,10 @@ the plateau values with one:
 On a 96-pixel frame a crop of 96 is the identity transform, and that arm is
 statistically indistinguishable from no crop at all (33.0 %, exact McNemar
 `p = 0.73`). Crop 84 against crop 96 is decisive (76 vs 29 discordant,
-`p = 5e-6`).
+`p = 5e-6`). A `[84,84]` arm trained with **center crops** (`crop_is_random=false`)
+scores 37.5 %, indistinguishable from the full-frame crop (p = 0.66) and 21 pp below
+the same crop with random placement (p = 1.1e-5): the gain comes from random
+placement, not from a narrower field of view.
 
 ### Training budget matters only below the operating point
 

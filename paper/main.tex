@@ -484,6 +484,14 @@ moves 51.5--58.0\%, a spread consistent with the 2.3--6.3 pp seed-to-seed variat
 measured in \S\ref{sec:factorial}; Figure~\ref{fig:dose_libero}(a) plots the sweep
 against the no-crop reference. The intermediate observations do not determine the width or location of a plateau.
 
+The gain requires the random placement, not the smaller field of view. A $[84,84]$
+arm trained with center crops (	exttt{crop\_is\_random}$\,=\,$false) and
+evaluated under the same protocol scores 37.5\%, indistinguishable from the
+full-frame crop (40 versus 45 discordant, $p=0.66$) and 21 pp below the same crop
+with random placement (66 versus 24, $p=1.1	imes10^{-5}$). Cropping helps because
+each frame is seen at a different offset during training, not because a narrower
+field of view is intrinsically easier to control.
+
 \textbf{Hardware control.} The $[84,84]$ arm was retrained on a second GPU
 (NVIDIA A10, 24~GiB) so that the training here is internally consistent; it scores
 58.5\%, against 55.0\% for the same configuration and seed trained on the RTX 4060
@@ -497,7 +505,7 @@ Table~\ref{tab:factorial} used the A10. This control compares the two GPUs for o
 \centering
 \includegraphics[width=\linewidth]{figs/fig4_dose_libero.pdf}
 \caption{(a) Crop-size dose--response on PushT, 200 paired episodes per point, with
-two training seeds at the extremes; the dotted line is the no-crop cell (33.0\%).
+two training seeds at the extremes; the dotted line is the no-crop cell (33.0\%), and the open diamond is the $[84,84]$ arm trained with center crops.
 (b) LIBERO-10, 50 paired episodes per arm, adding one field at a time: random
 backbone initialization, then GroupNorm, then the area-matched crop. The first two
 steps cost 20 pp each and are individually significant; cropping adds nothing. Dots
