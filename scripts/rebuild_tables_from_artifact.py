@@ -4,6 +4,7 @@ import csv
 import itertools
 import json
 import math
+import random
 import re
 import statistics as stats
 import sys
@@ -67,11 +68,25 @@ def paired(label, a, b, published):
     return f"{wins}/{losses}", f"{p:.8g}"
 
 
+def paired_bootstrap_ci(diffs, seed=42, n_draws=20000):
+    rng = random.Random(seed)
+    n = len(diffs)
+    boots = sorted(100.0 * sum(diffs[rng.randrange(n)] for _ in range(n)) / n for _ in range(n_draws))
+    return boots[int(0.025 * n_draws)], boots[int(0.975 * n_draws)]
+
+
+def sign_flip_p(diffs, seed=42, n_draws=20000):
+    rng = random.Random(seed)
+    obs = abs(sum(diffs))
+    ge = sum(abs(sum(d if rng.getrandbits(1) else -d for d in diffs)) >= obs for _ in range(n_draws))
+    return (ge + 1) / (n_draws + 1)
+
+
 def factorial():
     table("PushT DP at 120k steps (200 episodes per training seed)",
           "Arm", "Training seeds (k)", "Success (%) by seed", "Mean +/- SD (%)",
-          "t(4) 95% CI", "Seed bootstrap 95% CI")
-    first, means = {}, {}
+          "Single-cell t(4) 95% CI", "Seed bootstrap 95% CI")
+    first, means, by_seed = {}, {}, {}
     for arm, counts, mean, sd, intervals in (
         ("baseline", [66, 51, 80, 77, 64], 33.8, 5.8, [26.6, 41.0, 29.4, 38.1]),
         ("crop_only", [110, 116, 131, 120, 103], 58.0, 5.3, [51.4, 64.6, 54.1, 62.3]),
@@ -80,12 +95,15 @@ def factorial():
     ):
         seeds = [100, 300, 400, 500, 600] if arm == "gn_crop" else [100, 200, 300, 400, 500]
         rates = []
+        by_seed[arm] = {}
         for seed, count in zip(seeds, counts):
             suffix = "" if seed == 100 else f"_s{seed}k"
             flags = outcomes(f"dp_ab_{arm}{suffix}_200", count)
             if seed == 100:
                 first[arm] = flags
-            rates.append(rate(flags))
+            r = rate(flags)
+            rates.append(r)
+            by_seed[arm][seed] = r
         m, s = stats.mean(rates), stats.stdev(rates)
         means[arm] = m
         half_width = 2.776445105 * s / math.sqrt(5)
@@ -100,7 +118,23 @@ def factorial():
             f"[{bounds[2]:.1f}, {bounds[3]:.1f}]")
     interaction = means["gn_crop"] - means["gn_only"] - means["crop_only"] + means["baseline"]
     check("DP interaction", interaction, 16.2)
-    print(f"\nCrop-by-backbone interaction: {interaction:+.1f} pp.")
+    matched = [by_seed["gn_crop"][s] - by_seed["gn_only"][s] - by_seed["crop_only"][s] + by_seed["baseline"][s]
+               for s in (100, 300, 400, 500)]
+    for val, exp in zip(matched, (13.0, 19.5, 12.0, 21.0)):
+        check("matched block interaction", val, exp)
+    bm, bs = stats.mean(matched), stats.stdev(matched)
+    b_hw = 3.182446305 * bs / math.sqrt(4)
+    check("matched block mean", bm, 16.4, 0.05)
+    check("matched block SD", bs, 4.5, 0.05)
+    check("matched block t(3) lo", bm - b_hw, 9.2, 0.05)
+    check("matched block t(3) hi", bm + b_hw, 23.6, 0.05)
+    drop_all_100k = stats.mean(matched[1:])
+    check("3-block (excl s100k) interaction", drop_all_100k, 17.5)
+    gn_crop_no100 = stats.mean([by_seed["gn_crop"][s] for s in (300, 400, 500, 600)])
+    drop_full_100k = gn_crop_no100 - means["gn_only"] - means["crop_only"] + means["baseline"]
+    check("full-only (excl s100k) interaction", drop_full_100k, 16.625)
+    print(f"\nCrop-by-backbone interaction: {interaction:+.1f} pp (4 matched blocks: {bm:+.1f} +/- {bs:.1f} pp, "
+          f"t3 CI [{bm - b_hw:+.1f}, {bm + b_hw:+.1f}]; excl. s100k all-arms {drop_all_100k:+.1f} / full-only {drop_full_100k:+.1f} pp).")
     return first
 
 
@@ -143,17 +177,45 @@ def vqbet(dp):
             runs[arm, steps] = flags
             cells.append(f"{sum(flags)}/200 ({rate(flags):.1f}%)")
         row(arm, *cells)
-    for steps, expected in ((100, 11.0), (200, 15.5)):
-        interaction = (rate(runs["gn_crop", steps]) - rate(runs["gn_nocrop", steps])
-                       - rate(runs["default", steps]) + rate(runs["nocrop", steps]))
+    for steps, expected, exp_p in ((100, 11.0, 0.070), (200, 15.5, 0.012)):
+        int_diffs = [
+            (int(gc) - int(gn)) - (int(df) - int(nc))
+            for gc, gn, df, nc in zip(runs["gn_crop", steps], runs["gn_nocrop", steps],
+                                       runs["default", steps], runs["nocrop", steps])
+        ]
+        interaction = 100.0 * sum(int_diffs) / len(int_diffs)
+        ci_lo, ci_hi = paired_bootstrap_ci(int_diffs)
+        sf_p = sign_flip_p(int_diffs)
         check("VQ-BeT interaction", interaction, expected)
-        print(f"\n{steps}k crop-by-backbone interaction: {interaction:+.1f} pp.")
+        check("VQ-BeT interaction sign-flip p", sf_p, exp_p, 0.002)
+        if steps == 200:
+            check("VQ-BeT 200k interaction CI lo", ci_lo, 4.0, 0.5)
+            check("VQ-BeT 200k interaction CI hi", ci_hi, 27.0, 0.5)
+        print(f"\n{steps}k crop-by-backbone interaction: {interaction:+.1f} pp (bootstrap CI [{ci_lo:+.1f}, {ci_hi:+.1f}], sign-flip p={sf_p:.4f}).")
     table("DP vs VQ-BeT (200 shared episodes, DP at 120k)", "VQ-BeT steps", "Comparison",
           "DP (%)", "VQ-BeT (%)", "DP/VQ-BeT only", "Exact p")
+    did_notes = []
     for steps, p_default, p_full in ((100, "0.045", "0.053"), (200, "0.0095", "0.028")):
         for d, v, p in (("baseline", "default", p_default), ("gn_crop", "gn_crop", p_full)):
             a, b = dp[d], runs[v, steps]
             row(f"{steps}k", v, f"{rate(a):.1f}", f"{rate(b):.1f}", *paired(v, a, b, p))
+        did_diffs = [
+            (int(dpf) - int(dpd)) - (int(vqf) - int(vqd))
+            for dpf, dpd, vqf, vqd in zip(dp["gn_crop"], dp["baseline"],
+                                           runs["gn_crop", steps], runs["default", steps])
+        ]
+        did = 100.0 * sum(did_diffs) / len(did_diffs)
+        d_lo, d_hi = paired_bootstrap_ci(did_diffs)
+        d_p = sign_flip_p(did_diffs)
+        exp_did, exp_lo, exp_hi = (19.0, 6.5, 31.5) if steps == 100 else (23.5, 11.0, 36.0)
+        check(f"{steps}k cross-policy DiD", did, exp_did)
+        check(f"{steps}k cross-policy DiD CI lo", d_lo, exp_lo, 0.5)
+        check(f"{steps}k cross-policy DiD CI hi", d_hi, exp_hi, 0.5)
+        if steps == 200:
+            check("200k cross-policy DiD sign-flip p", d_p, 0.00045, 0.00045)
+        did_notes.append(f"{steps}k cross-policy DiD: {did:+.1f} pp (bootstrap CI [{d_lo:+.1f}, {d_hi:+.1f}], sign-flip p={d_p:.5f}).")
+    for note in did_notes:
+        print(f"\n{note}")
 
 
 def audit():
@@ -183,14 +245,19 @@ def audit():
             uncertainty != "none", uncertainty == "paired_test", min(episodes, default=21) <= 20,
             max(episodes, default=0) >= 50, max(episodes, default=0) > 50, r["code_released"] == "yes_url",
             original["reports_compute_budget"] == "steps_and_batch",
+            original["reports_compute_budget"] == "steps_and_batch" and r["reports_compute_budget"] != "steps_and_batch",
             original["code_released"] == r["code_released"] == "yes_url",
         ))
+    check("both compute subset of c1 proposed",
+          sum(original["reports_compute_budget"] != "steps_and_batch" and r["reports_compute_budget"] == "steps_and_batch"
+              for r in papers for original in [first_coder[r["paper_id"]]]), 0)
     labels = (("Backbone init and norm", 8), ("Any visual norm", 10), ("Exact crop/augmentation", 28),
               ("Crop/augmentation omitted", 38), ("Proposed and baseline compute", 27),
               ("At least two training seeds", 36), ("Any uncertainty or test", 62), ("Formal test", 5),
               ("At most 20 episodes on any task", 108), ("At least 50 episodes on any task", 56),
               ("Over 50 episodes on any task", 30), ("Verified public code", 64),
-              ("Proposed steps and batch size", 62), ("Direct code URL in PDF", 25))
+              ("At least proposed compute (Coder 1)", 62), ("Proposed-only compute (exclusive)", 35),
+              ("Direct code URL in PDF", 25))
     table("Phase 3B adjudicated reporting rates", "Indicator", "Papers", "Rate (%)")
     for (label, expected), flags in zip(labels, zip(*measures)):
         check(label, sum(flags), expected)

@@ -10,7 +10,7 @@ Configuration, Compute, and Sampling in Robot Learning Benchmarks"*.
 | Path | Contents |
 |---|---|
 | `paper/` | manuscript source (`main.tex`), compiled PDF (`main.pdf`), anonymizer (`make_anonymous.py`), and figures |
-| `audit_phase3/` | Phase 3A five-codebase source-default audit (`library_defaults.csv`, `sources/provenance.json`) and Phase 3B 100% double-coded NeurIPS 2025 + CoRL 2025 literature audit (`PROTOCOL.md`, raw blind codings, `kappa_hydrogen_vs_sol.json`, 484-row `adjudication_hydrogen_vs_sol_resolved.csv`, `adjudicated_all207.csv`, `adjudicated_included.csv`, and figure/table build scripts; third-party PDFs excluded for copyright) |
+| `audit_phase3/` | Phase 3A five-codebase source-default audit (`library_defaults.csv`, `sources/provenance.json` storing commit SHAs, raw GitHub URLs, and SHA-256 hashes for 30 snapshots—25 remote + 5 local `robomimic 0.2.0`) and Phase 3B 100% double-coded NeurIPS 2025 + CoRL 2025 literature audit (`PROTOCOL.md`, raw blind codings, `kappa_hydrogen_vs_sol.json`, 484-row `adjudication_hydrogen_vs_sol_resolved.csv`, `adjudicated_all207.csv`, `adjudicated_included.csv`, and figure/table build scripts; third-party PDFs and upstream snapshot texts excluded) |
 | `results/eval/` | `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every PushT (DP, ACT, SmolVLA, VQ-BeT) and LIBERO-10 evaluation reported in the paper |
 | `patches/` | four source patches against LeRobot `7e241bd6`, without which the numbers are not reproducible |
 | `scripts/` | training, evaluation, statistics, offline table verification, audit CLI, and anonymous supplement packaging scripts |
@@ -37,8 +37,8 @@ Seed-to-seed spread is 2.3–6.3 pp per cell (pooled 5.2 pp), comparable to the
 3.1–3.5 pp binomial standard error of a 200-episode evaluation and well below the
 effects. The two fields are not independent: `crop_shape` is worth 24.2 pp without
 GroupNorm and 40.4 pp with it, while GroupNorm with a random backbone costs 9.0 pp
-alone and gains 7.2 pp once cropping is on (interaction +16.2 pp, 95 % interval
-[+7.9, +24.3]).
+alone and gains 7.2 pp once cropping is on (interaction +16.2 pp: cross-cell Welch 95% CI
+[+6.2, +26.2], cell-wise bootstrap [+8.1, +24.2]; 4 matched seed blocks +16.4 ± 4.5 pp).
 
 ### Crop size: a plateau, not a magic number
 
@@ -108,8 +108,12 @@ pip install -e .
 Then, from the root of this artifact:
 
 ```bash
-# primary 2x2 factorial (seed=100000); replicate across seeds 200k-600k by overriding --seed (see scripts/train_seed200k.sh)
+# primary 2x2 factorial seed-100k non-repro arms (baseline, crop_only, gn_only);
+# the 4th seed-100k full-recipe run comes from scripts/train_dp_repro.sh
+# (ran 200k steps with --policy.use_separate_rgb_encoder_per_camera=false, inert on 1 camera; 120k ckpt evaluated for parity).
+# replicate across seeds 200k-600k by overriding --seed (see scripts/train_seed200k.sh)
 bash scripts/train_ablation_2x2.sh
+bash scripts/train_dp_repro.sh
 
 # 200-episode evaluation of every cell (~80 min per cell on a 4060)
 bash scripts/eval_2x2_200ep.sh
@@ -158,6 +162,11 @@ Main benchmark: `lerobot/pusht` (206 episodes, 25 650 frames, 96×96), as publis
 The second-benchmark data used in the robustness check is a local copy of LIBERO-10
 (1 693 episodes, 273 465 frames, two 256×256 cameras), converted to LeRobot format;
 `scripts/train_libero.sh` takes the dataset root as `DATA`.
+
+## Licenses
+
+- **This artifact** (evaluation JSONs, scripts, patches, Phase 3A/3B tables and provenance): `CC-BY-4.0`.
+- **Upstream codebases & benchmarks**: `LeRobot` (`Apache-2.0`), official Diffusion Policy / `robomimic` / `Octo` / `OpenVLA` / `ACT` / `VQ-BeT` / `LIBERO` (`MIT`; LeRobot `SmolVLA` code `Apache-2.0`). Pretrained weights (`torchvision` ResNet-18, `lerobot/diffusion_pusht`, `SmolVLA`) and benchmark datasets (`lerobot/pusht`, local LIBERO-10) remain under their upstream terms; third-party PDFs and source snapshots are cited via SHA-256 in `audit_phase3/sources/provenance.json` and not redistributed.
 
 ## Citation
 
