@@ -1,0 +1,138 @@
+[
+  {
+    "paper_id": "CoRL2025_001",
+    "venue": "CoRL2025",
+    "title": "Data Retrieval with Importance Weights for Few-Shot Imitation Learning",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_001.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_001.json"
+  },
+  {
+    "paper_id": "CoRL2025_002",
+    "venue": "CoRL2025",
+    "title": "$\\pi_0.5$: a Vision-Language-Action Model with Open-World Generalization",
+    "page_count": 24,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_002.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_002.json"
+  },
+  {
+    "paper_id": "CoRL2025_006",
+    "venue": "CoRL2025",
+    "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_006.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_006.json"
+  },
+  {
+    "paper_id": "CoRL2025_012",
+    "venue": "CoRL2025",
+    "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+    "page_count": 20,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_012.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_012.json"
+  },
+  {
+    "paper_id": "CoRL2025_016",
+    "venue": "CoRL2025",
+    "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+    "page_count": 29,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_016.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_016.json"
+  },
+  {
+    "paper_id": "CoRL2025_018",
+    "venue": "CoRL2025",
+    "title": "Latent Theory of Mind: A Decentralized Diffusion Architecture for Cooperative Manipulation",
+    "page_count": 14,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_018.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_018.json"
+  },
+  {
+    "paper_id": "CoRL2025_021",
+    "venue": "CoRL2025",
+    "title": "DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation",
+    "page_count": 23,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_021.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_021.json"
+  },
+  {
+    "paper_id": "CoRL2025_028",
+    "venue": "CoRL2025",
+    "title": "DemoSpeedup: Accelerating Visuomotor Policies via Entropy-Guided Demonstration Acceleration",
+    "page_count": 11,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_028.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_028.json"
+  },
+  {
+    "paper_id": "CoRL2025_040",
+    "venue": "CoRL2025",
+    "title": "ImMimic: Cross-Domain Imitation from Human Videos via Mapping and Interpolation",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_040.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_040.json"
+  },
+  {
+    "paper_id": "CoRL2025_051",
+    "venue": "CoRL2025",
+    "title": "Learning Long-Horizon Robot Manipulation Skills via Privileged Action",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_051.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_051.json"
+  },
+  {
+    "paper_id": "CoRL2025_056",
+    "venue": "CoRL2025",
+    "title": "Robot Operating Home Appliances by Reading User Manuals",
+    "page_count": 48,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_056.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_056.json"
+  },
+  {
+    "paper_id": "CoRL2025_057",
+    "venue": "CoRL2025",
+    "title": "KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection",
+    "page_count": 15,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_057.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_057.json"
+  },
+  {
+    "paper_id": "CoRL2025_059",
+    "venue": "CoRL2025",
+    "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
+    "page_count": 36,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_059.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_059.json"
+  },
+  {
+    "paper_id": "CoRL2025_060",
+    "venue": "CoRL2025",
+    "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+    "page_count": 29,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_060.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_060.json"
+  },
+  {
+    "paper_id": "CoRL2025_061",
+    "venue": "CoRL2025",
+    "title": "$\\textttSPIN$: distilling $\\textttSkill-RRT$ for long-horizon prehensile and non-prehensile manipulation",
+    "page_count": 41,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_061.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_061.json"
+  },
+  {
+    "paper_id": "CoRL2025_065",
+    "venue": "CoRL2025",
+    "title": "CHD: Coupled Hierarchical Diffusion for Long-Horizon Tasks",
+    "page_count": 32,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_065.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_065.json"
+  },
+  {
+    "paper_id": "CoRL2025_068",
+    "venue": "CoRL2025",
+    "title": "Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning",
+    "page_count": 29,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_068.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_068.json"
+  }
+]

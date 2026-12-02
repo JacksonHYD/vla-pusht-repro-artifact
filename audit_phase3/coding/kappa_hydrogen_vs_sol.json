@@ -1,0 +1,4046 @@
+{
+  "coder1": "hydrogen",
+  "coder2": "sol",
+  "coder1_files": [
+    "batch_01",
+    "batch_02",
+    "batch_03",
+    "batch_04",
+    "batch_05",
+    "batch_06",
+    "batch_07",
+    "batch_08",
+    "batch_09",
+    "batch_10"
+  ],
+  "coder2_files": [
+    "sol_batch_01",
+    "sol_batch_02",
+    "sol_batch_03",
+    "sol_batch_04",
+    "sol_batch_05",
+    "sol_batch_06",
+    "sol_batch_07",
+    "sol_batch_08",
+    "sol_batch_09",
+    "sol_batch_10",
+    "sol_batch_11",
+    "sol_batch_12"
+  ],
+  "n_overlap": 198,
+  "n_both_include": 145,
+  "metrics": {
+    "stage2_include": {
+      "n": 198,
+      "agree": 181,
+      "percent_agreement": 91.41,
+      "po": 0.9141,
+      "pe": 0.6509,
+      "kappa": 0.7541,
+      "note": "ok"
+    },
+    "reports_crop_aug_4class": {
+      "n": 145,
+      "agree": 62,
+      "percent_agreement": 42.76,
+      "po": 0.4276,
+      "pe": 0.2354,
+      "kappa": 0.2514,
+      "note": "ok"
+    },
+    "reports_crop_aug_yes_exact": {
+      "n": 145,
+      "agree": 74,
+      "percent_agreement": 51.03,
+      "po": 0.5103,
+      "pe": 0.4054,
+      "kappa": 0.1765,
+      "note": "ok"
+    },
+    "reports_backbone_init_norm_5class": {
+      "n": 145,
+      "agree": 122,
+      "percent_agreement": 84.14,
+      "po": 0.8414,
+      "pe": 0.5073,
+      "kappa": 0.6781,
+      "note": "ok"
+    },
+    "reports_backbone_init_and_norm_binary": {
+      "n": 145,
+      "agree": 137,
+      "percent_agreement": 94.48,
+      "po": 0.9448,
+      "pe": 0.8589,
+      "kappa": 0.6089,
+      "note": "ok"
+    },
+    "reports_backbone_any_norm_binary": {
+      "n": 145,
+      "agree": 133,
+      "percent_agreement": 91.72,
+      "po": 0.9172,
+      "pe": 0.8121,
+      "kappa": 0.5595,
+      "note": "ok"
+    },
+    "reports_compute_budget_4class": {
+      "n": 145,
+      "agree": 106,
+      "percent_agreement": 73.1,
+      "po": 0.731,
+      "pe": 0.3882,
+      "kappa": 0.5604,
+      "note": "ok"
+    },
+    "reports_compute_steps_and_batch_binary": {
+      "n": 145,
+      "agree": 110,
+      "percent_agreement": 75.86,
+      "po": 0.7586,
+      "pe": 0.5454,
+      "kappa": 0.469,
+      "note": "ok"
+    },
+    "multi_seed_ge2": {
+      "n": 145,
+      "agree": 134,
+      "percent_agreement": 92.41,
+      "po": 0.9241,
+      "pe": 0.608,
+      "kappa": 0.8065,
+      "note": "ok"
+    },
+    "eval_ep_gt50_any": {
+      "n": 145,
+      "agree": 130,
+      "percent_agreement": 89.66,
+      "po": 0.8966,
+      "pe": 0.6296,
+      "kappa": 0.7207,
+      "note": "ok"
+    },
+    "eval_ep_ge50_any": {
+      "n": 145,
+      "agree": 135,
+      "percent_agreement": 93.1,
+      "po": 0.931,
+      "pe": 0.52,
+      "kappa": 0.8563,
+      "note": "ok"
+    },
+    "reports_uncertainty_any": {
+      "n": 145,
+      "agree": 137,
+      "percent_agreement": 94.48,
+      "po": 0.9448,
+      "pe": 0.5148,
+      "kappa": 0.8863,
+      "note": "ok"
+    },
+    "code_released_3class": {
+      "n": 145,
+      "agree": 91,
+      "percent_agreement": 62.76,
+      "po": 0.6276,
+      "pe": 0.4175,
+      "kappa": 0.3607,
+      "note": "ok"
+    },
+    "code_released_yes_url": {
+      "n": 145,
+      "agree": 101,
+      "percent_agreement": 69.66,
+      "po": 0.6966,
+      "pe": 0.5344,
+      "kappa": 0.3483,
+      "note": "ok"
+    }
+  },
+  "disagreement_count": 484,
+  "disagreement_by_field": {
+    "n_eval_episodes_per_task": 112,
+    "reports_crop_aug": 100,
+    "code_released": 71,
+    "reports_compute_budget": 56,
+    "reports_backbone_init_norm": 40,
+    "n_train_seeds": 31,
+    "policy_family": 28,
+    "reports_uncertainty_or_tests": 27,
+    "stage2_decision": 19
+  },
+  "disagreements": [
+    {
+      "paper_id": "NeurIPS2025_120169",
+      "venue_year": "NeurIPS2025",
+      "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_120169",
+      "venue_year": "NeurIPS2025",
+      "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_120169",
+      "venue_year": "NeurIPS2025",
+      "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_118381",
+      "venue_year": "NeurIPS2025",
+      "title": "FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_118381",
+      "venue_year": "NeurIPS2025",
+      "title": "FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_118381",
+      "venue_year": "NeurIPS2025",
+      "title": "FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-50",
+      "sol_val": "50 (Robomimic and LIBERO), 20 (Real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_119931",
+      "venue_year": "NeurIPS2025",
+      "title": "Fast-in-Slow: A Dual-System VLA Model Unifying Fast Manipulation within Slow Reasoning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119931",
+      "venue_year": "NeurIPS2025",
+      "title": "Fast-in-Slow: A Dual-System VLA Model Unifying Fast Manipulation within Slow Reasoning",
+      "field": "code_released",
+      "hydrogen_val": "yes_url",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_119423",
+      "venue_year": "NeurIPS2025",
+      "title": "Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI coordination",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "NeurIPS2025_119423",
+      "venue_year": "NeurIPS2025",
+      "title": "Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI coordination",
+      "field": "code_released",
+      "hydrogen_val": "yes_url",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_118955",
+      "venue_year": "NeurIPS2025",
+      "title": "Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_118955",
+      "venue_year": "NeurIPS2025",
+      "title": "Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_121871",
+      "venue_year": "NeurIPS2025",
+      "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_118219",
+      "venue_year": "NeurIPS2025",
+      "title": "VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_118219",
+      "venue_year": "NeurIPS2025",
+      "title": "VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_118219",
+      "venue_year": "NeurIPS2025",
+      "title": "VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_118213",
+      "venue_year": "NeurIPS2025",
+      "title": "Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_118213",
+      "venue_year": "NeurIPS2025",
+      "title": "Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_118213",
+      "venue_year": "NeurIPS2025",
+      "title": "Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies",
+      "field": "code_released",
+      "hydrogen_val": "yes_url",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E3_STATE_ONLY"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "policy_family",
+      "hydrogen_val": "Visual-RL",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-2000",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "ci_or_se",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118204",
+      "venue_year": "NeurIPS2025",
+      "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_118121",
+      "venue_year": "NeurIPS2025",
+      "title": "VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching",
+      "field": "code_released",
+      "hydrogen_val": "yes_url",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E3_STATE_ONLY"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-2048",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "ci_or_se",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117747",
+      "venue_year": "NeurIPS2025",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "field": "code_released",
+      "hydrogen_val": "yes_url",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "NeurIPS2025_117653",
+      "venue_year": "NeurIPS2025",
+      "title": "Coarse-to-fine Q-Network with Action Sequence for Data-Efficient Reinforcement Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117653",
+      "venue_year": "NeurIPS2025",
+      "title": "Coarse-to-fine Q-Network with Action Sequence for Data-Efficient Reinforcement Learning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_117653",
+      "venue_year": "NeurIPS2025",
+      "title": "Coarse-to-fine Q-Network with Action Sequence for Data-Efficient Reinforcement Learning",
+      "field": "code_released",
+      "hydrogen_val": "yes_url",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_117358",
+      "venue_year": "NeurIPS2025",
+      "title": "PointMapPolicy: Structured Point Cloud Processing for Multi-Modal Imitation Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117358",
+      "venue_year": "NeurIPS2025",
+      "title": "PointMapPolicy: Structured Point Cloud Processing for Multi-Modal Imitation Learning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_117358",
+      "venue_year": "NeurIPS2025",
+      "title": "PointMapPolicy: Structured Point Cloud Processing for Multi-Modal Imitation Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-50",
+      "sol_val": "50-1000"
+    },
+    {
+      "paper_id": "NeurIPS2025_117230",
+      "venue_year": "NeurIPS2025",
+      "title": "Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "30-100",
+      "sol_val": "100 (RoboFactory), 30 (Real task attempts)"
+    },
+    {
+      "paper_id": "NeurIPS2025_119747",
+      "venue_year": "NeurIPS2025",
+      "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119747",
+      "venue_year": "NeurIPS2025",
+      "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_119747",
+      "venue_year": "NeurIPS2025",
+      "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "100-500",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_117079",
+      "venue_year": "NeurIPS2025",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117079",
+      "venue_year": "NeurIPS2025",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "neither",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_117079",
+      "venue_year": "NeurIPS2025",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_117079",
+      "venue_year": "NeurIPS2025",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "NeurIPS2025_117587",
+      "venue_year": "NeurIPS2025",
+      "title": "Touch in the Wild: Learning Fine-Grained Manipulation with a Portable Visuo-Tactile Gripper",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117587",
+      "venue_year": "NeurIPS2025",
+      "title": "Touch in the Wild: Learning Fine-Grained Manipulation with a Portable Visuo-Tactile Gripper",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "1"
+    },
+    {
+      "paper_id": "NeurIPS2025_116985",
+      "venue_year": "NeurIPS2025",
+      "title": "Human-assisted Robotic Policy Refinement via Action Preference Optimization",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "sol_val": "50 (RoboMimic, three unseen evaluation seeds); 20 (real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_116975",
+      "venue_year": "NeurIPS2025",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116975",
+      "venue_year": "NeurIPS2025",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_116975",
+      "venue_year": "NeurIPS2025",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "171-200",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_116975",
+      "venue_year": "NeurIPS2025",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_116531",
+      "venue_year": "NeurIPS2025",
+      "title": "EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116531",
+      "venue_year": "NeurIPS2025",
+      "title": "EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_116531",
+      "venue_year": "NeurIPS2025",
+      "title": "EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-50",
+      "sol_val": "50 (LIBERO; averaged over three random evaluation seeds)"
+    },
+    {
+      "paper_id": "NeurIPS2025_119957",
+      "venue_year": "NeurIPS2025",
+      "title": "Blindfolded Experts Generalize Better:  Insights from Robotic Manipulation and Videogames",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_116350",
+      "venue_year": "NeurIPS2025",
+      "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_116350",
+      "venue_year": "NeurIPS2025",
+      "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_116350",
+      "venue_year": "NeurIPS2025",
+      "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "3",
+      "sol_val": "3 (real); not_reported (simulation)"
+    },
+    {
+      "paper_id": "NeurIPS2025_116350",
+      "venue_year": "NeurIPS2025",
+      "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115132",
+      "venue_year": "NeurIPS2025",
+      "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "NeurIPS2025_115132",
+      "venue_year": "NeurIPS2025",
+      "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_115132",
+      "venue_year": "NeurIPS2025",
+      "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
+      "field": "n_train_seeds",
+      "hydrogen_val": "10",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_115132",
+      "venue_year": "NeurIPS2025",
+      "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-10",
+      "sol_val": "5-10 (TRA); 5 (baselines)"
+    },
+    {
+      "paper_id": "NeurIPS2025_115968",
+      "venue_year": "NeurIPS2025",
+      "title": "Conditioning Matters:  Training Diffusion Policies is Faster Than You Think",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_115968",
+      "venue_year": "NeurIPS2025",
+      "title": "Conditioning Matters:  Training Diffusion Policies is Faster Than You Think",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-150",
+      "sol_val": "150 (LIBERO and MetaWorld, 50 per evaluation seed); 10 (real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_115843",
+      "venue_year": "NeurIPS2025",
+      "title": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "17-100",
+      "sol_val": "300 (ManiSkill-HAB, 100 x 3); not_reported (RoboTwin); 17 (real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_115843",
+      "venue_year": "NeurIPS2025",
+      "title": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115816",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "init_and_norm"
+    },
+    {
+      "paper_id": "NeurIPS2025_115816",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_115816",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-25",
+      "sol_val": "25 (RLBench-18), 20 (Real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_115803",
+      "venue_year": "NeurIPS2025",
+      "title": "BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_115803",
+      "venue_year": "NeurIPS2025",
+      "title": "BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_118438",
+      "venue_year": "NeurIPS2025",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_118438",
+      "venue_year": "NeurIPS2025",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20",
+      "sol_val": "20 (real); not_reported (HGen-Bench per checkpoint and seed)"
+    },
+    {
+      "paper_id": "NeurIPS2025_118438",
+      "venue_year": "NeurIPS2025",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "ACT/Transformer"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "15-100",
+      "sol_val": "100 (PushT evaluation seeds); 15-48 (real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_116674",
+      "venue_year": "NeurIPS2025",
+      "title": "Exploring the Limits of Vision-Language-Action Manipulation in Cross-task Generalization",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116674",
+      "venue_year": "NeurIPS2025",
+      "title": "Exploring the Limits of Vision-Language-Action Manipulation in Cross-task Generalization",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20;3x25",
+      "sol_val": "75 (25 x 3)"
+    },
+    {
+      "paper_id": "NeurIPS2025_116620",
+      "venue_year": "NeurIPS2025",
+      "title": "Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116620",
+      "venue_year": "NeurIPS2025",
+      "title": "Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-25",
+      "sol_val": "25 (RLBench), 10 (Real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_116620",
+      "venue_year": "NeurIPS2025",
+      "title": "Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_117768",
+      "venue_year": "NeurIPS2025",
+      "title": "VideoVLA: Video Generators Can Be Generalizable Robot Manipulators",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_117768",
+      "venue_year": "NeurIPS2025",
+      "title": "VideoVLA: Video Generators Can Be Generalizable Robot Manipulators",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "12-300",
+      "sol_val": "SIMPLER 20-825; real 12-48"
+    },
+    {
+      "paper_id": "NeurIPS2025_117768",
+      "venue_year": "NeurIPS2025",
+      "title": "VideoVLA: Video Generators Can Be Generalizable Robot Manipulators",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115842",
+      "venue_year": "NeurIPS2025",
+      "title": "What Can RL Bring to VLA Generalization? An Empirical Study",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_115842",
+      "venue_year": "NeurIPS2025",
+      "title": "What Can RL Bring to VLA Generalization? An Empirical Study",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "30",
+      "sol_val": "simulation not_reported; real 30"
+    },
+    {
+      "paper_id": "NeurIPS2025_115842",
+      "venue_year": "NeurIPS2025",
+      "title": "What Can RL Bring to VLA Generalization? An Empirical Study",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115166",
+      "venue_year": "NeurIPS2025",
+      "title": "4D-VLA:  Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_115166",
+      "venue_year": "NeurIPS2025",
+      "title": "4D-VLA:  Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_115166",
+      "venue_year": "NeurIPS2025",
+      "title": "4D-VLA:  Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-50",
+      "sol_val": "50 per LIBERO subtask per evaluation seed (150 across three); 20 (real MV)"
+    },
+    {
+      "paper_id": "NeurIPS2025_119037",
+      "venue_year": "NeurIPS2025",
+      "title": "Latent Policy Barrier: Learning Robust Visuomotor Policies by Staying In-Distribution",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_119037",
+      "venue_year": "NeurIPS2025",
+      "title": "Latent Policy Barrier: Learning Robust Visuomotor Policies by Staying In-Distribution",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-50",
+      "sol_val": "simulation 50 per checkpoint; real 40 per task (Cup Arrangement 20 per pose group)"
+    },
+    {
+      "paper_id": "NeurIPS2025_119037",
+      "venue_year": "NeurIPS2025",
+      "title": "Latent Policy Barrier: Learning Robust Visuomotor Policies by Staying In-Distribution",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115042",
+      "venue_year": "NeurIPS2025",
+      "title": "RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3-10",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_117303",
+      "venue_year": "NeurIPS2025",
+      "title": "DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117303",
+      "venue_year": "NeurIPS2025",
+      "title": "DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_117303",
+      "venue_year": "NeurIPS2025",
+      "title": "DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-40",
+      "sol_val": "60 (real, 20 ? 3); not_reported (simulation)"
+    },
+    {
+      "paper_id": "NeurIPS2025_115268",
+      "venue_year": "NeurIPS2025",
+      "title": "Token Bottleneck: One Token to Remember Dynamics",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_115268",
+      "venue_year": "NeurIPS2025",
+      "title": "Token Bottleneck: One Token to Remember Dynamics",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_115268",
+      "venue_year": "NeurIPS2025",
+      "title": "Token Bottleneck: One Token to Remember Dynamics",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3-5",
+      "sol_val": "3-4"
+    },
+    {
+      "paper_id": "NeurIPS2025_121650",
+      "venue_year": "NeurIPS2025",
+      "title": "SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116823",
+      "venue_year": "NeurIPS2025",
+      "title": "BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_116823",
+      "venue_year": "NeurIPS2025",
+      "title": "BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-25",
+      "sol_val": "RLBench and COLOSSEUM 25 per task per repeat/setting; GemBench 20 per variation per seed; real basic 10"
+    },
+    {
+      "paper_id": "NeurIPS2025_118226",
+      "venue_year": "NeurIPS2025",
+      "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_118226",
+      "venue_year": "NeurIPS2025",
+      "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_118226",
+      "venue_year": "NeurIPS2025",
+      "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "1000",
+      "sol_val": "1000 sequences (CALVIN); not_reported (LIBERO and real)"
+    },
+    {
+      "paper_id": "NeurIPS2025_115779",
+      "venue_year": "NeurIPS2025",
+      "title": "BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_115779",
+      "venue_year": "NeurIPS2025",
+      "title": "BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_115779",
+      "venue_year": "NeurIPS2025",
+      "title": "BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-1000",
+      "sol_val": "CALVIN 1000 instruction chains; LIBERO 50 per task; ALOHA sim 500 evaluation episodes; real 5-10 where specified"
+    },
+    {
+      "paper_id": "NeurIPS2025_115779",
+      "venue_year": "NeurIPS2025",
+      "title": "BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "sd_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_118633",
+      "venue_year": "NeurIPS2025",
+      "title": "Self-Improving Embodied Foundation Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_121800",
+      "venue_year": "NeurIPS2025",
+      "title": "LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119023",
+      "venue_year": "NeurIPS2025",
+      "title": "CogVLA: Cognition-Aligned Vision-Language-Action Models via Instruction-Driven Routing & Sparsification",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "NeurIPS2025_119023",
+      "venue_year": "NeurIPS2025",
+      "title": "CogVLA: Cognition-Aligned Vision-Language-Action Models via Instruction-Driven Routing & Sparsification",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_119023",
+      "venue_year": "NeurIPS2025",
+      "title": "CogVLA: Cognition-Aligned Vision-Language-Action Models via Instruction-Driven Routing & Sparsification",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_119023",
+      "venue_year": "NeurIPS2025",
+      "title": "CogVLA: Cognition-Aligned Vision-Language-Action Models via Instruction-Driven Routing & Sparsification",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-50",
+      "sol_val": "500 per LIBERO suite; 10 per real task"
+    },
+    {
+      "paper_id": "NeurIPS2025_117261",
+      "venue_year": "NeurIPS2025",
+      "title": "$\\textit{Hyper-GoalNet}$: Goal-Conditioned Manipulation Policy Learning with HyperNetworks",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "BC-RNN/MLP"
+    },
+    {
+      "paper_id": "NeurIPS2025_117261",
+      "venue_year": "NeurIPS2025",
+      "title": "$\\textit{Hyper-GoalNet}$: Goal-Conditioned Manipulation Policy Learning with HyperNetworks",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117261",
+      "venue_year": "NeurIPS2025",
+      "title": "$\\textit{Hyper-GoalNet}$: Goal-Conditioned Manipulation Policy Learning with HyperNetworks",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "15-50",
+      "sol_val": "simulation 50; real 15"
+    },
+    {
+      "paper_id": "NeurIPS2025_116373",
+      "venue_year": "NeurIPS2025",
+      "title": "3D Equivariant Visuomotor Policy Learning via Spherical Projection",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-50",
+      "sol_val": "MimicGen 50 fixed rollouts per checkpoint; real 20"
+    },
+    {
+      "paper_id": "NeurIPS2025_116373",
+      "venue_year": "NeurIPS2025",
+      "title": "3D Equivariant Visuomotor Policy Learning via Spherical Projection",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_116719",
+      "venue_year": "NeurIPS2025",
+      "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned Reinforcement Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116719",
+      "venue_year": "NeurIPS2025",
+      "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned Reinforcement Learning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_116719",
+      "venue_year": "NeurIPS2025",
+      "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned Reinforcement Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "sol_val": "50 per goal per checkpoint (5 goals, 3 checkpoints)"
+    },
+    {
+      "paper_id": "NeurIPS2025_117515",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaGuide: Steering Diffusion Polices with Active Dynamic Guidance",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_117515",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaGuide: Steering Diffusion Polices with Active Dynamic Guidance",
+      "field": "n_train_seeds",
+      "hydrogen_val": "6",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_117515",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaGuide: Steering Diffusion Polices with Active Dynamic Guidance",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-100",
+      "sol_val": "50 per CALVIN evaluation; 100 per policy for SE; 20 per real policy"
+    },
+    {
+      "paper_id": "NeurIPS2025_117949",
+      "venue_year": "NeurIPS2025",
+      "title": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_117949",
+      "venue_year": "NeurIPS2025",
+      "title": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_116908",
+      "venue_year": "NeurIPS2025",
+      "title": "OSVI-WM: One-Shot Visual Imitation for Unseen Tasks using World-Model-Guided Trajectory Generation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116908",
+      "venue_year": "NeurIPS2025",
+      "title": "OSVI-WM: One-Shot Visual Imitation for Unseen Tasks using World-Model-Guided Trajectory Generation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "25-100",
+      "sol_val": "100 per simulation task; 25 per real setup"
+    },
+    {
+      "paper_id": "NeurIPS2025_120127",
+      "venue_year": "NeurIPS2025",
+      "title": "$\\textit{HiMaCon:}$ Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_120127",
+      "venue_year": "NeurIPS2025",
+      "title": "$\\textit{HiMaCon:}$ Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "sd_only",
+      "sol_val": "ci_or_se"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "stage2_decision",
+      "hydrogen_val": "E3_STATE_ONLY",
+      "sol_val": "INCLUDE"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "policy_family",
+      "hydrogen_val": "NA",
+      "sol_val": "Other"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "NA",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "NA",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "NA",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "n_train_seeds",
+      "hydrogen_val": "NA",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "NA",
+      "sol_val": "10 per observability condition where specified"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "NA",
+      "sol_val": "sd_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_117673",
+      "venue_year": "NeurIPS2025",
+      "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
+      "field": "code_released",
+      "hydrogen_val": "NA",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "NeurIPS2025_118407",
+      "venue_year": "NeurIPS2025",
+      "title": "FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "DP/Flow"
+    },
+    {
+      "paper_id": "NeurIPS2025_118407",
+      "venue_year": "NeurIPS2025",
+      "title": "FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "NeurIPS2025_118407",
+      "venue_year": "NeurIPS2025",
+      "title": "FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "100",
+      "sol_val": "100 per DexArt generalization task per seed"
+    },
+    {
+      "paper_id": "NeurIPS2025_115408",
+      "venue_year": "NeurIPS2025",
+      "title": "OWMM-Agent: Open World Mobile Manipulation With Multi-modal Agentic Data Synthesis",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "308",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_001",
+      "venue_year": "CoRL2025",
+      "title": "Data Retrieval with Importance Weights for Few-Shot Imitation Learning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_002",
+      "venue_year": "CoRL2025",
+      "title": "$\\pi_0.5$: a Vision-Language-Action Model with Open-World Generalization",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "stage2_decision",
+      "hydrogen_val": "E2_PERCEPTION_NO_POLICY",
+      "sol_val": "INCLUDE"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "policy_family",
+      "hydrogen_val": "NA",
+      "sol_val": "Other"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "NA",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "NA",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "NA",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "n_train_seeds",
+      "hydrogen_val": "NA",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "NA",
+      "sol_val": "10"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "NA",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_005",
+      "venue_year": "CoRL2025",
+      "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
+      "field": "code_released",
+      "hydrogen_val": "NA",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_006",
+      "venue_year": "CoRL2025",
+      "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_006",
+      "venue_year": "CoRL2025",
+      "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-20",
+      "sol_val": "20"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_012",
+      "venue_year": "CoRL2025",
+      "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_013",
+      "venue_year": "CoRL2025",
+      "title": "Steering Your Diffusion Policy with Latent Space Reinforcement Learning",
+      "field": "policy_family",
+      "hydrogen_val": "Visual-RL",
+      "sol_val": "DP/Flow"
+    },
+    {
+      "paper_id": "CoRL2025_013",
+      "venue_year": "CoRL2025",
+      "title": "Steering Your Diffusion Policy with Latent Space Reinforcement Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_013",
+      "venue_year": "CoRL2025",
+      "title": "Steering Your Diffusion Policy with Latent Space Reinforcement Learning",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_013",
+      "venue_year": "CoRL2025",
+      "title": "Steering Your Diffusion Policy with Latent Space Reinforcement Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-20",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "policy_family",
+      "hydrogen_val": "VLA/VLM",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_016",
+      "venue_year": "CoRL2025",
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_017",
+      "venue_year": "CoRL2025",
+      "title": "Training Strategies for Efficient Embodied Reasoning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "sol_val": "50 (LIBERO-90, per variant)"
+    },
+    {
+      "paper_id": "CoRL2025_018",
+      "venue_year": "CoRL2025",
+      "title": "Latent Theory of Mind: A Decentralized Diffusion Architecture for Cooperative Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "12",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "sd_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_020",
+      "venue_year": "CoRL2025",
+      "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_021",
+      "venue_year": "CoRL2025",
+      "title": "DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_022",
+      "venue_year": "CoRL2025",
+      "title": "ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 (Real)"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "n_train_seeds",
+      "hydrogen_val": "4-5",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "14-100",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "ci_or_se",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_023",
+      "venue_year": "CoRL2025",
+      "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_024",
+      "venue_year": "CoRL2025",
+      "title": "SAVOR: Skill Affordance Learning from Visuo-Haptic Perception for Robot-Assisted Bite Acquisition",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "VLA/VLM"
+    },
+    {
+      "paper_id": "CoRL2025_024",
+      "venue_year": "CoRL2025",
+      "title": "SAVOR: Skill Affordance Learning from Visuo-Haptic Perception for Robot-Assisted Bite Acquisition",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "CoRL2025_024",
+      "venue_year": "CoRL2025",
+      "title": "SAVOR: Skill Affordance Learning from Visuo-Haptic Perception for Robot-Assisted Bite Acquisition",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "9-29",
+      "sol_val": "10 (single foods); variable by plate"
+    },
+    {
+      "paper_id": "CoRL2025_026",
+      "venue_year": "CoRL2025",
+      "title": "Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_028",
+      "venue_year": "CoRL2025",
+      "title": "DemoSpeedup: Accelerating Visuomotor Policies via Entropy-Guided Demonstration Acceleration",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "27-50",
+      "sol_val": "30-50"
+    },
+    {
+      "paper_id": "CoRL2025_028",
+      "venue_year": "CoRL2025",
+      "title": "DemoSpeedup: Accelerating Visuomotor Policies via Entropy-Guided Demonstration Acceleration",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "stage2_decision",
+      "hydrogen_val": "E3_STATE_ONLY",
+      "sol_val": "INCLUDE"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "policy_family",
+      "hydrogen_val": "NA",
+      "sol_val": "VLA/VLM"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "NA",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "NA",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "NA",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "n_train_seeds",
+      "hydrogen_val": "NA",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "NA",
+      "sol_val": "10"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "NA",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_029",
+      "venue_year": "CoRL2025",
+      "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
+      "field": "code_released",
+      "hydrogen_val": "NA",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_035",
+      "venue_year": "CoRL2025",
+      "title": "SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_035",
+      "venue_year": "CoRL2025",
+      "title": "SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_035",
+      "venue_year": "CoRL2025",
+      "title": "SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 (Real controller comparison); 50 (tracking-error ablation, three repetitions)"
+    },
+    {
+      "paper_id": "CoRL2025_037",
+      "venue_year": "CoRL2025",
+      "title": "DexSkin: High-Coverage Conformable Robotic Skin for Learning Contact-Rich Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_039",
+      "venue_year": "CoRL2025",
+      "title": "X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_039",
+      "venue_year": "CoRL2025",
+      "title": "X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 (main suite); not_reported (Mustard Place data-efficiency experiment)"
+    },
+    {
+      "paper_id": "CoRL2025_040",
+      "venue_year": "CoRL2025",
+      "title": "ImMimic: Cross-Domain Imitation from Human Videos via Mapping and Interpolation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_041",
+      "venue_year": "CoRL2025",
+      "title": "FetchBot: Learning Generalizable Object Fetching in Cluttered Scenes via Zero-Shot Sim2Real",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_041",
+      "venue_year": "CoRL2025",
+      "title": "FetchBot: Learning Generalizable Object Fetching in Cluttered Scenes via Zero-Shot Sim2Real",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_041",
+      "venue_year": "CoRL2025",
+      "title": "FetchBot: Learning Generalizable Object Fetching in Cluttered Scenes via Zero-Shot Sim2Real",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_042",
+      "venue_year": "CoRL2025",
+      "title": "ClutterDexGrasp: A Sim-to-Real System for General Dexterous Grasping in Cluttered Scenes",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_exact",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "CoRL2025_042",
+      "venue_year": "CoRL2025",
+      "title": "ClutterDexGrasp: A Sim-to-Real System for General Dexterous Grasping in Cluttered Scenes",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "norm_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_042",
+      "venue_year": "CoRL2025",
+      "title": "ClutterDexGrasp: A Sim-to-Real System for General Dexterous Grasping in Cluttered Scenes",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "500-550",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_047",
+      "venue_year": "CoRL2025",
+      "title": "Merging and Disentangling Views in Visual Reinforcement Learning for Robotic Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_048",
+      "venue_year": "CoRL2025",
+      "title": "GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-50",
+      "sol_val": "50 (LIBERO); 2 per object per zero-shot condition and 10 per few-shot task (Real)"
+    },
+    {
+      "paper_id": "CoRL2025_050",
+      "venue_year": "CoRL2025",
+      "title": "Ensuring Force Safety in Vision-Guided Robotic Manipulation via Implicit Tactile Calibration",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-4580",
+      "sol_val": "4580 seen / 4438 unseen (simulation scenarios); 10 (Real)"
+    },
+    {
+      "paper_id": "CoRL2025_053",
+      "venue_year": "CoRL2025",
+      "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "Other"
+    },
+    {
+      "paper_id": "CoRL2025_053",
+      "venue_year": "CoRL2025",
+      "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_053",
+      "venue_year": "CoRL2025",
+      "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-50",
+      "sol_val": "50 per object (simulation)"
+    },
+    {
+      "paper_id": "CoRL2025_056",
+      "venue_year": "CoRL2025",
+      "title": "Robot Operating Home Appliances by Reading User Manuals",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_056",
+      "venue_year": "CoRL2025",
+      "title": "Robot Operating Home Appliances by Reading User Manuals",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "sol_val": "sd_only"
+    },
+    {
+      "paper_id": "CoRL2025_057",
+      "venue_year": "CoRL2025",
+      "title": "KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_057",
+      "venue_year": "CoRL2025",
+      "title": "KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_059",
+      "venue_year": "CoRL2025",
+      "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "norm_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_059",
+      "venue_year": "CoRL2025",
+      "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "sd_only"
+    },
+    {
+      "paper_id": "CoRL2025_059",
+      "venue_year": "CoRL2025",
+      "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "405",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_060",
+      "venue_year": "CoRL2025",
+      "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_065",
+      "venue_year": "CoRL2025",
+      "title": "CHD: Coupled Hierarchical Diffusion for Long-Horizon Tasks",
+      "field": "stage2_decision",
+      "hydrogen_val": "E3_STATE_ONLY",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_068",
+      "venue_year": "CoRL2025",
+      "title": "Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "DP/Flow"
+    },
+    {
+      "paper_id": "CoRL2025_068",
+      "venue_year": "CoRL2025",
+      "title": "Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_068",
+      "venue_year": "CoRL2025",
+      "title": "Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning",
+      "field": "n_train_seeds",
+      "hydrogen_val": "2-5",
+      "sol_val": "5"
+    },
+    {
+      "paper_id": "CoRL2025_068",
+      "venue_year": "CoRL2025",
+      "title": "Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_081",
+      "venue_year": "CoRL2025",
+      "title": "LaDi-WM: A Latent Diffusion-Based World Model for Predictive Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_081",
+      "venue_year": "CoRL2025",
+      "title": "LaDi-WM: A Latent Diffusion-Based World Model for Predictive Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20",
+      "sol_val": "20 rollouts per evaluated checkpoint (LIBERO-LONG)"
+    },
+    {
+      "paper_id": "CoRL2025_082",
+      "venue_year": "CoRL2025",
+      "title": "Learning Long-Context Diffusion Policies via Past-Token Prediction",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_082",
+      "venue_year": "CoRL2025",
+      "title": "Learning Long-Context Diffusion Policies via Past-Token Prediction",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "100",
+      "sol_val": "100 per policy-task pair across three evaluation seeds (simulation)"
+    },
+    {
+      "paper_id": "CoRL2025_087",
+      "venue_year": "CoRL2025",
+      "title": "Point Policy: Unifying Observations and Actions with Key Points for Robot Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_087",
+      "venue_year": "CoRL2025",
+      "title": "Point Policy: Unifying Observations and Actions with Key Points for Robot Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-30",
+      "sol_val": "10 per object per task (10–30 per task in Tables 1–2)"
+    },
+    {
+      "paper_id": "CoRL2025_087",
+      "venue_year": "CoRL2025",
+      "title": "Point Policy: Unifying Observations and Actions with Key Points for Robot Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_090",
+      "venue_year": "CoRL2025",
+      "title": "ControlVLA: Few-shot Object-centric Adaptation for Pre-trained Vision-Language-Action Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-30",
+      "sol_val": "20 per short-horizon task; 25 per data-scaling condition"
+    },
+    {
+      "paper_id": "CoRL2025_095",
+      "venue_year": "CoRL2025",
+      "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_095",
+      "venue_year": "CoRL2025",
+      "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_095",
+      "venue_year": "CoRL2025",
+      "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "sol_val": "50 per policy per task"
+    },
+    {
+      "paper_id": "CoRL2025_096",
+      "venue_year": "CoRL2025",
+      "title": "Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20 (Real); not_reported (L-CALVIN)",
+      "sol_val": "20"
+    },
+    {
+      "paper_id": "CoRL2025_096",
+      "venue_year": "CoRL2025",
+      "title": "Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "promised"
+    },
+    {
+      "paper_id": "CoRL2025_097",
+      "venue_year": "CoRL2025",
+      "title": "Reflective Planning: Vision-Language Models for Multi-Stage Long-Horizon Robotic Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_097",
+      "venue_year": "CoRL2025",
+      "title": "Reflective Planning: Vision-Language Models for Multi-Stage Long-Horizon Robotic Manipulation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_097",
+      "venue_year": "CoRL2025",
+      "title": "Reflective Planning: Vision-Language Models for Multi-Stage Long-Horizon Robotic Manipulation",
+      "field": "n_train_seeds",
+      "hydrogen_val": "5",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_097",
+      "venue_year": "CoRL2025",
+      "title": "Reflective Planning: Vision-Language Models for Multi-Stage Long-Horizon Robotic Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "100",
+      "sol_val": "100 tasks per evaluation pass; five seeds for non-zero-shot methods"
+    },
+    {
+      "paper_id": "CoRL2025_097",
+      "venue_year": "CoRL2025",
+      "title": "Reflective Planning: Vision-Language Models for Multi-Stage Long-Horizon Robotic Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_098",
+      "venue_year": "CoRL2025",
+      "title": "Learn from What We HAVE: History-Aware VErifier that Reasons about Past Interactions Online",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_098",
+      "venue_year": "CoRL2025",
+      "title": "Learn from What We HAVE: History-Aware VErifier that Reasons about Past Interactions Online",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "3-5",
+      "sol_val": "5"
+    },
+    {
+      "paper_id": "CoRL2025_098",
+      "venue_year": "CoRL2025",
+      "title": "Learn from What We HAVE: History-Aware VErifier that Reasons about Past Interactions Online",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "sd_only",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_098",
+      "venue_year": "CoRL2025",
+      "title": "Learn from What We HAVE: History-Aware VErifier that Reasons about Past Interactions Online",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_104",
+      "venue_year": "CoRL2025",
+      "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_105",
+      "venue_year": "CoRL2025",
+      "title": "Enabling Long(er) Horizon Imitation for Manipulation Tasks by Modeling Subgoal Transitions",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "norm_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_105",
+      "venue_year": "CoRL2025",
+      "title": "Enabling Long(er) Horizon Imitation for Manipulation Tasks by Modeling Subgoal Transitions",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_105",
+      "venue_year": "CoRL2025",
+      "title": "Enabling Long(er) Horizon Imitation for Manipulation Tasks by Modeling Subgoal Transitions",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-7",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_105",
+      "venue_year": "CoRL2025",
+      "title": "Enabling Long(er) Horizon Imitation for Manipulation Tasks by Modeling Subgoal Transitions",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_107",
+      "venue_year": "CoRL2025",
+      "title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_107",
+      "venue_year": "CoRL2025",
+      "title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-100",
+      "sol_val": "100 (RoboTwin 1.0); 20 per evaluated checkpoint (Adroit and DexArt); object-dependent (real)"
+    },
+    {
+      "paper_id": "CoRL2025_107",
+      "venue_year": "CoRL2025",
+      "title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_111",
+      "venue_year": "CoRL2025",
+      "title": "3DS-VLA: A 3D Spatial-Aware Vision Language Action Model for Robust Multi-Task Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_111",
+      "venue_year": "CoRL2025",
+      "title": "3DS-VLA: A 3D Spatial-Aware Vision Language Action Model for Robust Multi-Task Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-25",
+      "sol_val": "10"
+    },
+    {
+      "paper_id": "CoRL2025_113",
+      "venue_year": "CoRL2025",
+      "title": "MirrorDuo: Reflection-Consistent Visuomotor Learning from Mirrored Demonstration Pairs",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "30-50",
+      "sol_val": "50 per simulated checkpoint evaluation; 30 per real task and condition"
+    },
+    {
+      "paper_id": "CoRL2025_114",
+      "venue_year": "CoRL2025",
+      "title": "AimBot: A Simple Auxiliary Visual Cue to Enhance Spatial Awareness of Visuomotor Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_114",
+      "venue_year": "CoRL2025",
+      "title": "AimBot: A Simple Auxiliary Visual Cue to Enhance Spatial Awareness of Visuomotor Policies",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E4_SURVEY_THEORY_HARDWARE"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "policy_family",
+      "hydrogen_val": "VLA/VLM",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "neither",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "13",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_117",
+      "venue_year": "CoRL2025",
+      "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_118",
+      "venue_year": "CoRL2025",
+      "title": "VT-Refine: Learning Bimanual Assembly with Visuo-Tactile Feedback via Simulation Fine-Tuning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_118",
+      "venue_year": "CoRL2025",
+      "title": "VT-Refine: Learning Bimanual Assembly with Visuo-Tactile Feedback via Simulation Fine-Tuning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_121",
+      "venue_year": "CoRL2025",
+      "title": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_121",
+      "venue_year": "CoRL2025",
+      "title": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_121",
+      "venue_year": "CoRL2025",
+      "title": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20",
+      "sol_val": "20 per task"
+    },
+    {
+      "paper_id": "CoRL2025_121",
+      "venue_year": "CoRL2025",
+      "title": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_124",
+      "venue_year": "CoRL2025",
+      "title": "ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "sol_val": "BC-RNN/MLP"
+    },
+    {
+      "paper_id": "CoRL2025_124",
+      "venue_year": "CoRL2025",
+      "title": "ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_124",
+      "venue_year": "CoRL2025",
+      "title": "ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning",
+      "field": "n_train_seeds",
+      "hydrogen_val": "3",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_124",
+      "venue_year": "CoRL2025",
+      "title": "ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20",
+      "sol_val": "20 per agent per real task setting"
+    },
+    {
+      "paper_id": "CoRL2025_124",
+      "venue_year": "CoRL2025",
+      "title": "ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "promised"
+    },
+    {
+      "paper_id": "CoRL2025_126",
+      "venue_year": "CoRL2025",
+      "title": "Generalist Robot Manipulation beyond Action Labeled Data",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "24-30",
+      "sol_val": "24 configurations per simulated task; 30 trials per real task (10 configurations × 3)"
+    },
+    {
+      "paper_id": "CoRL2025_129",
+      "venue_year": "CoRL2025",
+      "title": "Tool-as-Interface: Learning Robot Policies from Observing Human Tool Use",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-13",
+      "sol_val": "10–13 per task in Table 1; 12 per pan in transfer tests"
+    },
+    {
+      "paper_id": "CoRL2025_129",
+      "venue_year": "CoRL2025",
+      "title": "Tool-as-Interface: Learning Robot Policies from Observing Human Tool Use",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_132",
+      "venue_year": "CoRL2025",
+      "title": "AgentWorld: An Interactive Simulation Platform for Scene Construction and Mobile Robotic Manipulation",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_132",
+      "venue_year": "CoRL2025",
+      "title": "AgentWorld: An Interactive Simulation Platform for Scene Construction and Mobile Robotic Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "sol_val": "50 per simulated task per model"
+    },
+    {
+      "paper_id": "CoRL2025_132",
+      "venue_year": "CoRL2025",
+      "title": "AgentWorld: An Interactive Simulation Platform for Scene Construction and Mobile Robotic Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_135",
+      "venue_year": "CoRL2025",
+      "title": "Generative Visual Foresight Meets Task-Agnostic Pose Estimation in Robotic Table-top Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-60",
+      "sol_val": "20 per evaluation seed × 3 (LIBERO); 10 per real task"
+    },
+    {
+      "paper_id": "CoRL2025_135",
+      "venue_year": "CoRL2025",
+      "title": "Generative Visual Foresight Meets Task-Agnostic Pose Estimation in Robotic Table-top Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_137",
+      "venue_year": "CoRL2025",
+      "title": "Humanoid Policy Human Policy",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_138",
+      "venue_year": "CoRL2025",
+      "title": "CUPID: Curating Data your Robot Loves with Influence Functions",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_138",
+      "venue_year": "CoRL2025",
+      "title": "CUPID: Curating Data your Robot Loves with Influence Functions",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_138",
+      "venue_year": "CoRL2025",
+      "title": "CUPID: Curating Data your Robot Loves with Influence Functions",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_139",
+      "venue_year": "CoRL2025",
+      "title": "MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_139",
+      "venue_year": "CoRL2025",
+      "title": "MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 (real, per task type); not_reported (OVMM)"
+    },
+    {
+      "paper_id": "CoRL2025_141",
+      "venue_year": "CoRL2025",
+      "title": "SLAC: Simulation-Pretrained Latent Action Space for Whole-Body Real-World RL",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "stage2_decision",
+      "hydrogen_val": "E3_STATE_ONLY",
+      "sol_val": "INCLUDE"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "policy_family",
+      "hydrogen_val": "NA",
+      "sol_val": "Visual-RL"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "NA",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "NA",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "NA",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "n_train_seeds",
+      "hydrogen_val": "NA",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "NA",
+      "sol_val": "3-5"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "NA",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_144",
+      "venue_year": "CoRL2025",
+      "title": "Robust Dexterous Grasping of General Objects",
+      "field": "code_released",
+      "hydrogen_val": "NA",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_146",
+      "venue_year": "CoRL2025",
+      "title": "FastUMI: A Scalable and Hardware-Independent Universal Manipulation Interface with Dataset",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "DP/Flow"
+    },
+    {
+      "paper_id": "CoRL2025_146",
+      "venue_year": "CoRL2025",
+      "title": "FastUMI: A Scalable and Hardware-Independent Universal Manipulation Interface with Dataset",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_147",
+      "venue_year": "CoRL2025",
+      "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_147",
+      "venue_year": "CoRL2025",
+      "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "3-30",
+      "sol_val": "3-10"
+    },
+    {
+      "paper_id": "CoRL2025_151",
+      "venue_year": "CoRL2025",
+      "title": "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-50",
+      "sol_val": "10 (real, per task suite); 500 total (LIBERO-Long); not_reported (SIMPLER per task)"
+    },
+    {
+      "paper_id": "CoRL2025_152",
+      "venue_year": "CoRL2025",
+      "title": "SafeBimanual: Diffusion-based trajectory optimization for safe bimanual manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "CoRL2025_152",
+      "venue_year": "CoRL2025",
+      "title": "SafeBimanual: Diffusion-based trajectory optimization for safe bimanual manipulation",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_152",
+      "venue_year": "CoRL2025",
+      "title": "SafeBimanual: Diffusion-based trajectory optimization for safe bimanual manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-100",
+      "sol_val": "100"
+    },
+    {
+      "paper_id": "CoRL2025_152",
+      "venue_year": "CoRL2025",
+      "title": "SafeBimanual: Diffusion-based trajectory optimization for safe bimanual manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "promised"
+    },
+    {
+      "paper_id": "CoRL2025_153",
+      "venue_year": "CoRL2025",
+      "title": "Shortcut Learning in Generalist Robot Policies: The Role of Dataset Diversity and Fragmentation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_153",
+      "venue_year": "CoRL2025",
+      "title": "Shortcut Learning in Generalist Robot Policies: The Role of Dataset Diversity and Fragmentation",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_153",
+      "venue_year": "CoRL2025",
+      "title": "Shortcut Learning in Generalist Robot Policies: The Role of Dataset Diversity and Fragmentation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 (real, per condition); not_reported (simulation per task)"
+    },
+    {
+      "paper_id": "CoRL2025_159",
+      "venue_year": "CoRL2025",
+      "title": "Fast Flow-based Visuomotor Policies via Conditional Optimal Transport Couplings",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_159",
+      "venue_year": "CoRL2025",
+      "title": "Fast Flow-based Visuomotor Policies via Conditional Optimal Transport Couplings",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-600",
+      "sol_val": "150 (simulation, 2 noise seeds); 5 (real)"
+    },
+    {
+      "paper_id": "CoRL2025_160",
+      "venue_year": "CoRL2025",
+      "title": "DiWA: Diffusion Policy Adaptation with World Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_160",
+      "venue_year": "CoRL2025",
+      "title": "DiWA: Diffusion Policy Adaptation with World Models",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_160",
+      "venue_year": "CoRL2025",
+      "title": "DiWA: Diffusion Policy Adaptation with World Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20",
+      "sol_val": "20 (real, per skill); not_reported (simulation per task)"
+    },
+    {
+      "paper_id": "CoRL2025_160",
+      "venue_year": "CoRL2025",
+      "title": "DiWA: Diffusion Policy Adaptation with World Models",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "promised"
+    },
+    {
+      "paper_id": "CoRL2025_165",
+      "venue_year": "CoRL2025",
+      "title": "Mobi-$\\pi$: Mobilizing Your Robot Learning Policy",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_165",
+      "venue_year": "CoRL2025",
+      "title": "Mobi-$\\pi$: Mobilizing Your Robot Learning Policy",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_165",
+      "venue_year": "CoRL2025",
+      "title": "Mobi-$\\pi$: Mobilizing Your Robot Learning Policy",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-150",
+      "sol_val": "150 (RoboCasa, 3 × 50); not_reported (real)"
+    },
+    {
+      "paper_id": "CoRL2025_166",
+      "venue_year": "CoRL2025",
+      "title": "RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_vague"
+    },
+    {
+      "paper_id": "CoRL2025_167",
+      "venue_year": "CoRL2025",
+      "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_167",
+      "venue_year": "CoRL2025",
+      "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_167",
+      "venue_year": "CoRL2025",
+      "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-75",
+      "sol_val": "25 per simulation test seed (75 across three reported seeds);20 real per task and method"
+    },
+    {
+      "paper_id": "CoRL2025_167",
+      "venue_year": "CoRL2025",
+      "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_170",
+      "venue_year": "CoRL2025",
+      "title": "Constraint-Preserving Data Generation for One-Shot Visuomotor Policy Generalization",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "150",
+      "sol_val": "150 (simulation, 3 × 50); not_reported (real)"
+    },
+    {
+      "paper_id": "CoRL2025_171",
+      "venue_year": "CoRL2025",
+      "title": "Eye, Robot: Learning to Look to Act with a BC-RL Perception-Action Loop",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_171",
+      "venue_year": "CoRL2025",
+      "title": "Eye, Robot: Learning to Look to Act with a BC-RL Perception-Action Loop",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-40",
+      "sol_val": "40 (towel, 4 × 10); 20 (brush grasp), 15 (handover after grasp); not_reported (other tasks)"
+    },
+    {
+      "paper_id": "CoRL2025_173",
+      "venue_year": "CoRL2025",
+      "title": "Agreement Volatility: A Second-Order Metric for Uncertainty Quantification in Surgical Robot Learning",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_173",
+      "venue_year": "CoRL2025",
+      "title": "Agreement Volatility: A Second-Order Metric for Uncertainty Quantification in Surgical Robot Learning",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "5"
+    },
+    {
+      "paper_id": "CoRL2025_173",
+      "venue_year": "CoRL2025",
+      "title": "Agreement Volatility: A Second-Order Metric for Uncertainty Quantification in Surgical Robot Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "15-30",
+      "sol_val": "20 (in-distribution validation); 30 test trials (handoff evaluation)"
+    },
+    {
+      "paper_id": "CoRL2025_176",
+      "venue_year": "CoRL2025",
+      "title": "FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Flow Models",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_176",
+      "venue_year": "CoRL2025",
+      "title": "FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Flow Models",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_176",
+      "venue_year": "CoRL2025",
+      "title": "FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Flow Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "3-1000",
+      "sol_val": "CALVIN: 1000 chains per split;LIBERO: 20–50 per task;SIMPLER: condition-dependent;ALOHA: 500 per task;real: not reported per task"
+    },
+    {
+      "paper_id": "CoRL2025_176",
+      "venue_year": "CoRL2025",
+      "title": "FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Flow Models",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_182",
+      "venue_year": "CoRL2025",
+      "title": "Focusing on What Matters: Object-Agent-centric Tokenization for Vision Language Action models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_182",
+      "venue_year": "CoRL2025",
+      "title": "Focusing on What Matters: Object-Agent-centric Tokenization for Vision Language Action models",
+      "field": "n_train_seeds",
+      "hydrogen_val": "1-3",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_182",
+      "venue_year": "CoRL2025",
+      "title": "Focusing on What Matters: Object-Agent-centric Tokenization for Vision Language Action models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "4-50",
+      "sol_val": "500 per suite per eval seed (LoRA, appendix); 4–10 per task (real)"
+    },
+    {
+      "paper_id": "CoRL2025_184",
+      "venue_year": "CoRL2025",
+      "title": "One Demo is Worth a Thousand Trajectories: Action-View Augmentation for Visuomotor Policies",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_184",
+      "venue_year": "CoRL2025",
+      "title": "One Demo is Worth a Thousand Trajectories: Action-View Augmentation for Visuomotor Policies",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-1000",
+      "sol_val": "1000 (RoboMimic Square); 20 (main real evaluation); 10 (challenging real obstacles)"
+    },
+    {
+      "paper_id": "CoRL2025_186",
+      "venue_year": "CoRL2025",
+      "title": "Gen2Act: Human Video Generation in Novel Scenarios enables Generalizable Robot Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_186",
+      "venue_year": "CoRL2025",
+      "title": "Gen2Act: Human Video Generation in Novel Scenarios enables Generalizable Robot Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-30",
+      "sol_val": "30 per generalization level per method;5 per long-horizon activity"
+    },
+    {
+      "paper_id": "CoRL2025_187",
+      "venue_year": "CoRL2025",
+      "title": "FLARE: Robot Learning with Implicit World Modeling",
+      "field": "policy_family",
+      "hydrogen_val": "VLA/VLM",
+      "sol_val": "DP/Flow"
+    },
+    {
+      "paper_id": "CoRL2025_187",
+      "venue_year": "CoRL2025",
+      "title": "FLARE: Robot Learning with Implicit World Modeling",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_187",
+      "venue_year": "CoRL2025",
+      "title": "FLARE: Robot Learning with Implicit World Modeling",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_187",
+      "venue_year": "CoRL2025",
+      "title": "FLARE: Robot Learning with Implicit World Modeling",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-50",
+      "sol_val": "50 per simulated task per checkpoint;8 reference initial frames per real task (rollouts per frame not reported)"
+    },
+    {
+      "paper_id": "CoRL2025_187",
+      "venue_year": "CoRL2025",
+      "title": "FLARE: Robot Learning with Implicit World Modeling",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "promised"
+    },
+    {
+      "paper_id": "CoRL2025_189",
+      "venue_year": "CoRL2025",
+      "title": "Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_189",
+      "venue_year": "CoRL2025",
+      "title": "Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_189",
+      "venue_year": "CoRL2025",
+      "title": "Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance",
+      "field": "n_train_seeds",
+      "hydrogen_val": "5",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_189",
+      "venue_year": "CoRL2025",
+      "title": "Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "11",
+      "sol_val": "11 (real); not_reported (simulation per task)"
+    },
+    {
+      "paper_id": "CoRL2025_196",
+      "venue_year": "CoRL2025",
+      "title": "KineDex: Learning Tactile-Informed Visuomotor Policies via Kinesthetic Teaching for Dexterous Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_199",
+      "venue_year": "CoRL2025",
+      "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_199",
+      "venue_year": "CoRL2025",
+      "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "norm_only",
+      "sol_val": "neither"
+    },
+    {
+      "paper_id": "CoRL2025_199",
+      "venue_year": "CoRL2025",
+      "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-100",
+      "sol_val": "20 per checkpoint per seed for Adroit/DexArt/MetaWorld;100 RoboFactory;20 real"
+    },
+    {
+      "paper_id": "CoRL2025_199",
+      "venue_year": "CoRL2025",
+      "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "sd_only"
+    },
+    {
+      "paper_id": "CoRL2025_199",
+      "venue_year": "CoRL2025",
+      "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_201",
+      "venue_year": "CoRL2025",
+      "title": "Robot Learning from Any Images",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 per SIMPLER task;10 per real task in Section 4.3"
+    },
+    {
+      "paper_id": "CoRL2025_201",
+      "venue_year": "CoRL2025",
+      "title": "Robot Learning from Any Images",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_203",
+      "venue_year": "CoRL2025",
+      "title": "UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-20",
+      "sol_val": "20 per LIBERO task;60 per real task (3 prompts × 20), with 15 in the XSkill comparison"
+    },
+    {
+      "paper_id": "CoRL2025_203",
+      "venue_year": "CoRL2025",
+      "title": "UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_213",
+      "venue_year": "CoRL2025",
+      "title": "MimicFunc: Imitating Tool Manipulation from a Single Human Video via Functional Correspondence",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_216",
+      "venue_year": "CoRL2025",
+      "title": "HyperTASR: Hypernetwork-Driven Task-Aware Scene Representations for Robust Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_216",
+      "venue_year": "CoRL2025",
+      "title": "HyperTASR: Hypernetwork-Driven Task-Aware Scene Representations for Robust Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "15-25",
+      "sol_val": "25 (RLBench); 15 (Real)"
+    },
+    {
+      "paper_id": "CoRL2025_216",
+      "venue_year": "CoRL2025",
+      "title": "HyperTASR: Hypernetwork-Driven Task-Aware Scene Representations for Robust Manipulation",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "sd_only",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_217",
+      "venue_year": "CoRL2025",
+      "title": "Phantom: Training Robots Without Robots Using Only Human Videos",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_217",
+      "venue_year": "CoRL2025",
+      "title": "Phantom: Training Robots Without Robots Using Only Human Videos",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_220",
+      "venue_year": "CoRL2025",
+      "title": "COLLAGE: Adaptive Fusion-based Retrieval for Augmented Policy Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_220",
+      "venue_year": "CoRL2025",
+      "title": "COLLAGE: Adaptive Fusion-based Retrieval for Augmented Policy Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "15-50",
+      "sol_val": "50 (LIBERO-10); 15 (Real)"
+    },
+    {
+      "paper_id": "CoRL2025_228",
+      "venue_year": "CoRL2025",
+      "title": "CLASS: Contrastive Learning via Action Sequence Supervision for Robot Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_228",
+      "venue_year": "CoRL2025",
+      "title": "CLASS: Contrastive Learning via Action Sequence Supervision for Robot Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20-50",
+      "sol_val": "50 per simulation task (20 per LIBERO-Object task);20 per real subtask"
+    },
+    {
+      "paper_id": "CoRL2025_235",
+      "venue_year": "CoRL2025",
+      "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_235",
+      "venue_year": "CoRL2025",
+      "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-30",
+      "sol_val": "10 (per test object/task); 30 (in-distribution comparison)"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "policy_family",
+      "hydrogen_val": "VLA/VLM",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "steps_and_batch",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-30",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_237",
+      "venue_year": "CoRL2025",
+      "title": "EndoVLA: Dual-Phase Vision-Language-Action for Precise Autonomous Tracking in Endoscopy",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_239",
+      "venue_year": "CoRL2025",
+      "title": "LodeStar: Long-horizon Dexterity via Synthetic Data Augmentation from Human Demonstrations",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_239",
+      "venue_year": "CoRL2025",
+      "title": "LodeStar: Long-horizon Dexterity via Synthetic Data Augmentation from Human Demonstrations",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "20",
+      "sol_val": "20 per task per method;20 per reported OOD condition"
+    },
+    {
+      "paper_id": "CoRL2025_240",
+      "venue_year": "CoRL2025",
+      "title": "RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_240",
+      "venue_year": "CoRL2025",
+      "title": "RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models",
+      "field": "code_released",
+      "hydrogen_val": "promised",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_242",
+      "venue_year": "CoRL2025",
+      "title": "Deep Reactive Policy: Learning Reactive Manipulator Motion Planning for Dynamic Environments",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_242",
+      "venue_year": "CoRL2025",
+      "title": "Deep Reactive Policy: Learning Reactive Manipulator Motion Planning for Dynamic Environments",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_242",
+      "venue_year": "CoRL2025",
+      "title": "Deep Reactive Policy: Learning Reactive Manipulator Motion Planning for Dynamic Environments",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "not_reported",
+      "sol_val": "not_reported per task (over 4000 DRPBench and over 50 real instances across tasks)"
+    },
+    {
+      "paper_id": "CoRL2025_246",
+      "venue_year": "CoRL2025",
+      "title": "Lucid-XR: An Extended-Reality Data Engine for Robotic Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_247",
+      "venue_year": "CoRL2025",
+      "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "neither",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_247",
+      "venue_year": "CoRL2025",
+      "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 (Real; per checkpoint); not_reported (RoboCasa)"
+    },
+    {
+      "paper_id": "CoRL2025_254",
+      "venue_year": "CoRL2025",
+      "title": "Meta-Optimization and Program Search using Language Models for Task and Motion Planning",
+      "field": "stage2_decision",
+      "hydrogen_val": "E3_STATE_ONLY",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_256",
+      "venue_year": "CoRL2025",
+      "title": "Adapting by Analogy: OOD Generalization of Visuomotor Policies via Functional Correspondence",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "10 per task, environment condition and method"
+    },
+    {
+      "paper_id": "CoRL2025_256",
+      "venue_year": "CoRL2025",
+      "title": "Adapting by Analogy: OOD Generalization of Visuomotor Policies via Functional Correspondence",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "promised"
+    },
+    {
+      "paper_id": "CoRL2025_257",
+      "venue_year": "CoRL2025",
+      "title": "Vision in Action: Learning Active Perception from Human Demonstrations",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-20",
+      "sol_val": "10 Bag, 20 Cup, 20 Lime and Pot"
+    },
+    {
+      "paper_id": "CoRL2025_257",
+      "venue_year": "CoRL2025",
+      "title": "Vision in Action: Learning Active Perception from Human Demonstrations",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "stage2_decision",
+      "hydrogen_val": "E3_STATE_ONLY",
+      "sol_val": "INCLUDE"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "policy_family",
+      "hydrogen_val": "NA",
+      "sol_val": "DP/Flow"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "NA",
+      "sol_val": "yes_exact"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "NA",
+      "sol_val": "init_only"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "NA",
+      "sol_val": "partial"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "n_train_seeds",
+      "hydrogen_val": "NA",
+      "sol_val": "not_reported"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "NA",
+      "sol_val": "10 (cup rearrangement per perception setup); not_reported (other tasks)"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "NA",
+      "sol_val": "none"
+    },
+    {
+      "paper_id": "CoRL2025_258",
+      "venue_year": "CoRL2025",
+      "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+      "field": "code_released",
+      "hydrogen_val": "NA",
+      "sol_val": "no"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E2_PERCEPTION_NO_POLICY"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "policy_family",
+      "hydrogen_val": "Visual-RL",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_exact",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_259",
+      "venue_year": "CoRL2025",
+      "title": "Force-Modulated Visual Policy for Robot-Assisted Dressing with Arm Motions",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_260",
+      "venue_year": "CoRL2025",
+      "title": "LaVA-Man: Learning Visual Action Representations for Robot Manipulation",
+      "field": "policy_family",
+      "hydrogen_val": "ACT/Transformer",
+      "sol_val": "VLA/VLM"
+    },
+    {
+      "paper_id": "CoRL2025_260",
+      "venue_year": "CoRL2025",
+      "title": "LaVA-Man: Learning Visual Action Representations for Robot Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "5-100",
+      "sol_val": "100 per task (Ravens); 100 test demonstrations (OOPP); 5 scenarios per task (Real); not_reported (Franka Kitchen)"
+    },
+    {
+      "paper_id": "CoRL2025_260",
+      "venue_year": "CoRL2025",
+      "title": "LaVA-Man: Learning Visual Action Representations for Robot Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "yes_url"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "stage2_decision",
+      "hydrogen_val": "INCLUDE",
+      "sol_val": "E3_STATE_ONLY"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "reports_compute_budget",
+      "hydrogen_val": "partial",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "n_train_seeds",
+      "hydrogen_val": "not_reported",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10-300",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "none",
+      "sol_val": "NA"
+    },
+    {
+      "paper_id": "CoRL2025_263",
+      "venue_year": "CoRL2025",
+      "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "sol_val": "NA"
+    }
+  ]
+}

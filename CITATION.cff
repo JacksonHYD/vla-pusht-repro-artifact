@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this artifact or its results, please cite it as below."
 title: "PushT reproduction artifact: configuration, compute and sampling in a robot learning benchmark"
 type: software
-version: 1.0.0
-date-released: 2026-11-07
+version: 2.0.0
+date-released: 2026-12-02
 license: CC-BY-4.0
-doi: 10.5281/zenodo.24034427
+doi: 10.5281/zenodo.24738145
 repository-code: "https://github.com/JacksonHYD/vla-pusht-repro-artifact"
 abstract: >-
   Code, per-episode evaluation results and source patches for a study of how much

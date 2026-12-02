@@ -1,0 +1,145 @@
+{
+  "seed": 20250301,
+  "sampling_design": "40% venue-stratified random sample across downloaded PDFs (N=198)",
+  "total_papers": 79,
+  "venue_counts": {
+    "NeurIPS2025": 29,
+    "CoRL2025": 50
+  },
+  "batches": [
+    {
+      "batch_id": "sol_batch_01",
+      "count": 15,
+      "venues": [
+        "NeurIPS2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_01.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_01.jsonl",
+      "paper_ids": [
+        "NeurIPS2025_116644",
+        "NeurIPS2025_116965",
+        "NeurIPS2025_118381",
+        "NeurIPS2025_119423",
+        "NeurIPS2025_121871",
+        "NeurIPS2025_118280",
+        "NeurIPS2025_118219",
+        "NeurIPS2025_118204",
+        "NeurIPS2025_117747",
+        "NeurIPS2025_117230",
+        "NeurIPS2025_116975",
+        "NeurIPS2025_119957",
+        "NeurIPS2025_115816",
+        "NeurIPS2025_115803",
+        "NeurIPS2025_116620"
+      ]
+    },
+    {
+      "batch_id": "sol_batch_02",
+      "count": 14,
+      "venues": [
+        "NeurIPS2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_02.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_02.jsonl",
+      "paper_ids": [
+        "NeurIPS2025_117768",
+        "NeurIPS2025_115842",
+        "NeurIPS2025_119037",
+        "NeurIPS2025_115268",
+        "NeurIPS2025_116823",
+        "NeurIPS2025_115779",
+        "NeurIPS2025_115477",
+        "NeurIPS2025_117675",
+        "NeurIPS2025_117261",
+        "NeurIPS2025_116373",
+        "NeurIPS2025_116719",
+        "NeurIPS2025_118635",
+        "NeurIPS2025_119355",
+        "NeurIPS2025_117673"
+      ]
+    },
+    {
+      "batch_id": "sol_batch_03",
+      "count": 17,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_03.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_03.jsonl",
+      "paper_ids": [
+        "CoRL2025_001",
+        "CoRL2025_002",
+        "CoRL2025_006",
+        "CoRL2025_012",
+        "CoRL2025_016",
+        "CoRL2025_018",
+        "CoRL2025_021",
+        "CoRL2025_028",
+        "CoRL2025_040",
+        "CoRL2025_051",
+        "CoRL2025_056",
+        "CoRL2025_057",
+        "CoRL2025_059",
+        "CoRL2025_060",
+        "CoRL2025_061",
+        "CoRL2025_065",
+        "CoRL2025_068"
+      ]
+    },
+    {
+      "batch_id": "sol_batch_04",
+      "count": 17,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_04.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_04.jsonl",
+      "paper_ids": [
+        "CoRL2025_096",
+        "CoRL2025_098",
+        "CoRL2025_100",
+        "CoRL2025_105",
+        "CoRL2025_111",
+        "CoRL2025_114",
+        "CoRL2025_115",
+        "CoRL2025_119",
+        "CoRL2025_125",
+        "CoRL2025_131",
+        "CoRL2025_137",
+        "CoRL2025_138",
+        "CoRL2025_143",
+        "CoRL2025_144",
+        "CoRL2025_147",
+        "CoRL2025_152",
+        "CoRL2025_166"
+      ]
+    },
+    {
+      "batch_id": "sol_batch_05",
+      "count": 16,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_05.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_05.jsonl",
+      "paper_ids": [
+        "CoRL2025_167",
+        "CoRL2025_176",
+        "CoRL2025_183",
+        "CoRL2025_186",
+        "CoRL2025_187",
+        "CoRL2025_199",
+        "CoRL2025_201",
+        "CoRL2025_203",
+        "CoRL2025_211",
+        "CoRL2025_228",
+        "CoRL2025_237",
+        "CoRL2025_239",
+        "CoRL2025_242",
+        "CoRL2025_256",
+        "CoRL2025_257",
+        "CoRL2025_259"
+      ]
+    }
+  ]
+}

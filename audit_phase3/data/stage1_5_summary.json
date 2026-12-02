@@ -1,0 +1,33 @@
+{
+  "total_stage1_candidates": 337,
+  "total_include_stage2": 207,
+  "neurips_2025": {
+    "stage1_candidates": 111,
+    "include_stage2": 82,
+    "by_code": {
+      "E0_NON_ROBOTICS": 7,
+      "E2_PERCEPTION_NO_POLICY": 13,
+      "E3_STATE_ONLY": 7,
+      "E4_SURVEY_THEORY_HARDWARE": 2,
+      "INCLUDE_STAGE2": 82
+    }
+  },
+  "corl_2025": {
+    "stage1_candidates": 226,
+    "include_stage2": 125,
+    "by_code": {
+      "E1_LOCOMOTION_NAV": 37,
+      "E2_PERCEPTION_NO_POLICY": 38,
+      "E3_STATE_ONLY": 21,
+      "E4_SURVEY_THEORY_HARDWARE": 5,
+      "INCLUDE_STAGE2": 125
+    }
+  },
+  "eligible_modality_hints": {
+    "rgb+3d": 21,
+    "rgb+tactile_or_force": 59,
+    "rgb_or_vla": 122,
+    "rgbd_or_pc": 5
+  },
+  "eligible_benchmark_papers": 13
+}

@@ -1,0 +1,1026 @@
+{
+  "adjudication_coverage": {
+    "total_stage1_candidates": 207,
+    "downloaded_pdfs": 198,
+    "double_coded_and_adjudicated": 198,
+    "pending_coder2_ids": [],
+    "e5_no_pdf": 9,
+    "resolved_disagreement_rows": 484
+  },
+  "stage2_overall": {
+    "INCLUDE": 148,
+    "E3_STATE_ONLY": 34,
+    "E2_PERCEPTION_NO_POLICY": 12,
+    "E5_NO_PDF": 9,
+    "E4_SURVEY_THEORY_HARDWARE": 3,
+    "E1_LOCOMOTION_NAV": 1
+  },
+  "stage2_by_venue": {
+    "NeurIPS2025": {
+      "INCLUDE": 55,
+      "E3_STATE_ONLY": 14,
+      "E5_NO_PDF": 9,
+      "E2_PERCEPTION_NO_POLICY": 2,
+      "E4_SURVEY_THEORY_HARDWARE": 2
+    },
+    "CoRL2025": {
+      "INCLUDE": 93,
+      "E3_STATE_ONLY": 20,
+      "E2_PERCEPTION_NO_POLICY": 10,
+      "E4_SURVEY_THEORY_HARDWARE": 1,
+      "E1_LOCOMOTION_NAV": 1
+    }
+  },
+  "n_included": 148,
+  "n_neurips_included": 55,
+  "n_corl_included": 93,
+  "policy_family_overall": {
+    "DP/Flow": 62,
+    "VLA/VLM": 49,
+    "ACT/Transformer": 17,
+    "Other": 8,
+    "BC-RNN/MLP": 6,
+    "Visual-RL": 6
+  },
+  "url_disclosure_overall": {
+    "project_page_only_in_pdf": 103,
+    "direct_code_repo_in_pdf": 25,
+    "no_url_in_pdf": 16,
+    "promised_no_url": 4
+  },
+  "url_disclosure_by_venue": {
+    "NeurIPS2025": {
+      "project_page_only_in_pdf": 27,
+      "direct_code_repo_in_pdf": 21,
+      "no_url_in_pdf": 5,
+      "promised_no_url": 2
+    },
+    "CoRL2025": {
+      "project_page_only_in_pdf": 76,
+      "no_url_in_pdf": 11,
+      "direct_code_repo_in_pdf": 4,
+      "promised_no_url": 2
+    }
+  },
+  "eval_episodes_summary": {
+    "overall": {
+      "n": 148,
+      "reported_n": 130,
+      "max_ep_stats": {
+        "n": 130,
+        "median": 30.0,
+        "q25": 20.0,
+        "q75": 50.0,
+        "min": 3,
+        "max": 4580
+      },
+      "min_ep_stats": {
+        "n": 130,
+        "median": 15.0,
+        "q25": 10.0,
+        "q75": 20.0,
+        "min": 3,
+        "max": 1000
+      },
+      "bins_max": {
+        "<=10": 23,
+        "11-20": 30,
+        "21-50": 47,
+        ">50": 30,
+        "not_reported": 18
+      },
+      "bins_min": {
+        "<=10": 59,
+        "11-20": 49,
+        "21-50": 17,
+        ">50": 5,
+        "not_reported": 18
+      },
+      "gt50_any": {
+        "k": 30,
+        "n": 148,
+        "pct": 20.3,
+        "lo": 14.6,
+        "hi": 27.5
+      },
+      "ge50_any": {
+        "k": 56,
+        "n": 148,
+        "pct": 37.8,
+        "lo": 30.4,
+        "hi": 45.9
+      },
+      "gt50_min": {
+        "k": 5,
+        "n": 148,
+        "pct": 3.4,
+        "lo": 1.5,
+        "hi": 7.7
+      },
+      "le20_min": {
+        "k": 108,
+        "n": 148,
+        "pct": 73.0,
+        "lo": 65.3,
+        "hi": 79.5
+      },
+      "le10_min": {
+        "k": 59,
+        "n": 148,
+        "pct": 39.9,
+        "lo": 32.3,
+        "hi": 47.9
+      }
+    },
+    "by_venue": {
+      "NeurIPS2025": {
+        "n": 55,
+        "reported_n": 43,
+        "max_ep_stats": {
+          "n": 43,
+          "median": 50.0,
+          "q25": 22.0,
+          "q75": 75.0,
+          "min": 3,
+          "max": 1000
+        },
+        "min_ep_stats": {
+          "n": 43,
+          "median": 20.0,
+          "q25": 11.0,
+          "q75": 20.0,
+          "min": 3,
+          "max": 1000
+        },
+        "bins_max": {
+          "<=10": 5,
+          "11-20": 6,
+          "21-50": 21,
+          ">50": 11,
+          "not_reported": 12
+        },
+        "bins_min": {
+          "<=10": 11,
+          "11-20": 22,
+          "21-50": 8,
+          ">50": 2,
+          "not_reported": 12
+        },
+        "gt50_any": {
+          "k": 11,
+          "n": 55,
+          "pct": 20.0,
+          "lo": 11.6,
+          "hi": 32.4
+        },
+        "ge50_any": {
+          "k": 23,
+          "n": 55,
+          "pct": 41.8,
+          "lo": 29.7,
+          "hi": 55.0
+        },
+        "gt50_min": {
+          "k": 2,
+          "n": 55,
+          "pct": 3.6,
+          "lo": 1.0,
+          "hi": 12.3
+        },
+        "le20_min": {
+          "k": 33,
+          "n": 55,
+          "pct": 60.0,
+          "lo": 46.8,
+          "hi": 71.9
+        },
+        "le10_min": {
+          "k": 11,
+          "n": 55,
+          "pct": 20.0,
+          "lo": 11.6,
+          "hi": 32.4
+        }
+      },
+      "CoRL2025": {
+        "n": 93,
+        "reported_n": 87,
+        "max_ep_stats": {
+          "n": 87,
+          "median": 25.0,
+          "q25": 15.0,
+          "q75": 50.0,
+          "min": 5,
+          "max": 4580
+        },
+        "min_ep_stats": {
+          "n": 87,
+          "median": 10.0,
+          "q25": 10.0,
+          "q75": 20.0,
+          "min": 3,
+          "max": 150
+        },
+        "bins_max": {
+          "<=10": 18,
+          "11-20": 24,
+          "21-50": 26,
+          ">50": 19,
+          "not_reported": 6
+        },
+        "bins_min": {
+          "<=10": 48,
+          "11-20": 27,
+          "21-50": 9,
+          ">50": 3,
+          "not_reported": 6
+        },
+        "gt50_any": {
+          "k": 19,
+          "n": 93,
+          "pct": 20.4,
+          "lo": 13.5,
+          "hi": 29.7
+        },
+        "ge50_any": {
+          "k": 33,
+          "n": 93,
+          "pct": 35.5,
+          "lo": 26.5,
+          "hi": 45.6
+        },
+        "gt50_min": {
+          "k": 3,
+          "n": 93,
+          "pct": 3.2,
+          "lo": 1.1,
+          "hi": 9.1
+        },
+        "le20_min": {
+          "k": 75,
+          "n": 93,
+          "pct": 80.6,
+          "lo": 71.5,
+          "hi": 87.4
+        },
+        "le10_min": {
+          "k": 48,
+          "n": 93,
+          "pct": 51.6,
+          "lo": 41.6,
+          "hi": 61.5
+        }
+      }
+    },
+    "by_env_regime": {
+      "Sim-only": {
+        "n": 17,
+        "reported_n": 8,
+        "max_ep_stats": {
+          "n": 8,
+          "median": 37.5,
+          "q25": 20.0,
+          "q75": 62.5,
+          "min": 10,
+          "max": 100
+        },
+        "min_ep_stats": {
+          "n": 8,
+          "median": 37.5,
+          "q25": 20.0,
+          "q75": 62.5,
+          "min": 10,
+          "max": 100
+        },
+        "bins_max": {
+          "<=10": 1,
+          "11-20": 2,
+          "21-50": 3,
+          ">50": 2,
+          "not_reported": 9
+        },
+        "bins_min": {
+          "<=10": 1,
+          "11-20": 2,
+          "21-50": 3,
+          ">50": 2,
+          "not_reported": 9
+        },
+        "gt50_any": {
+          "k": 2,
+          "n": 17,
+          "pct": 11.8,
+          "lo": 3.3,
+          "hi": 34.3
+        },
+        "ge50_any": {
+          "k": 4,
+          "n": 17,
+          "pct": 23.5,
+          "lo": 9.6,
+          "hi": 47.3
+        },
+        "gt50_min": {
+          "k": 2,
+          "n": 17,
+          "pct": 11.8,
+          "lo": 3.3,
+          "hi": 34.3
+        },
+        "le20_min": {
+          "k": 3,
+          "n": 17,
+          "pct": 17.6,
+          "lo": 6.2,
+          "hi": 41.0
+        },
+        "le10_min": {
+          "k": 1,
+          "n": 17,
+          "pct": 5.9,
+          "lo": 1.0,
+          "hi": 27.0
+        }
+      },
+      "Sim+Real": {
+        "n": 98,
+        "reported_n": 89,
+        "max_ep_stats": {
+          "n": 89,
+          "median": 50.0,
+          "q25": 20.0,
+          "q75": 100.0,
+          "min": 3,
+          "max": 4580
+        },
+        "min_ep_stats": {
+          "n": 89,
+          "median": 15.0,
+          "q25": 10.0,
+          "q75": 20.0,
+          "min": 3,
+          "max": 1000
+        },
+        "bins_max": {
+          "<=10": 14,
+          "11-20": 12,
+          "21-50": 36,
+          ">50": 27,
+          "not_reported": 9
+        },
+        "bins_min": {
+          "<=10": 39,
+          "11-20": 34,
+          "21-50": 13,
+          ">50": 3,
+          "not_reported": 9
+        },
+        "gt50_any": {
+          "k": 27,
+          "n": 98,
+          "pct": 27.6,
+          "lo": 19.7,
+          "hi": 37.1
+        },
+        "ge50_any": {
+          "k": 51,
+          "n": 98,
+          "pct": 52.0,
+          "lo": 42.3,
+          "hi": 61.7
+        },
+        "gt50_min": {
+          "k": 3,
+          "n": 98,
+          "pct": 3.1,
+          "lo": 1.0,
+          "hi": 8.6
+        },
+        "le20_min": {
+          "k": 73,
+          "n": 98,
+          "pct": 74.5,
+          "lo": 65.0,
+          "hi": 82.1
+        },
+        "le10_min": {
+          "k": 39,
+          "n": 98,
+          "pct": 39.8,
+          "lo": 30.7,
+          "hi": 49.7
+        }
+      },
+      "Real-only": {
+        "n": 33,
+        "reported_n": 33,
+        "max_ep_stats": {
+          "n": 33,
+          "median": 20.0,
+          "q25": 13.0,
+          "q75": 25.0,
+          "min": 10,
+          "max": 70
+        },
+        "min_ep_stats": {
+          "n": 33,
+          "median": 10.0,
+          "q25": 10.0,
+          "q75": 20.0,
+          "min": 5,
+          "max": 25
+        },
+        "bins_max": {
+          "<=10": 8,
+          "11-20": 16,
+          "21-50": 8,
+          ">50": 1,
+          "not_reported": 0
+        },
+        "bins_min": {
+          "<=10": 19,
+          "11-20": 13,
+          "21-50": 1,
+          ">50": 0,
+          "not_reported": 0
+        },
+        "gt50_any": {
+          "k": 1,
+          "n": 33,
+          "pct": 3.0,
+          "lo": 0.5,
+          "hi": 15.3
+        },
+        "ge50_any": {
+          "k": 1,
+          "n": 33,
+          "pct": 3.0,
+          "lo": 0.5,
+          "hi": 15.3
+        },
+        "gt50_min": {
+          "k": 0,
+          "n": 33,
+          "pct": 0.0,
+          "lo": 0.0,
+          "hi": 10.4
+        },
+        "le20_min": {
+          "k": 32,
+          "n": 33,
+          "pct": 97.0,
+          "lo": 84.7,
+          "hi": 99.5
+        },
+        "le10_min": {
+          "k": 19,
+          "n": 33,
+          "pct": 57.6,
+          "lo": 40.8,
+          "hi": 72.8
+        }
+      }
+    }
+  },
+  "venue_comparisons": {
+    "crop_exact": {
+      "overall": {
+        "k": 28,
+        "n": 148,
+        "pct": 18.9,
+        "lo": 13.4,
+        "hi": 26.0
+      },
+      "NeurIPS2025": {
+        "k": 8,
+        "n": 55,
+        "pct": 14.5,
+        "lo": 7.6,
+        "hi": 26.2
+      },
+      "CoRL2025": {
+        "k": 20,
+        "n": 93,
+        "pct": 21.5,
+        "lo": 14.4,
+        "hi": 30.9
+      },
+      "diff_neurips_minus_corl_pp": -7.0,
+      "fisher_p": 0.3862495240141466
+    },
+    "crop_no": {
+      "overall": {
+        "k": 38,
+        "n": 148,
+        "pct": 25.7,
+        "lo": 19.3,
+        "hi": 33.3
+      },
+      "NeurIPS2025": {
+        "k": 15,
+        "n": 55,
+        "pct": 27.3,
+        "lo": 17.3,
+        "hi": 40.2
+      },
+      "CoRL2025": {
+        "k": 23,
+        "n": 93,
+        "pct": 24.7,
+        "lo": 17.1,
+        "hi": 34.4
+      },
+      "diff_neurips_minus_corl_pp": 2.5,
+      "fisher_p": 0.8458651096536455
+    },
+    "init_and_norm": {
+      "overall": {
+        "k": 8,
+        "n": 148,
+        "pct": 5.4,
+        "lo": 2.8,
+        "hi": 10.3
+      },
+      "NeurIPS2025": {
+        "k": 3,
+        "n": 55,
+        "pct": 5.5,
+        "lo": 1.9,
+        "hi": 14.9
+      },
+      "CoRL2025": {
+        "k": 5,
+        "n": 93,
+        "pct": 5.4,
+        "lo": 2.3,
+        "hi": 12.0
+      },
+      "diff_neurips_minus_corl_pp": 0.1,
+      "fisher_p": 1.0
+    },
+    "any_norm": {
+      "overall": {
+        "k": 10,
+        "n": 148,
+        "pct": 6.8,
+        "lo": 3.7,
+        "hi": 12.0
+      },
+      "NeurIPS2025": {
+        "k": 3,
+        "n": 55,
+        "pct": 5.5,
+        "lo": 1.9,
+        "hi": 14.9
+      },
+      "CoRL2025": {
+        "k": 7,
+        "n": 93,
+        "pct": 7.5,
+        "lo": 3.7,
+        "hi": 14.7
+      },
+      "diff_neurips_minus_corl_pp": -2.1,
+      "fisher_p": 0.7447101294864609
+    },
+    "compute_full_with_baselines": {
+      "overall": {
+        "k": 27,
+        "n": 148,
+        "pct": 18.2,
+        "lo": 12.9,
+        "hi": 25.2
+      },
+      "NeurIPS2025": {
+        "k": 9,
+        "n": 55,
+        "pct": 16.4,
+        "lo": 8.9,
+        "hi": 28.3
+      },
+      "CoRL2025": {
+        "k": 18,
+        "n": 93,
+        "pct": 19.4,
+        "lo": 12.6,
+        "hi": 28.5
+      },
+      "diff_neurips_minus_corl_pp": -3.0,
+      "fisher_p": 0.8260573553392943
+    },
+    "compute_proposed_steps_batch": {
+      "overall": {
+        "k": 62,
+        "n": 148,
+        "pct": 41.9,
+        "lo": 34.2,
+        "hi": 49.9
+      },
+      "NeurIPS2025": {
+        "k": 33,
+        "n": 55,
+        "pct": 60.0,
+        "lo": 46.8,
+        "hi": 71.9
+      },
+      "CoRL2025": {
+        "k": 29,
+        "n": 93,
+        "pct": 31.2,
+        "lo": 22.7,
+        "hi": 41.2
+      },
+      "diff_neurips_minus_corl_pp": 28.8,
+      "fisher_p": 0.0009684775954961276
+    },
+    "multi_seed_ge2": {
+      "overall": {
+        "k": 36,
+        "n": 148,
+        "pct": 24.3,
+        "lo": 18.1,
+        "hi": 31.8
+      },
+      "NeurIPS2025": {
+        "k": 15,
+        "n": 55,
+        "pct": 27.3,
+        "lo": 17.3,
+        "hi": 40.2
+      },
+      "CoRL2025": {
+        "k": 21,
+        "n": 93,
+        "pct": 22.6,
+        "lo": 15.3,
+        "hi": 32.1
+      },
+      "diff_neurips_minus_corl_pp": 4.7,
+      "fisher_p": 0.5555286193387797
+    },
+    "uncertainty_any": {
+      "overall": {
+        "k": 62,
+        "n": 148,
+        "pct": 41.9,
+        "lo": 34.2,
+        "hi": 49.9
+      },
+      "NeurIPS2025": {
+        "k": 29,
+        "n": 55,
+        "pct": 52.7,
+        "lo": 39.8,
+        "hi": 65.3
+      },
+      "CoRL2025": {
+        "k": 33,
+        "n": 93,
+        "pct": 35.5,
+        "lo": 26.5,
+        "hi": 45.6
+      },
+      "diff_neurips_minus_corl_pp": 17.2,
+      "fisher_p": 0.05744866645007524
+    },
+    "paired_test": {
+      "overall": {
+        "k": 5,
+        "n": 148,
+        "pct": 3.4,
+        "lo": 1.5,
+        "hi": 7.7
+      },
+      "NeurIPS2025": {
+        "k": 0,
+        "n": 55,
+        "pct": 0.0,
+        "lo": 0.0,
+        "hi": 6.5
+      },
+      "CoRL2025": {
+        "k": 5,
+        "n": 93,
+        "pct": 5.4,
+        "lo": 2.3,
+        "hi": 12.0
+      },
+      "diff_neurips_minus_corl_pp": -5.4,
+      "fisher_p": 0.15771635065700118
+    },
+    "eval_ep_gt50_any": {
+      "overall": {
+        "k": 30,
+        "n": 148,
+        "pct": 20.3,
+        "lo": 14.6,
+        "hi": 27.5
+      },
+      "NeurIPS2025": {
+        "k": 11,
+        "n": 55,
+        "pct": 20.0,
+        "lo": 11.6,
+        "hi": 32.4
+      },
+      "CoRL2025": {
+        "k": 19,
+        "n": 93,
+        "pct": 20.4,
+        "lo": 13.5,
+        "hi": 29.7
+      },
+      "diff_neurips_minus_corl_pp": -0.4,
+      "fisher_p": 1.0
+    },
+    "eval_ep_ge50_any": {
+      "overall": {
+        "k": 56,
+        "n": 148,
+        "pct": 37.8,
+        "lo": 30.4,
+        "hi": 45.9
+      },
+      "NeurIPS2025": {
+        "k": 23,
+        "n": 55,
+        "pct": 41.8,
+        "lo": 29.7,
+        "hi": 55.0
+      },
+      "CoRL2025": {
+        "k": 33,
+        "n": 93,
+        "pct": 35.5,
+        "lo": 26.5,
+        "hi": 45.6
+      },
+      "diff_neurips_minus_corl_pp": 6.3,
+      "fisher_p": 0.4853641333530673
+    },
+    "eval_ep_le20_min": {
+      "overall": {
+        "k": 108,
+        "n": 148,
+        "pct": 73.0,
+        "lo": 65.3,
+        "hi": 79.5
+      },
+      "NeurIPS2025": {
+        "k": 33,
+        "n": 55,
+        "pct": 60.0,
+        "lo": 46.8,
+        "hi": 71.9
+      },
+      "CoRL2025": {
+        "k": 75,
+        "n": 93,
+        "pct": 80.6,
+        "lo": 71.5,
+        "hi": 87.4
+      },
+      "diff_neurips_minus_corl_pp": -20.6,
+      "fisher_p": 0.007698872061969578
+    },
+    "code_verified_public": {
+      "overall": {
+        "k": 64,
+        "n": 148,
+        "pct": 43.2,
+        "lo": 35.5,
+        "hi": 51.3
+      },
+      "NeurIPS2025": {
+        "k": 32,
+        "n": 55,
+        "pct": 58.2,
+        "lo": 45.0,
+        "hi": 70.3
+      },
+      "CoRL2025": {
+        "k": 32,
+        "n": 93,
+        "pct": 34.4,
+        "lo": 25.5,
+        "hi": 44.5
+      },
+      "diff_neurips_minus_corl_pp": 23.8,
+      "fisher_p": 0.006050005284908681
+    },
+    "code_direct_pdf_url": {
+      "overall": {
+        "k": 25,
+        "n": 148,
+        "pct": 16.9,
+        "lo": 11.7,
+        "hi": 23.7
+      },
+      "NeurIPS2025": {
+        "k": 21,
+        "n": 55,
+        "pct": 38.2,
+        "lo": 26.5,
+        "hi": 51.4
+      },
+      "CoRL2025": {
+        "k": 4,
+        "n": 93,
+        "pct": 4.3,
+        "lo": 1.7,
+        "hi": 10.5
+      },
+      "diff_neurips_minus_corl_pp": 33.9,
+      "fisher_p": 1.9417665709661192e-07
+    },
+    "code_direct_or_project_url": {
+      "overall": {
+        "k": 128,
+        "n": 148,
+        "pct": 86.5,
+        "lo": 80.0,
+        "hi": 91.1
+      },
+      "NeurIPS2025": {
+        "k": 48,
+        "n": 55,
+        "pct": 87.3,
+        "lo": 76.0,
+        "hi": 93.7
+      },
+      "CoRL2025": {
+        "k": 80,
+        "n": 93,
+        "pct": 86.0,
+        "lo": 77.5,
+        "hi": 91.6
+      },
+      "diff_neurips_minus_corl_pp": 1.3,
+      "fisher_p": 1.0
+    }
+  },
+  "dp_flow_vs_vla_vlm": {
+    "crop_exact": {
+      "g1": {
+        "k": 18,
+        "n": 62,
+        "pct": 29.0,
+        "lo": 19.2,
+        "hi": 41.3
+      },
+      "g2": {
+        "k": 3,
+        "n": 49,
+        "pct": 6.1,
+        "lo": 2.1,
+        "hi": 16.5
+      },
+      "diff_pp": 22.9,
+      "fisher_p": 0.0028132434867510652
+    },
+    "init_and_norm": {
+      "g1": {
+        "k": 5,
+        "n": 62,
+        "pct": 8.1,
+        "lo": 3.5,
+        "hi": 17.5
+      },
+      "g2": {
+        "k": 0,
+        "n": 49,
+        "pct": 0.0,
+        "lo": 0.0,
+        "hi": 7.3
+      },
+      "diff_pp": 8.1,
+      "fisher_p": 0.06536812041399198
+    },
+    "any_norm": {
+      "g1": {
+        "k": 7,
+        "n": 62,
+        "pct": 11.3,
+        "lo": 5.6,
+        "hi": 21.5
+      },
+      "g2": {
+        "k": 0,
+        "n": 49,
+        "pct": 0.0,
+        "lo": 0.0,
+        "hi": 7.3
+      },
+      "diff_pp": 11.3,
+      "fisher_p": 0.0170092667010027
+    },
+    "compute_full_with_baselines": {
+      "g1": {
+        "k": 15,
+        "n": 62,
+        "pct": 24.2,
+        "lo": 15.2,
+        "hi": 36.2
+      },
+      "g2": {
+        "k": 5,
+        "n": 49,
+        "pct": 10.2,
+        "lo": 4.4,
+        "hi": 21.8
+      },
+      "diff_pp": 14.0,
+      "fisher_p": 0.08104269796459458
+    },
+    "compute_proposed_steps_batch": {
+      "g1": {
+        "k": 25,
+        "n": 62,
+        "pct": 40.3,
+        "lo": 29.0,
+        "hi": 52.7
+      },
+      "g2": {
+        "k": 21,
+        "n": 49,
+        "pct": 42.9,
+        "lo": 30.0,
+        "hi": 56.7
+      },
+      "diff_pp": -2.5,
+      "fisher_p": 0.8472986234293706
+    },
+    "multi_seed_ge2": {
+      "g1": {
+        "k": 20,
+        "n": 62,
+        "pct": 32.3,
+        "lo": 22.0,
+        "hi": 44.6
+      },
+      "g2": {
+        "k": 4,
+        "n": 49,
+        "pct": 8.2,
+        "lo": 3.2,
+        "hi": 19.2
+      },
+      "diff_pp": 24.1,
+      "fisher_p": 0.0023610529672095076
+    },
+    "uncertainty_any": {
+      "g1": {
+        "k": 30,
+        "n": 62,
+        "pct": 48.4,
+        "lo": 36.4,
+        "hi": 60.6
+      },
+      "g2": {
+        "k": 17,
+        "n": 49,
+        "pct": 34.7,
+        "lo": 22.9,
+        "hi": 48.7
+      },
+      "diff_pp": 13.7,
+      "fisher_p": 0.1775628529597305
+    },
+    "eval_ep_gt50_any": {
+      "g1": {
+        "k": 18,
+        "n": 62,
+        "pct": 29.0,
+        "lo": 19.2,
+        "hi": 41.3
+      },
+      "g2": {
+        "k": 6,
+        "n": 49,
+        "pct": 12.2,
+        "lo": 5.7,
+        "hi": 24.2
+      },
+      "diff_pp": 16.8,
+      "fisher_p": 0.0383673713547161
+    },
+    "code_verified_public": {
+      "g1": {
+        "k": 28,
+        "n": 62,
+        "pct": 45.2,
+        "lo": 33.4,
+        "hi": 57.5
+      },
+      "g2": {
+        "k": 20,
+        "n": 49,
+        "pct": 40.8,
+        "lo": 28.2,
+        "hi": 54.8
+      },
+      "diff_pp": 4.3,
+      "fisher_p": 0.7019755251605722
+    }
+  }
+}

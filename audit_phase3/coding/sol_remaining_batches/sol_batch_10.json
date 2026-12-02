@@ -1,0 +1,154 @@
+[
+  {
+    "paper_id": "CoRL2025_053",
+    "venue": "CoRL2025",
+    "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_053.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_053.json"
+  },
+  {
+    "paper_id": "CoRL2025_081",
+    "venue": "CoRL2025",
+    "title": "LaDi-WM: A Latent Diffusion-Based World Model for Predictive Manipulation",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_081.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_081.json"
+  },
+  {
+    "paper_id": "CoRL2025_082",
+    "venue": "CoRL2025",
+    "title": "Learning Long-Context Diffusion Policies via Past-Token Prediction",
+    "page_count": 12,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_082.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_082.json"
+  },
+  {
+    "paper_id": "CoRL2025_087",
+    "venue": "CoRL2025",
+    "title": "Point Policy: Unifying Observations and Actions with Key Points for Robot Manipulation",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_087.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_087.json"
+  },
+  {
+    "paper_id": "CoRL2025_090",
+    "venue": "CoRL2025",
+    "title": "ControlVLA: Few-shot Object-centric Adaptation for Pre-trained Vision-Language-Action Models",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_090.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_090.json"
+  },
+  {
+    "paper_id": "CoRL2025_093",
+    "venue": "CoRL2025",
+    "title": "Morphologically Symmetric Reinforcement Learning for Ambidextrous Bimanual Manipulation",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_093.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_093.json"
+  },
+  {
+    "paper_id": "CoRL2025_095",
+    "venue": "CoRL2025",
+    "title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_095.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_095.json"
+  },
+  {
+    "paper_id": "CoRL2025_097",
+    "venue": "CoRL2025",
+    "title": "Reflective Planning: Vision-Language Models for Multi-Stage Long-Horizon Robotic Manipulation",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_097.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_097.json"
+  },
+  {
+    "paper_id": "CoRL2025_104",
+    "venue": "CoRL2025",
+    "title": "Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference Scoped Exploration",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_104.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_104.json"
+  },
+  {
+    "paper_id": "CoRL2025_107",
+    "venue": "CoRL2025",
+    "title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
+    "page_count": 26,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_107.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_107.json"
+  },
+  {
+    "paper_id": "CoRL2025_113",
+    "venue": "CoRL2025",
+    "title": "MirrorDuo: Reflection-Consistent Visuomotor Learning from Mirrored Demonstration Pairs",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_113.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_113.json"
+  },
+  {
+    "paper_id": "CoRL2025_117",
+    "venue": "CoRL2025",
+    "title": "CASPER: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_117.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_117.json"
+  },
+  {
+    "paper_id": "CoRL2025_118",
+    "venue": "CoRL2025",
+    "title": "VT-Refine: Learning Bimanual Assembly with Visuo-Tactile Feedback via Simulation Fine-Tuning",
+    "page_count": 17,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_118.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_118.json"
+  },
+  {
+    "paper_id": "CoRL2025_121",
+    "venue": "CoRL2025",
+    "title": "exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_121.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_121.json"
+  },
+  {
+    "paper_id": "CoRL2025_124",
+    "venue": "CoRL2025",
+    "title": "ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_124.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_124.json"
+  },
+  {
+    "paper_id": "CoRL2025_126",
+    "venue": "CoRL2025",
+    "title": "Generalist Robot Manipulation beyond Action Labeled Data",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_126.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_126.json"
+  },
+  {
+    "paper_id": "CoRL2025_129",
+    "venue": "CoRL2025",
+    "title": "Tool-as-Interface: Learning Robot Policies from Observing Human Tool Use",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_129.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_129.json"
+  },
+  {
+    "paper_id": "CoRL2025_132",
+    "venue": "CoRL2025",
+    "title": "AgentWorld: An Interactive Simulation Platform for Scene Construction and Mobile Robotic Manipulation",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_132.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_132.json"
+  },
+  {
+    "paper_id": "CoRL2025_135",
+    "venue": "CoRL2025",
+    "title": "Generative Visual Foresight Meets Task-Agnostic Pose Estimation in Robotic Table-top Manipulation",
+    "page_count": 24,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_135.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_135.json"
+  }
+]

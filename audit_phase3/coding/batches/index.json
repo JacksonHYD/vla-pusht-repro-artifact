@@ -1,0 +1,313 @@
+{
+  "total_papers": 198,
+  "batches": [
+    {
+      "batch_id": "batch_01",
+      "count": 19,
+      "venues": [
+        "NeurIPS2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_01.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_01.jsonl",
+      "paper_ids": [
+        "NeurIPS2025_116644",
+        "NeurIPS2025_121865",
+        "NeurIPS2025_116965",
+        "NeurIPS2025_120169",
+        "NeurIPS2025_118381",
+        "NeurIPS2025_119931",
+        "NeurIPS2025_119423",
+        "NeurIPS2025_119348",
+        "NeurIPS2025_119019",
+        "NeurIPS2025_118955",
+        "NeurIPS2025_121871",
+        "NeurIPS2025_118280",
+        "NeurIPS2025_118219",
+        "NeurIPS2025_118213",
+        "NeurIPS2025_118204",
+        "NeurIPS2025_118121",
+        "NeurIPS2025_117811",
+        "NeurIPS2025_117747",
+        "NeurIPS2025_117653"
+      ]
+    },
+    {
+      "batch_id": "batch_02",
+      "count": 18,
+      "venues": [
+        "NeurIPS2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_02.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_02.jsonl",
+      "paper_ids": [
+        "NeurIPS2025_117411",
+        "NeurIPS2025_117358",
+        "NeurIPS2025_117230",
+        "NeurIPS2025_119747",
+        "NeurIPS2025_117079",
+        "NeurIPS2025_117587",
+        "NeurIPS2025_116985",
+        "NeurIPS2025_116975",
+        "NeurIPS2025_116531",
+        "NeurIPS2025_119957",
+        "NeurIPS2025_116350",
+        "NeurIPS2025_115132",
+        "NeurIPS2025_115968",
+        "NeurIPS2025_115843",
+        "NeurIPS2025_115816",
+        "NeurIPS2025_115803",
+        "NeurIPS2025_118438",
+        "NeurIPS2025_119049"
+      ]
+    },
+    {
+      "batch_id": "batch_03",
+      "count": 18,
+      "venues": [
+        "NeurIPS2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_03.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_03.jsonl",
+      "paper_ids": [
+        "NeurIPS2025_116674",
+        "NeurIPS2025_116620",
+        "NeurIPS2025_117768",
+        "NeurIPS2025_115842",
+        "NeurIPS2025_115166",
+        "NeurIPS2025_119037",
+        "NeurIPS2025_115042",
+        "NeurIPS2025_117303",
+        "NeurIPS2025_115268",
+        "NeurIPS2025_119092",
+        "NeurIPS2025_121650",
+        "NeurIPS2025_116823",
+        "NeurIPS2025_118226",
+        "NeurIPS2025_115779",
+        "NeurIPS2025_118633",
+        "NeurIPS2025_115477",
+        "NeurIPS2025_117675",
+        "NeurIPS2025_121800"
+      ]
+    },
+    {
+      "batch_id": "batch_04",
+      "count": 18,
+      "venues": [
+        "NeurIPS2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_04.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_04.jsonl",
+      "paper_ids": [
+        "NeurIPS2025_119023",
+        "NeurIPS2025_117261",
+        "NeurIPS2025_116373",
+        "NeurIPS2025_118368",
+        "NeurIPS2025_119658",
+        "NeurIPS2025_116719",
+        "NeurIPS2025_117515",
+        "NeurIPS2025_117499",
+        "NeurIPS2025_118635",
+        "NeurIPS2025_119355",
+        "NeurIPS2025_117949",
+        "NeurIPS2025_116908",
+        "NeurIPS2025_120127",
+        "NeurIPS2025_117673",
+        "NeurIPS2025_118407",
+        "NeurIPS2025_119507",
+        "NeurIPS2025_115408",
+        "NeurIPS2025_121645"
+      ]
+    },
+    {
+      "batch_id": "batch_05",
+      "count": 21,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_05.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_05.jsonl",
+      "paper_ids": [
+        "CoRL2025_001",
+        "CoRL2025_002",
+        "CoRL2025_005",
+        "CoRL2025_006",
+        "CoRL2025_010",
+        "CoRL2025_012",
+        "CoRL2025_013",
+        "CoRL2025_016",
+        "CoRL2025_017",
+        "CoRL2025_018",
+        "CoRL2025_019",
+        "CoRL2025_020",
+        "CoRL2025_021",
+        "CoRL2025_022",
+        "CoRL2025_023",
+        "CoRL2025_024",
+        "CoRL2025_026",
+        "CoRL2025_028",
+        "CoRL2025_029",
+        "CoRL2025_035",
+        "CoRL2025_037"
+      ]
+    },
+    {
+      "batch_id": "batch_06",
+      "count": 21,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_06.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_06.jsonl",
+      "paper_ids": [
+        "CoRL2025_039",
+        "CoRL2025_040",
+        "CoRL2025_041",
+        "CoRL2025_042",
+        "CoRL2025_047",
+        "CoRL2025_048",
+        "CoRL2025_050",
+        "CoRL2025_051",
+        "CoRL2025_053",
+        "CoRL2025_056",
+        "CoRL2025_057",
+        "CoRL2025_059",
+        "CoRL2025_060",
+        "CoRL2025_061",
+        "CoRL2025_065",
+        "CoRL2025_068",
+        "CoRL2025_081",
+        "CoRL2025_082",
+        "CoRL2025_087",
+        "CoRL2025_090",
+        "CoRL2025_093"
+      ]
+    },
+    {
+      "batch_id": "batch_07",
+      "count": 21,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_07.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_07.jsonl",
+      "paper_ids": [
+        "CoRL2025_095",
+        "CoRL2025_096",
+        "CoRL2025_097",
+        "CoRL2025_098",
+        "CoRL2025_100",
+        "CoRL2025_104",
+        "CoRL2025_105",
+        "CoRL2025_107",
+        "CoRL2025_111",
+        "CoRL2025_113",
+        "CoRL2025_114",
+        "CoRL2025_115",
+        "CoRL2025_117",
+        "CoRL2025_118",
+        "CoRL2025_119",
+        "CoRL2025_121",
+        "CoRL2025_124",
+        "CoRL2025_125",
+        "CoRL2025_126",
+        "CoRL2025_129",
+        "CoRL2025_131"
+      ]
+    },
+    {
+      "batch_id": "batch_08",
+      "count": 21,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_08.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_08.jsonl",
+      "paper_ids": [
+        "CoRL2025_132",
+        "CoRL2025_135",
+        "CoRL2025_136",
+        "CoRL2025_137",
+        "CoRL2025_138",
+        "CoRL2025_139",
+        "CoRL2025_141",
+        "CoRL2025_143",
+        "CoRL2025_144",
+        "CoRL2025_146",
+        "CoRL2025_147",
+        "CoRL2025_151",
+        "CoRL2025_152",
+        "CoRL2025_153",
+        "CoRL2025_159",
+        "CoRL2025_160",
+        "CoRL2025_161",
+        "CoRL2025_165",
+        "CoRL2025_166",
+        "CoRL2025_167",
+        "CoRL2025_170"
+      ]
+    },
+    {
+      "batch_id": "batch_09",
+      "count": 21,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_09.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_09.jsonl",
+      "paper_ids": [
+        "CoRL2025_171",
+        "CoRL2025_173",
+        "CoRL2025_176",
+        "CoRL2025_182",
+        "CoRL2025_183",
+        "CoRL2025_184",
+        "CoRL2025_186",
+        "CoRL2025_187",
+        "CoRL2025_189",
+        "CoRL2025_190",
+        "CoRL2025_193",
+        "CoRL2025_196",
+        "CoRL2025_199",
+        "CoRL2025_201",
+        "CoRL2025_203",
+        "CoRL2025_207",
+        "CoRL2025_211",
+        "CoRL2025_213",
+        "CoRL2025_216",
+        "CoRL2025_217",
+        "CoRL2025_220"
+      ]
+    },
+    {
+      "batch_id": "batch_10",
+      "count": 20,
+      "venues": [
+        "CoRL2025"
+      ],
+      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_10.json",
+      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_10.jsonl",
+      "paper_ids": [
+        "CoRL2025_221",
+        "CoRL2025_228",
+        "CoRL2025_231",
+        "CoRL2025_235",
+        "CoRL2025_237",
+        "CoRL2025_239",
+        "CoRL2025_240",
+        "CoRL2025_241",
+        "CoRL2025_242",
+        "CoRL2025_245",
+        "CoRL2025_246",
+        "CoRL2025_247",
+        "CoRL2025_254",
+        "CoRL2025_255",
+        "CoRL2025_256",
+        "CoRL2025_257",
+        "CoRL2025_258",
+        "CoRL2025_259",
+        "CoRL2025_260",
+        "CoRL2025_263"
+      ]
+    }
+  ]
+}

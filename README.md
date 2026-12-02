@@ -1,16 +1,17 @@
 # What a Success Rate Measures — artifact
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24034427.svg)](https://doi.org/10.5281/zenodo.24034427)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24738145.svg)](https://doi.org/10.5281/zenodo.24738145)
 
-Code, raw results and source patches for the paper *"What a Success Rate Measures:
-Configuration, Compute and Sampling in a Robot Learning Benchmark"*.
+Code, raw results, source patches, and Phase 3 codebase/literature audits for the paper *"What a Success Rate Measures:
+Configuration, Compute, and Sampling in Robot Learning Benchmarks"*.
 
 ## What is here
 
 | Path | Contents |
 |---|---|
-| `paper/` | manuscript source and figures |
-| `results/eval/` | 180 `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every evaluation reported in the paper |
+| `paper/` | manuscript source (`main.tex`), compiled PDF (`main.pdf`), anonymizer (`make_anonymous.py`), and figures |
+| `audit_phase3/` | Phase 3A five-codebase source-default audit (`library_defaults.csv`, `sources/provenance.json`) and Phase 3B 100% double-coded NeurIPS 2025 + CoRL 2025 literature audit (`PROTOCOL.md`, raw blind codings, `kappa_hydrogen_vs_sol.json`, 484-row `adjudication_hydrogen_vs_sol_resolved.csv`, `adjudicated_all207.csv`, `adjudicated_included.csv`, and figure/table build scripts; third-party PDFs excluded for copyright) |
+| `results/eval/` | `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every PushT and LIBERO-10 evaluation reported in the paper |
 | `patches/` | four source patches against LeRobot `7e241bd6`, without which the numbers are not reproducible |
 | `scripts/` | training, evaluation and statistics scripts |
 | `训练结果汇总.md` | the consolidated result tables |
@@ -148,8 +149,8 @@ The second-benchmark data used in the robustness check is a local copy of LIBERO
                in a robot learning benchmark},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v1.1.0},
-  doi       = {10.5281/zenodo.24034427},
-  url       = {https://doi.org/10.5281/zenodo.24034427}
+  version   = {v2.0.0},
+  doi       = {10.5281/zenodo.24738145},
+  url       = {https://doi.org/10.5281/zenodo.24738145}
 }
 ```

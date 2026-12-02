@@ -1,0 +1,26 @@
+% DRAFT: Generated directly from F:\VLA\audit_phase3\library_defaults.csv (Phase 3A).
+\begin{table*}[t]
+\centering
+\caption{Source-verified default configurations across four widely used robot learning codebases (Phase 3A; exact file/line citations and commit SHAs archived in \texttt{library\_defaults.csv}).}
+\label{tab:library_defaults_3a}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+Library / Policy & Ref & Crop / Aug Default & Backbone \& Init & Visual Norm Layer & Input / Action Norm & Batch / Steps & Eval $n$ \\
+\midrule
+\texttt{LeRobot} DP & \texttt{v0.6.1} & None (OFF) & resnet18 (ImageNet-1k) & \texttt{BatchNorm2d} (\texttt{GN=False}) & Vis:\texttt{MEAN\_STD}, Act:\texttt{MIN\_MAX} & 8 / 100k steps & 50 (async) \\
+\texttt{LeRobot} VQ-BeT & \texttt{v0.6.1} & $(84,84)$ random (ON) & resnet18 (ImageNet-1k) & \texttt{BatchNorm2d} (\texttt{GN=False}) & Vis:\texttt{IDENTITY}, Act:\texttt{MIN\_MAX} & 8 / 100k steps & 50 (async) \\
+\texttt{LeRobot} ACT & \texttt{v0.6.1} & No field (OFF) & resnet18 (ImageNet-1k) & \texttt{FrozenBatchNorm2d} & All:\texttt{MEAN\_STD} & 8 / 100k steps & 50 (async) \\
+Official DP (Image) & \texttt{5ba07ac} & YAML: $76^2$ rand (Py: None) & resnet18 (YAML: scratch) & YAML: \texttt{GN} (Py: \texttt{BN}) & YAML: ImageNet norm (Py: False) & 64 / 8000 ep & YAML: 50 (Py: 22) \\
+Official DP (Hybrid) & \texttt{5ba07ac} & YAML: $76^2$ rand/center & robomimic ResNet (via cfg) & YAML: \texttt{GN} (Py: \texttt{BN}) & \texttt{LinearNormalizer} (no ImageNet) & 64 / 3050 ep & YAML: 50 (Py: 22) \\
+\texttt{robomimic} BC & \texttt{v0.2.0/d309eae} & \texttt{null} (OFF; $76^2$ template) & ResNet18 (scratch) & \texttt{BatchNorm2d} (no GN opt) & Vis:[0,1], Act:\texttt{null} & 100 / 2000 ep (200k) & 50 \\
+\texttt{Octo} finetune & \texttt{241fb35} & RRC $[0.8,1.0]$ + jitter (ft) & SmallStem16+T5 (pretrained ckpt) & \texttt{GroupNorm} + \texttt{StdConv} & $[-1,1]$, Act:\texttt{normal} & 256 / 50k / 300k & Val split (cond. sim) \\
+\texttt{OpenVLA} finetune & \texttt{c8f03f4} & RRC $0.9$ + jitter (\texttt{ft} ON; DS OFF) & SigLIP+DINOv2+Vicuna (ckpt+LoRA) & Inherited from HF ckpt & HF proc., Act:\texttt{BOUNDS\_Q99} & 16 / 200k* (200,001) & External scripts \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\raggedright\scriptsize Notes: *OpenVLA's 0-indexed loop exits after \texttt{max\_steps=200000}, yielding 200,001 optimizer steps. In Official DP, Python \texttt{CenterCrop} at L101 is overwritten by \texttt{nn.Identity()} at L105 unless YAML overrides are active.
+\end{table*}

@@ -1,0 +1,146 @@
+[
+  {
+    "paper_id": "CoRL2025_207",
+    "venue": "CoRL2025",
+    "title": "Action-Free Reasoning for Policy Generalization",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_207.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_207.json"
+  },
+  {
+    "paper_id": "CoRL2025_213",
+    "venue": "CoRL2025",
+    "title": "MimicFunc: Imitating Tool Manipulation from a Single Human Video via Functional Correspondence",
+    "page_count": 20,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_213.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_213.json"
+  },
+  {
+    "paper_id": "CoRL2025_216",
+    "venue": "CoRL2025",
+    "title": "HyperTASR: Hypernetwork-Driven Task-Aware Scene Representations for Robust Manipulation",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_216.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_216.json"
+  },
+  {
+    "paper_id": "CoRL2025_217",
+    "venue": "CoRL2025",
+    "title": "Phantom: Training Robots Without Robots Using Only Human Videos",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_217.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_217.json"
+  },
+  {
+    "paper_id": "CoRL2025_220",
+    "venue": "CoRL2025",
+    "title": "COLLAGE: Adaptive Fusion-based Retrieval for Augmented Policy Learning",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_220.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_220.json"
+  },
+  {
+    "paper_id": "CoRL2025_221",
+    "venue": "CoRL2025",
+    "title": "Imitation Learning Based on Disentangled Representation Learning of Behavioral Characteristics",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_221.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_221.json"
+  },
+  {
+    "paper_id": "CoRL2025_231",
+    "venue": "CoRL2025",
+    "title": "Imagine, Verify, Execute: Memory-guided Agentic Exploration with Vision-Language Models",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_231.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_231.json"
+  },
+  {
+    "paper_id": "CoRL2025_235",
+    "venue": "CoRL2025",
+    "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
+    "page_count": 15,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_235.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_235.json"
+  },
+  {
+    "paper_id": "CoRL2025_240",
+    "venue": "CoRL2025",
+    "title": "RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models",
+    "page_count": 17,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_240.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_240.json"
+  },
+  {
+    "paper_id": "CoRL2025_241",
+    "venue": "CoRL2025",
+    "title": "D-Cubed: Latent Diffusion Trajectory Optimisation for Dexterous Deformable Manipulation",
+    "page_count": 17,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_241.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_241.json"
+  },
+  {
+    "paper_id": "CoRL2025_245",
+    "venue": "CoRL2025",
+    "title": "TReF-6: Inferring Task-Relevant Frames from a Single Demonstration for One-Shot Skill Generalization",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_245.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_245.json"
+  },
+  {
+    "paper_id": "CoRL2025_246",
+    "venue": "CoRL2025",
+    "title": "Lucid-XR: An Extended-Reality Data Engine for Robotic Manipulation",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_246.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_246.json"
+  },
+  {
+    "paper_id": "CoRL2025_247",
+    "venue": "CoRL2025",
+    "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_247.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_247.json"
+  },
+  {
+    "paper_id": "CoRL2025_254",
+    "venue": "CoRL2025",
+    "title": "Meta-Optimization and Program Search using Language Models for Task and Motion Planning",
+    "page_count": 23,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_254.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_254.json"
+  },
+  {
+    "paper_id": "CoRL2025_255",
+    "venue": "CoRL2025",
+    "title": "From Real World to Logic and Back: Learning Generalizable Relational Concepts For Long Horizon Robot Planning",
+    "page_count": 73,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_255.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_255.json"
+  },
+  {
+    "paper_id": "CoRL2025_258",
+    "venue": "CoRL2025",
+    "title": "Learning from 10 Demos: Generalisable and Sample-Efficient Policy Learning with Oriented Affordance Frames",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_258.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_258.json"
+  },
+  {
+    "paper_id": "CoRL2025_260",
+    "venue": "CoRL2025",
+    "title": "LaVA-Man: Learning Visual Action Representations for Robot Manipulation",
+    "page_count": 20,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_260.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_260.json"
+  },
+  {
+    "paper_id": "CoRL2025_263",
+    "venue": "CoRL2025",
+    "title": "Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_263.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_263.json"
+  }
+]

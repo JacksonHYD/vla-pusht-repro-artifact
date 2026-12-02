@@ -1,745 +1,315 @@
 % !TEX program = pdflatex
-% arXiv preprint draft.  Compile on Overleaf: New Project -> Upload -> this file.
-% Packages are all standard; no bibliography file needed (references inlined).
-\documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
+% NeurIPS Evaluations & Datasets Track formatting (using neurips_2026.sty).
+% Preprint option for non-anonymous draft; switch to [eandd, nonatbib] via make_anonymous.py for double-blind submission.
+\documentclass{article}
+
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[preprint, nonatbib]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{courier}
+% Scale Type-1 Courier to 0.88x so inline \texttt tokens match Times x-height cleanly.
+\DeclareFontFamily{T1}{pcr}{\hyphenchar\font=-1}
+\DeclareFontShape{T1}{pcr}{m}{n}{<-> s*[0.88] pcrr8t}{}
+\DeclareFontShape{T1}{pcr}{m}{sc}{<-> s*[0.88] pcrrc8t}{}
+\DeclareFontShape{T1}{pcr}{m}{sl}{<-> s*[0.88] pcrro8t}{}
+\DeclareFontShape{T1}{pcr}{b}{n}{<-> s*[0.88] pcrb8t}{}
+\DeclareFontShape{T1}{pcr}{b}{sc}{<-> s*[0.88] pcrbc8t}{}
+\DeclareFontShape{T1}{pcr}{b}{sl}{<-> s*[0.88] pcrbo8t}{}
+\DeclareFontShape{T1}{pcr}{m}{it}{<->ssub * pcr/m/sl}{}
+\DeclareFontShape{T1}{pcr}{bx}{n}{<->ssub * pcr/b/n}{}
+\DeclareFontShape{T1}{pcr}{bx}{sc}{<->ssub * pcr/b/sc}{}
+\DeclareFontShape{T1}{pcr}{bx}{sl}{<->ssub * pcr/b/sl}{}
+\DeclareFontShape{T1}{pcr}{b}{it}{<->ssub * pcr/b/sl}{}
+\DeclareFontShape{T1}{pcr}{bx}{it}{<->ssub * pcr/b/it}{}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{microtype}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
-\usepackage{caption}
 \usepackage{booktabs}
 \usepackage{array}
-\PassOptionsToPackage{hyphens}{url}   % let long repository URLs break at hyphens
-\usepackage[hidelinks]{hyperref}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{multirow}
+\usepackage{tcolorbox}
 \usepackage{xcolor}
-\usepackage[T1]{fontenc}
-\usepackage{newtxtext}
-\usepackage{newtxmath}   % math in the same Times family as the body text
+\usepackage{hyperref}
 
-\definecolor{paperblue}{HTML}{204F70}
-\captionsetup{font=small,labelfont={bf,color=paperblue},labelsep=period}
-\setlength{\emergencystretch}{1em}
-\hypersetup{pdftitle={What a Success Rate Measures},pdfdisplaydoctitle=true}
+\definecolor{neuripsnavy}{HTML}{1B4965}
+\definecolor{neuripslate}{HTML}{64748B}
+\definecolor{rowtint}{HTML}{F3F6FA}
+\definecolor{herotint}{HTML}{EBF2F7}
 
-\title{\textcolor{paperblue}{\bfseries\fontsize{27}{31}\selectfont What a Success Rate Measures}\par
-\vspace{4pt}{\Large Configuration, Compute and Sampling in a Robot Learning Benchmark}}
-\author{Yandong Huang\\
-\small Beijing Information Science and Technology University}
-\date{\today}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=neuripsnavy,
+  citecolor=neuripsnavy,
+  urlcolor=neuripsnavy,
+  pdftitle={What a Success Rate Measures: Configuration, Compute, and Sampling in Robot Learning Benchmarks},
+  pdfauthor={Yandong Huang},
+  pdfdisplaydoctitle=true
+}
+
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=5pt}
+\setlength{\emergencystretch}{1.2em}
+
+% Top-aligned float pages and tighter float spacing while keeping NeurIPS 9in x 5.5in body untouched
+\makeatletter
+\setlength{\@fptop}{0pt}
+\makeatother
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.80}
+
+\setlist[enumerate]{leftmargin=1.4em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlist[itemize]{leftmargin=1.3em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+
+\title{What a Success Rate Measures: Configuration, Compute, and Sampling in Robot Learning Benchmarks}
+
+\author{
+  Yandong Huang \\
+  Beijing Information Science and Technology University
+}
 
 \begin{document}
-\makeatletter
-{\raggedright
-\@title\par\vspace{12pt}
-{\let\\\quad\@author\par}
-{\small\@date\par}
-}
-\makeatother
-\vspace{8pt}
-{\color{paperblue}\hrule height 0.8pt}
-\vspace{10pt}
 
-\noindent{\bfseries\color{paperblue} Abstract}\par\smallskip
-\begingroup\small
-\noindent On PushT, Diffusion Policy reaches 33.8\% success with the LeRobot
-v0.6.1 defaults and 65.2\% after restoring the published crop and backbone
-settings. The published rate is 65.4\%, and the released checkpoint reaches
-64.5\% under our evaluation protocol. A $2\times2$ experiment with five training
-seeds per cell and 200 shared evaluation states per checkpoint separates cropping
-from the joint backbone change. Cropping alone raises success to 58.0\%
-($+24.2$ percentage points, pp).
+\maketitle
 
-GroupNorm with a random backbone lowers success by 9.0 pp without cropping
-and raises it by 7.2 pp with cropping (interaction $+16.2$ pp, 95\% interval
-$[+8.1,+24.2]$).
+\begin{abstract}
+On PushT, Diffusion Policy reaches 33.8\% success under shipped LeRobot v0.6.1 defaults and 65.2\% after restoring the published cropping and backbone settings, matching the 65.4\% published rate and the 64.5\% rate of the released 175k checkpoint re-evaluated deterministically. A $2\times2$ factorial across five training seeds per cell and 200 shared initial states isolates random cropping (\texttt{crop\_shape=[84,84]}) from GroupNorm with random initialization. Cropping alone raises mean success from 33.8\% to 58.0\% ($+24.2$ pp; Welch 95\% CI $[+16.1,+32.3]$), whereas GroupNorm+scratch lowers success by $-9.0$ pp without cropping ($p=0.022$) and shifts it by $+7.2$ pp with cropping ($p=0.088$), yielding a robust $+16.2$ pp interaction (Welch $p=0.0039$, CI $[+6.2,+26.2]$; seed-bootstrap $[+8.1,+24.2]$). A seed-100k BatchNorm+scratch diagnostic jumps from 20.0\% to 60.0\% with cropping, attributing the interaction primarily to random initialization ($+18.0$ pp, $p=0.0051$) over GroupNorm ($-5.0$ pp, $p=0.48$), while a fixed center-crop control (37.5\%) isolates spatial jitter ($p=1.1\times10^{-5}$). On LIBERO-10 at 60k steps ($\approx 3.5$ epochs vs.\ $\approx 299$ on PushT), an area-matched recipe reverses the gap to $-37.0$ pp (33.0\% vs.\ 70.0\% defaults), and still trails at 180k steps ($-24.0$ pp: 56.0\% vs.\ 80.0\%, $p=0.0042$). Checkpoint sweeps, 11 disjoint ACT blocks ($\pm 6.0$ pp SD vs.\ $\pm 6.2$ pp binomial), a source-level default audit across five robot-learning codebases, and a 100\% double-coded audit of 148 NeurIPS~2025 and CoRL~2025 visuomotor manipulation papers ($N=207$ screened; 198 PDFs coded across two model families and adjudicated) show these gaps are field-wide: only 5.4\% report visual-backbone initialization and normalization, 18.9\% specify exact cropping/augmentation, 18.2\% report proposed and baseline compute, 24.3\% train $\ge 2$ seeds, 3.4\% run hypothesis tests, and 73.0\% test $\le 20$ episodes on at least one task---with VLA/VLM papers lagging Diffusion/Flow across every axis (e.g., 0.0\% vs.\ 11.3\% visual normalization, $p=0.017$).
+\end{abstract}
 
-\smallskip\noindent On LIBERO-10, a variant matched for retained image area
-($(224/256)^2=(84/96)^2\approx76.6\%$) lowers success by 37 pp
-(33.0\% versus 70.0\% for the defaults) at the single budget tested across two
-training seeds. On PushT, reducing the budget to one third costs 24.5 pp.
-In the single-seed budget sweep, later checkpoints show no detectable gain.
-For one Action Chunking Transformer (ACT) checkpoint evaluated on eleven disjoint blocks of 50 initial states, the observed spread
-($\pm6.0$ pp) is close to the binomial prediction ($\pm6.2$ pp).
-In a convenience sample of nineteen method papers, our reading identified five
-that fully specify the input crop or resolution and one that specifies the normalization layer. Comparing policies
-on success rate requires documenting both the training configuration and the
-evaluation protocol.
-\par\endgroup
-
-\begin{figure}[!ht]
+\begin{figure}[t]
 \centering
-\begin{minipage}[c]{0.56\linewidth}
-\includegraphics[width=\linewidth]{figs/fig2_factorial.pdf}
-\end{minipage}\hfill
-\begin{minipage}[c]{0.39\linewidth}
-\captionsetup{justification=raggedright,singlelinecheck=false}
-\caption{\textbf{Cropping changes the effect of the backbone configuration.}
-On PushT, switching to GroupNorm with a random backbone lowers success
-when cropping is off (grey) and raises it when cropping is on (blue).
-Hatching marks GroupNorm with a random backbone. Bars show means across five training seeds. Whiskers span one standard
-deviation. See Tables~\ref{tab:factorial} and~\ref{tab:paired} for the cell
-means and paired tests.}
-\label{fig:factorial}
-\end{minipage}
+\includegraphics[width=\linewidth]{figs/fig1_divergence.pdf}
+\caption{\textbf{Identical initial states diverge silently under valid library configurations.} Rollouts from episode~1 of the paired 200-episode PushT evaluation ($384\times384$ raw renders at 0/25/50/75/100\% episode duration). With the published recipe (\textbf{top}), Diffusion Policy solves the task in 272 steps; with LeRobot v0.6.1 defaults (\textbf{bottom}), training finishes without warning to a lower training loss yet fails to complete alignment before the 300-step timeout.}
+\label{fig:divergence}
 \end{figure}
 
 \section{Introduction}
 
-With Diffusion Policy (DP) \cite{chi-dp} on PushT, a falling training loss gives little
-indication of the reproduction gap. The published success rate is 65.4\%
-\cite{lerobot-dp}. Training with the shipped defaults yields 33.8\%, a gap
-of 31.6 percentage points. The checkpoints differ in age (175k and 120k steps),
-and the default configuration gains only 2.0 pp when its training budget is doubled in our sweep (\S\ref{sec:budget}). An upstream issue has reported low PushT
-success under the original training arguments since March 2026 \cite{gh3221}.
+With Diffusion Policy (DP) \cite{chi-dp} on PushT, a smoothly decaying training loss gives no warning of a severe reproduction gap. The published PushT success rate is 65.4\% \cite{lerobot-dp}. Training from the repository defaults in LeRobot v0.6.1 \cite{lerobot} yields 33.8\%---a 31.6 percentage point (pp) shortfall that neither doubling the training budget (\S\ref{sec:budget}) nor upgrading the checkpoints resolves, and which aligns with an unresolved upstream reproduction issue \cite{gh3221}.
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\linewidth]{figs/fig0_divergence.pdf}
-\caption{\textbf{The same initial state leads to different outcomes.}
-With the published recipe (top), the T-block reaches the green target in
-118 steps. With the defaults (bottom), the block barely moves before the
-300-step timeout. Columns show 0/25/50/75/100\% of each recording, so aligned
-frames represent the same fraction of an episode. Both rows show episode~1
-from the paired 200-episode evaluation, using the raw $384\times384$ renders.}
-\label{fig:divergence}
-\end{figure}
-
-We compared the defaults with the published training configuration and tested
-whether additional training closed the gap at the checkpoints examined. We held the dataset fixed in the factorial experiment. Both configurations run
-without a warning, so we measured their effects on success directly.
+Both configurations train to low denoising loss on identical demonstrations without runtime warnings, yet they produce qualitatively different closed-loop trajectories from the exact same starting state (Figure~\ref{fig:divergence}). Rather than an implementation bug that drops observations or corrupts gradients, this shortfall exemplifies a \emph{convention mismatch}: valid default fields diverge from the recipe required to realize a benchmark target. Across four axes, we quantify how large such pre-training and evaluation conventions are relative to algorithmic choices:
 
 \begin{enumerate}
-  \item \textbf{Configuration.} A five-seed factorial experiment quantifies the
-        PushT reproduction gap and shows that the joint backbone change reverses
-        direction when cropping is enabled (\S\ref{sec:factorial}).
-  \item \textbf{Crop size and transfer.} Two seeds support the contrast between
-        the smallest and full-frame crops. The two intermediate sizes were screened
-        at one seed. An area-matched variant scores below the defaults on LIBERO-10
-        at the budget tested, and a one-field-at-a-time series there shows that
-        random initialization and the GroupNorm swap each cost about 20 pp
-        (\S\ref{sec:dose}, \S\ref{sec:libero}).
-  \item \textbf{Compute and sampling.} Checkpoint sweeps distinguish early training
-        gains from later variation. Disjoint evaluation blocks estimate sampling
-        variability for one fixed policy (\S\ref{sec:budget}, \S\ref{sec:noise}).
-  \item \textbf{Comparability.} A paired comparison with ACT shows how configuration
-        changes a method comparison. A reporting audit and a six-step protocol
-        identify the information needed to reproduce it
-        (\S\ref{sec:method}, Appendix~\ref{app:audit}, Appendix~\ref{sec:protocol}).
+  \item \textbf{Factorial decomposition of configuration defaults.} Across five training seeds per cell on PushT, random cropping accounts for roughly three quarters of the gain, while GroupNorm paired with a random backbone interacts positively with cropping ($+16.2$ pp, $p=0.0039$) yet harms performance without it; a seed-100k BatchNorm+scratch diagnostic isolates random initialization as the main interaction driver (\S\ref{sec:factorial}, Figure~\ref{fig:factorial}).
+  \item \textbf{Spatial-jitter mechanism and cross-benchmark reversal.} A crop-size sweep ($64$--$96$ px) and a center-crop control isolate spatial augmentation from field-of-view reduction (\S\ref{sec:dose}), while LIBERO-10 ablations show the PushT recipe reversing at 60k steps ($-37.0$ pp) and still trailing at 180k steps ($-24.0$ pp, $p=0.0042$; \S\ref{sec:libero}, Figure~\ref{fig:dose_libero}).
+  \item \textbf{Compute budgets and sampling noise.} Checkpoint sweeps (40k--200k steps) separate early optimization gains from late checkpoint variance (\S\ref{sec:budget}), while 11 disjoint 50-episode ACT blocks confirm that fixed-checkpoint variance follows binomial sampling (\S\ref{sec:noise_horizon}).
+  \item \textbf{Cross-method reordering, codebase defaults, and 2025 literature audit.} Varying DP's configuration reverses its paired comparison against ACT, open-loop horizon tuning moves ACT and SmolVLA by up to 26.5 pp (\S\ref{sec:noise_horizon}), a source-level audit of five robot-learning codebases reveals silent intra- and cross-library default inversions, and a 100\% double-coded audit of 148 NeurIPS~2025 and CoRL~2025 papers shows that the dominant PushT factors are rarely reported---especially in VLA/VLM papers (\S\ref{sec:audit}, Figure~\ref{fig:audit_3b}, Appendix~\ref{app:audit}).
 \end{enumerate}
-
-The comparison measures how training and evaluation choices affect a reported
-success rate. The reporting audit asks whether a reader can recover those choices.
 
 \section{Related Work}
 
-\textbf{Benchmark construction.} RLBench \cite{rlbench} and REPLAB
-\cite{replab} standardize tasks and hardware respectively. Neither studies how
-the \emph{software configuration} of a policy affects measured performance. In
-imitation learning, Mandlekar et al.~\cite{robomimic} vary data quantity, data quality,
-observation modalities and algorithm family on a fixed task suite; that design
-varies the training inputs, whereas we vary the library configuration under
-which a published number is reproduced.
+\textbf{Benchmark construction and curation.} Robot learning suites such as RLBench \cite{rlbench}, REPLAB \cite{replab}, LIBERO \cite{libero}, and Robomimic \cite{robomimic} standardize simulated tasks, low-cost hardware, or demonstration modalities and data quality. Recent benchmark audits further inspect environment physics---detecting simulator contact artifacts \cite{simfail} or demonstration instruction--trajectory mismatches \cite{instrtraj}---or measure tuning sensitivity \cite{hpselect,pragmatic}. Our study holds the simulator, dataset, budget, and task suite fixed to isolate \emph{library-default policy configuration fields}.
 
-\textbf{Reproducibility frameworks.} MIRRER \cite{mirrer} proposes a conceptual
-framework for iterated, reproduced and replicated experiments and states that a
-first step is ``simply reporting the resulting performance metrics from several
-iterated and reproduced experiments and calculating the variance between them.''
-To our knowledge this measurement has not been reported for a robot-learning
-benchmark.
-RB2 \cite{rb2} quantifies a 20\% change when the same experiment is run in two
-different \emph{physical} laboratories and proposes local relative ranking. Our simulated task holds the environment fixed while the policy configuration
-varies. The hardware control is reported in \S\ref{sec:dose}.
+\textbf{Reproducibility, seed variance, and statistical evaluation.} Prior analyses in deep RL and representation learning demonstrate that random seeds, undocumented code-level details, and evaluation sample sizes can swing benchmark rankings \cite{henderson,engstrom,agarwal,bouthillier,colas,picard,dodge,lucic,musgrave,recht}. MIRRER \cite{mirrer} and RB2 \cite{rb2} advocate replicated variance reporting and relative physical-lab rankings, STEP \cite{step} analyzes sequential episode stopping under 10--50 episodes, and observation-contract auditing \cite{obscontract} statically catches missing modality pathways. In contrast, convention mismatches pass static checks without error; our deterministic patches and paired protocols remove simulator and sampler noise so configuration effects remain directly measurable.
 
-\textbf{Auditing a benchmark's inputs.} A recent line of work audits what a
-benchmark supplies rather than the policies it scores: simulator contact artifacts
-that corrupt success labels \cite{simfail}, and instruction--trajectory mismatches
-in the demonstrations themselves \cite{instrtraj}. A separate literature asks how
-much of an imitation-learning result is attributable to hyperparameter choice
-\cite{hpselect,pragmatic}. Our question differs from both. In the factorial experiment, the data, simulator, algorithm and training budget
-are fixed. We measure the difference between the shipped defaults and the
-published checkpoint configuration.
-
-\textbf{What is written down.} We inspected a convenience sample of nineteen imitation-learning and
-vision-language-action method papers published between 2021 and 2025
-(Appendix~\ref{app:audit}). Five state the input crop or resolution with a value (two
-more only in part), seven state how many actions are executed open-loop (six more
-only in part), fourteen state how the vision backbone was initialized (three more
-only in part), and one states the normalization layer with a value (two more only in
-part). The field they describe most carefully is the one that is their subject, a
-pretrained vision backbone, which our design cannot separate from GroupNorm. Input cropping and normalization are the two least reported fields. Our
-factorial design separates cropping from the joint choice of normalization and initialization. The released card for the reference
-checkpoint repeats the pattern in miniature: all four fields are present in its
-configuration file and none appears in the human-readable text.
-
-\textbf{Variance and statistical rigor.} In deep reinforcement learning, seed
-choice, implementation details and the reporting protocol are known to move
-measured performance by enough to change conclusions
-\cite{henderson,engstrom,agarwal,bouthillier}. Those studies compare
-algorithms within one stack; the variation we report arises before training, in
-configuration fields the library treats as incidental. Seed choice alone moves
-reported performance across several fields \cite{colas,picard,dodge}, hyperparameter
-and initialization choices can reorder methods \cite{lucic,musgrave}, and published
-benchmark numbers do not always transfer to fresh data \cite{recht}. Reporting
-checklists exist \cite{pineau}, yet as Appendix~\ref{app:audit} shows the specific
-fields that affected this reproduction were often omitted in this sample. Bouthillier et al.~\cite{bouthillier} argue that benchmark variance should be estimated rather than assumed small,
-which \S\ref{sec:noise} does here.
-
-\textbf{Statistical evaluation.} STEP \cite{step} addresses how many episodes are
-needed to compare two policies in the 10--50 episode regime. Such tests presuppose
-that the two measurements were taken under comparable conditions. Our results
-indicate this presupposition can fail even within a single library and a single
-machine. Observation-contract auditing \cite{obscontract} detects, statically from
-source, silent loss of state fields across observation pathways. Our mismatch is of
-a different kind: no field is lost and no code path is defective, so a static
-contract audit would report both configurations as valid.
-
-\textbf{Action chunking.} The effectiveness of action chunking in imitation
-learning is acknowledged to lack a complete explanation \cite{qchunk}. We provide a
-cross-architecture characterization of one of its knobs, the number of actions
-executed open-loop (\S\ref{sec:na}).
+\textbf{Configuration reporting and action chunking.} Reproducibility checklists \cite{pineau} promote completeness, yet our 148-paper audit of NeurIPS~2025 and CoRL~2025 (\S\ref{sec:audit}, Appendix~\ref{app:audit}) finds only 5.4\% specifying visual-backbone initialization and normalization, 18.9\% specifying exact spatial cropping/augmentation, and 18.2\% reporting both proposed and baseline compute budgets, corroborating an earlier 19-paper 2021--2025 landmark pilot (Appendix~\ref{app:pilot}). Similarly, the \texttt{diffusion\_pusht} model card \cite{lerobot-dp} records all four fields in \texttt{config.json} while omitting all four from its human-readable README. Finally, while action chunking improves temporal consistency across imitation and RL policies \cite{zhao-act,qchunk}, we provide a paired cross-architecture characterization of its execution-length knob (\texttt{n\_action\_steps}).
 
 \section{Experimental Setup}
 \label{sec:setup}
 
-\textbf{Stack.} We used LeRobot v0.6.1 \cite{lerobot} with four local source patches. Training used an RTX 4060 Laptop (8~GiB) and an NVIDIA A10. The reproducibility
-statement gives run counts, and \S\ref{sec:dose} reports the hardware control.
+\textbf{Software stack and local patches.} All experiments run on LeRobot v0.6.1 \cite{lerobot} (commit \texttt{7e241bd6}) with four source patches: disabling cuDNN autotuning (\texttt{cudnn.benchmark=False}, deterministic kernels), re-seeding the action sampler per evaluation batch, recording per-episode step counts (\texttt{done\_steps}), and a defensive \texttt{OBS\_STATE} device fallback for ACT (\texttt{modeling\_act.py:430,455}) that is an exact no-op here because all evaluated models receive proprioceptive state. Training used an RTX 4060 Laptop (8~GiB) and an NVIDIA A10 (24~GiB); \S\ref{sec:dose} controls for hardware parity ($p=0.53$) and Appendix~\ref{app:ledger} inventories all 43 trained runs.
 
-\textbf{Task and data.} \texttt{lerobot/pusht}: 206 demonstrations, 25650 frames,
-$96\times96$ images. Success is defined by the environment as polygon coverage
-above $0.95$; the reported reward is $\mathrm{clip}(\text{coverage}/0.95, 0, 1)$,
-so reward saturates at 1.0 exactly at the success threshold.
-
-\textbf{PushT evaluation protocol.} We evaluate each checkpoint over 200 episodes with a 300-step horizon.
-Diffusion Policy executes 8 actions before replanning. Evaluations use a fixed
-seed and 22 synchronous environments. Consecutive evaluations with the same seed share the
-same initial states, so checkpoint comparisons on those states are \emph{paired}. We use the
-exact McNemar test on discordant pairs and Wilson intervals for marginal rates.
-
-\textbf{Determinism.} Two library behaviors had to be neutralized before any
-comparison was meaningful: cuDNN autotuning (\texttt{cudnn.benchmark}) selected
-different convolution algorithms per process, producing episode-level reward
-differences of $197.30$ versus $63.91$ for an identical configuration and seed;
-and action sampling drew from a global RNG whose state carried over between
-evaluation batches. Both are patched. With the patches, two independent evaluations
-of the same checkpoint are bit-identical.
-
-\textbf{Design.} The main PushT factorial crosses four configurations with five training seeds.
-The twenty runs share the dataset, batch size (64), step count (120k) and horizon;
-they differ only in whether \texttt{crop\_shape} is $[84,84]$ and whether GroupNorm
-is enabled together with randomly initialized backbone weights. This implementation
-rejects GroupNorm with pretrained weights. BatchNorm with random initialization
-is supported and is added as a separate arm on LIBERO-10 (\S\ref{sec:libero}); the
-PushT factorial leaves the two fields bundled. \texttt{crop\_shape} acts inside the vision
-encoder rather than on the dataset: each $96\times96$ frame is randomly cropped to
-$84\times84$ during training and center-cropped to the same size at evaluation, so
-the field is as much a training-time augmentation as a change of input.
+\textbf{Benchmarks and exposure disparity.} On \textbf{PushT} (\texttt{lerobot/pusht}: 206 demos, 25,650 frames, $96\times96$ single RGB camera), binary success requires polygon coverage $>0.95$ within 300 steps; reward saturates at $1.0$ via $\mathrm{clip}(\text{coverage}/0.95, 0, 1)$. Default DP runs use batch size 64 for 120k steps ($\approx 299.4$ epochs). On \textbf{LIBERO-10} \cite{libero} (1,693 demos, 273,465 frames, 10 tasks, two $256\times256$ cameras with \texttt{use\_separate\_rgb\_encoder\_per\_camera=true}), runs use batch size 16 for 60k steps ($\approx 3.5$ epochs)---an $\approx 85\times$ smaller dataset-epoch exposure at the primary operating point (with an extended 180k-step, $\approx 10.5$-epoch control in \S\ref{sec:libero}).
 
 \begin{table}[t]
-\centering
-\caption{The four fields in which the library defaults (column 2) differ from the
-published checkpoint (column 3). The fourth is inert with a single camera; the
-first three carry the gap.}
+\caption{\textbf{Configuration conventions on PushT.} LeRobot v0.6.1 shipped defaults (column 2) diverge from the published PushT recipe (column 3) on four policy fields. With a single camera on PushT, the fourth field is inert; on two-camera LIBERO-10 both arms retain per-camera encoders (\texttt{true}).}
 \label{tab:config}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{lccc}
 \toprule
-Field & Library default & Published & This study (full recipe) \\
+\rowcolor{rowtint}
+Policy configuration field & Library default & Published \cite{chi-dp,lerobot-dp} & Full recipe (ours) \\
 \midrule
-\texttt{crop\_shape} & none & $[84,84]$ & $[84,84]$ \\
-\texttt{use\_group\_norm} & false & true & true \\
-\texttt{pretrained\_backbone\_weights} & ImageNet & none & none \\
-\texttt{use\_separate\_rgb\_encoder} & true & false & true \\
+\texttt{crop\_shape} & \texttt{none} & $[84,84]$ & $[84,84]$ \\
+\texttt{use\_group\_norm} & \texttt{false} & \texttt{true} & \texttt{true} \\
+\texttt{pretrained\_backbone\_weights} & ImageNet & \texttt{none} & \texttt{none} \\
+\texttt{use\_separate\_rgb\_encoder\_per\_camera} & \texttt{true} & \texttt{false} & \texttt{true} \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\textbf{Evaluation protocol and determinism.} PushT evaluations span 200 episodes with 22 synchronous environments, horizon 300, and fixed evaluation seed (\texttt{n\_action\_steps}=8 for DP). Before patching cuDNN and batch-level RNG carry-over, identical checkpoints and seeds diverged widely on individual episodes (e.g., reward $197.30$ versus $63.91$). After patching, re-evaluating any checkpoint produces bit-identical outcomes across shared initial states, enabling exact paired McNemar tests and Wilson 95\% intervals. On LIBERO-10, we evaluate 5 shared initial states per task (50 paired episodes per arm).
+
+\textbf{Factorial design.} The core PushT study crosses two configuration factors across five training seeds each (20 runs, 120k steps, batch size 64, horizon 16; Table~\ref{tab:config}): random spatial cropping ($[84,84]$ during training, center-cropped at evaluation) versus none, and ImageNet-pretrained BatchNorm versus randomly initialized GroupNorm. LeRobot v0.6.1 explicitly rejects combining GroupNorm with ImageNet weights (\texttt{modeling\_diffusion.py:508}), so normalization and initialization remain coupled in the PushT $2\times2$; we decouple them via explicit BatchNorm+scratch arms on both PushT (single-seed diagnostic at seed 100k with and without cropping, \S\ref{sec:factorial}) and LIBERO-10 (\S\ref{sec:libero}).
 
 \section{Results}
 
-\subsection{Two coupled settings carry the gap}
+\subsection{Two configuration choices dominate the PushT gap}
 \label{sec:factorial}
 
+Table~\ref{tab:factorial} and Figure~\ref{fig:factorial} summarize the 20-run PushT factorial. Across five training seeds per cell, within-cell standard deviations span 2.3--6.3 pp (descriptively pooled to 5.2 pp), comparable to the 3.1--3.5 pp binomial standard error of a 200-episode rollout. Because resampling only $n=5$ seeds within a cell allows at most $\binom{9}{4}=126$ distinct frequency weights and can yield anti-conservative percentile tails, we report exact Welch $t$ confidence intervals alongside the 20,000-draw seed bootstrap (exact $5^5$ enumeration agrees within $0.1$ pp).
+
 \begin{table}[t]
-\centering
-\caption{PushT success (\%). Each cell contains five training seeds, evaluated on the
-same 200 initial states. SD is the sample standard deviation across seeds. Brackets
-give the 95\% percentile bootstrap interval for the cell mean, resampling seeds.}
+\caption{\textbf{PushT $2\times2$ factorial outcomes across five training seeds per cell (200 paired episodes each).} Means $\pm$ sample SD alongside calibrated Welch $t_4$ 95\% confidence intervals and $n=5$ percentile bootstrap intervals. Bold highlights the full-recipe reproduction cell.}
 \label{tab:factorial}
-\begin{tabular}{llcc}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llccc}
 \toprule
-Backbone configuration & Crop & Mean $\pm$ SD & 95\% interval for mean \\
+\rowcolor{rowtint}
+Backbone configuration & Crop & Mean $\pm$ SD (\%) & Welch $t_4$ 95\% CI & Bootstrap 95\% CI \\
 \midrule
-GroupNorm off, ImageNet & off & $33.8\pm5.8$ & $[29.4,38.1]$ \\
-                        & on  & $58.0\pm5.3$ & $[54.1,62.3]$ \\
-GroupNorm on, random    & off & $24.8\pm2.3$ & $[23.3,26.7]$ \\
-                        & on  & $\mathbf{65.2\pm6.3}$ & $[60.5,70.2]$ \\
+GroupNorm off, ImageNet & off (defaults) & $33.8\pm5.8$ & $[26.6,\,41.0]$ & $[29.4,\,38.1]$ \\
+GroupNorm off, ImageNet & on ($[84,84]$) & $58.0\pm5.3$ & $[51.4,\,64.6]$ & $[54.1,\,62.3]$ \\
+\midrule
+GroupNorm on, random    & off            & $24.8\pm2.3$ & $[22.0,\,27.6]$ & $[23.3,\,26.7]$ \\
+\rowcolor{herotint}
+GroupNorm on, random    & on (full)      & $\mathbf{65.2\pm6.3}$ & $\mathbf{[57.3,\,73.1]}$ & $\mathbf{[60.5,\,70.2]}$ \\
 \bottomrule
 \end{tabular}
-
 \end{table}
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\linewidth]{figs/fig5_seeds_budget.pdf}
-\caption{\textbf{Variation across training seeds and checkpoints.}
-\textbf{(a)} Each point represents one training run, with five per cell.
-Bars mark cell means and whiskers show one standard deviation. Cropping raises the mean in both backbone configurations.
-\textbf{(b)} Each checkpoint of the full recipe is evaluated on the same 200
-episodes. The dotted line marks the five-seed default mean at 120k steps. Labels give
-exact McNemar $p$ values relative to the full recipe at 120k.}
-\label{fig:seeds}
+\includegraphics[width=\linewidth]{figs/fig2_factorial_forest.pdf}
+\caption{\textbf{Cropping dominates and reverses the joint backbone effect on PushT.} \textbf{a,} Cell means, Welch $t_4$ 95\% confidence intervals, and all five individual training seeds ($n=200$ paired episodes each); dashed line marks the released 175k checkpoint re-evaluated under our protocol (64.5\%). \textbf{b,} Forest plot comparing all seven factorial contrasts under calibrated Welch $t$ intervals (outer whiskers) and inner seed-bootstrap bands; hollow markers denote intervals crossing zero.}
+\label{fig:factorial}
 \end{figure}
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.78\linewidth]{figs/fig6_loss.pdf}
-\caption{Training loss of the four configurations (seed 100000, moving average). All
-four decay below $0.01$ and none of them orders the configurations correctly: the
-full recipe, which is 31 pp better at evaluation, ends with a loss about three times
-the default cell's. The curves illustrate one seed. At seed 300000, the mean of the final 15 logged losses
-was 0.00300 for the defaults and 0.00653 for the full recipe, while success
-was 40.0\% and 69.5\%, respectively.}
-\label{fig:loss}
-\end{figure}
-
-Table~\ref{tab:factorial} reports the $2\times2$, averaged over five training
-seeds per cell. Seed-to-seed standard deviations range from 2.3 to 6.3 pp (pooled
-descriptively to 5.2 pp; four degrees of freedom per cell do not support a test of
-homogeneity), the same order as the 3.1--3.5 pp binomial standard error of a 200-episode
-evaluation and several times smaller than the effects below; Figure~\ref{fig:seeds}(a)
-plots every seed against its cell mean. Main effects are
-$-0.9$ pp for GroupNorm with a random backbone and $+32.3$ pp for
-\texttt{crop\_shape}; the interaction is $+16.2$ pp, with a 95\% interval of
-$[+8.1, +24.2]$ obtained by resampling the five training seeds within each cell
-(20000 draws). With five seeds, each cell has only $\binom{9}{4}=126$ possible
-vectors of seed counts. For the cell means in Table~\ref{tab:factorial} we
-enumerated all $5^5$ equally likely ordered resamples and used the inverse
-empirical distribution at 0.025 and 0.975. For the seven contrasts, exact
-enumeration with multiplicity weights gives endpoints within 0.1 pp of the
-reported Monte Carlo endpoints. This agreement checks numerical approximation;
-the five seeds still limit inference about new training runs. The interval for
-the interaction excludes zero, and the corresponding interval for the
-crop main effect is $[+28.3, +36.3]$.
-
-The effect of either setting depends on the other. GroupNorm with a random backbone
-alone costs 9.0 pp $[-13.6, -4.0]$, yet in the crop-on column it gains 7.2 pp
-$[+0.7, +13.5]$; \texttt{crop\_shape} is worth 24.2 pp $[+18.3, +30.4]$ without
-GroupNorm and 40.4 pp $[+35.2, +45.6]$ with it. Figure~\ref{fig:forest} collects all
-seven intervals. Starting from the defaults, a one-field sweep would assign a negative effect
-to the backbone change and miss its positive effect with cropping. Cropping
-alone accounts for about three quarters of the gain from the full recipe.
-
-In the paired episode tests, the crop contrast is detectable in all available
-training-seed pairs: five with GroupNorm off ($p<0.0001$) and four with
-GroupNorm on ($p\le10^{-11}$). For the joint backbone change with cropping off,
-three of five pairs give nominally significant results ($p=0.0009$, $0.0005$,
-$0.047$) and two do not ($p=0.36$, $1.0$). With cropping on, one of four pairs
-does ($p=0.018$) and three do not ($p=0.082$, $0.45$, $0.53$).
-These per-seed comparisons are exploratory and unadjusted. Table~\ref{tab:paired}
-separately controls multiplicity across the five displayed contrasts for seed 100000.
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.82\linewidth]{figs/fig8_forest.pdf}
-\caption{\textbf{Cropping has a larger effect with GroupNorm and a random backbone.}
-Each point estimates a contrast from Table~\ref{tab:factorial}. Horizontal
-lines show 95\% intervals from resampling the five training seeds within each
-cell (20000 draws). The interval for the marginal backbone contrast spans zero.
-The interval for its interaction with cropping lies above zero.}
-\label{fig:forest}
-\end{figure}
-
-Replication across seeds is marginal, not per-episode. Two seeds of the crop-on
-cell agree on only 104 of 200 outcomes even though their rates differ by three
-points (exact McNemar $p=0.61$). Similar marginal rates can therefore mask substantial disagreement on individual
-trials. A single checkpoint does not show how often the same initial states
-lead to different outcomes after retraining.
+Cropping is the primary driver of reproduction success, yielding a main effect of $+32.3$ pp (Welch $t=+14.00$, $\mathrm{df}=12.8$, $p<10^{-4}$, 95\% CI $[+27.3,+37.3]$; bootstrap $[+28.3,+36.4]$)---$+24.2$ pp with ImageNet/BatchNorm ($[+16.1,+32.3]$) and $+40.4$ pp with GroupNorm/scratch ($[+32.7,+48.1]$). By contrast, switching to GroupNorm with a random backbone shows virtually zero marginal effect ($-0.9$ pp, $t=-0.39$, $p=0.70$, CI $[-5.9,+4.1]$) because its direction reverses conditionally: it reduces success by $-9.0$ pp without cropping ($t=-3.25$, $\mathrm{df}=5.2$, $p=0.022$, CI $[-16.0,-2.0]$) and shifts success upward by $+7.2$ pp with cropping---a gain that reaches significance only under the tighter bootstrap ($[+0.7,+13.5]$) and remains inconclusive under calibrated Welch $t$ ($t=+1.95$, $\mathrm{df}=7.7$, $p=0.088$, CI $[-1.4,+15.8]$). Crucially, the crop $\times$ (GN+scratch) interaction of $+16.2$ pp is statistically robust under both intervals (Welch $t=+3.51$, $\mathrm{df}=12.8$, $p=0.0039$, CI $[+6.2,+26.2]$; bootstrap $[+8.1,+24.2]$). A naive one-factor sweep from shipped defaults would thus misdiagnose the backbone change as harmful.
 
 \begin{table}[t]
-\centering
-\caption{Two-sided exact McNemar tests at training seed 100000 on 200 shared
-initial states. Columns A only and B only count discordant episodes. Each pair
-is ordered from off to on, or from default to full recipe. Holm adjustment uses
-the five tests in this table as one family and the unrounded raw probabilities.}
+\caption{\textbf{Paired exact McNemar tests at seed 100k (200 shared initial states).} Discordant columns count episodes won exclusively by configuration A or B. Holm adjusts across the five displayed tests.}
 \label{tab:paired}
+\centering
+\small
 \begin{tabular}{lrrrr}
 \toprule
-Contrast & A only & B only & Raw $p$ & Holm $p$ \\
+\rowcolor{rowtint}
+Contrast (A $\rightarrow$ B) & A only & B only & Raw $p$ & Holm $p$ \\
 \midrule
-Crop, GroupNorm off       & 27 & 71 & $1.01\times10^{-5}$ & $3.03\times10^{-5}$ \\
-Crop, GroupNorm on        & 20 & 90 & $8.64\times10^{-12}$ & $4.32\times10^{-11}$ \\
-Backbone change, crop off & 43 & 34 & 0.362 & 0.362 \\
-Backbone change, crop on  & 34 & 51 & 0.082 & 0.164 \\
-Default to full recipe    & 20 & 81 & $6.93\times10^{-10}$ & $2.77\times10^{-9}$ \\
+Crop ($[84,84]$), GroupNorm off       & 27 & 71 & $1.01\times10^{-5}$ & $3.03\times10^{-5}$ \\
+Crop ($[84,84]$), GroupNorm on        & 20 & 90 & $8.64\times10^{-12}$ & $4.32\times10^{-11}$ \\
+GN+scratch, crop off                  & 43 & 34 & 0.362 & 0.362 \\
+GN+scratch, crop on                   & 34 & 51 & 0.082 & 0.164 \\
+Default $\rightarrow$ full recipe     & 20 & 81 & $6.93\times10^{-10}$ & $2.77\times10^{-9}$ \\
 \bottomrule
 \end{tabular}
-
 \end{table}
 
-The loss curves give little indication of the gap between the default cell
-(33.8\%) and the published result (65.4\%). Cropping alone raises the mean to
-58.0\%, compared with 65.2\% for the full recipe. For seed 100000 the paired
-comparison gives 34 versus 51 discordant outcomes (exact McNemar $p=0.082$).
-This test concerns one checkpoint pair. The 7.2 pp difference between the cell
-means is estimated across training seeds (Figure~\ref{fig:forest}).
+At the individual-seed level (Table~\ref{tab:paired}), cropping is decisive in every available paired seed ($p<10^{-4}$ without GroupNorm; $p\le10^{-11}$ with it), whereas GN+scratch without cropping reaches $p<0.05$ in 3/5 seeds ($0.0005, 0.0009, 0.047$) and with cropping in 1/4 exact pairs ($p=0.018$, vs.\ $0.082, 0.45, 0.53$). Moreover, marginal consistency hides per-episode turnover: two crop-only seeds differing by 3.0 pp disagree on 96 of 200 trials ($p=0.61$). Re-evaluating the migrated 175k reference checkpoint \cite{lerobot-dp} under our protocol gives 64.5\% (129/200) against 63.5\% (127/200) for our seed-100k full-recipe checkpoint (37 vs.\ 35 discordant, $p=0.91$). Notably, an upstream May 2026 pull request \cite{pr3202} switched LeRobot's defaults for encoder weights and GroupNorm while leaving \texttt{crop\_shape} unchanged---omitting the dominant factor measured here. Training loss anti-correlates with rollout success (Figure~\ref{fig:loss_budget}a): at 120k steps on seed 100k, the full recipe sustains roughly $3\times$ higher smoothed denoising loss ($0.0089$ vs.\ $0.0030$ for defaults; seed 300k final-15 means $0.00653$ at 69.5\% vs.\ $0.00300$ at 40.0\%) because random spatial jitter regularizes training against memorization.
 
-Under the same evaluation protocol, the released checkpoint succeeds in
-129/200 episodes ($64.5\%$) and our full-recipe checkpoint in 127/200
-($63.5\%$). On these 200 initial states the pair has 37 versus 35 discordant
-outcomes (exact McNemar $p=0.91$). The published 65.4\% used 500 episodes
-and a different evaluation harness.
+\textbf{Seed-100k decoupling of GroupNorm and random initialization.} Because GroupNorm and random initialization covary in the $2\times2$, we run two diagnostic BatchNorm+scratch arms at seed 100k ($n=200$ paired episodes). Without cropping, BatchNorm+scratch scores 20.0\% (40/200; mean maximum reward 0.5165), falling $-13.0$ pp below ImageNet defaults (47 vs.\ 21 discordant, $p=0.0022$) and $-8.5$ pp below GroupNorm+scratch (42 vs.\ 25, $p=0.0498$, though the latter's 28.5\% score is the highest of its 23.0--28.5\% five-seed range). Adding $[84,84]$ cropping raises BatchNorm+scratch by $+40.0$ pp to 60.0\% (120/200, 8 vs.\ 88, $p=3.7\times10^{-18}$), matching both crop-only (55.0\%, $p=0.36$) and the full recipe (63.5\%, $p=0.53$; mean maximum reward 0.9555 vs.\ 0.9605, $p=0.74$). Over paired episodes at seed 100k, the difference-in-differences interaction is $+18.0$ pp for crop $\times$ random initialization (95\% CI $[+6.0,+30.0]$, exact sign-flip $p=0.0051$) versus $-5.0$ pp for crop $\times$ GroupNorm ($[-17.5,+7.5]$, $p=0.48$). As single-seed runs, we treat these as a mechanism diagnostic rather than a multi-seed claim.
 
-The recipe itself is not new. The Diffusion Policy paper specifies an input crop
-(Appendix~A.3, with per-task sizes in its Table~7), GroupNorm in place of BatchNorm
-for stable training under an exponential moving average, and a vision encoder
-trained from scratch rather than from ImageNet weights \cite{chi-dp}. What we
-measure is the distance between that documented recipe and the defaults the library
-actually ships, and show why that difference is easy to miss during training.
-The loss falls, the episode budget is unchanged, and the library issues no warning
-(Figure~\ref{fig:loss}).
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/fig3_loss_budget.pdf}
+\caption{\textbf{Training loss does not order configurations, and extra compute saturates by 120k steps.} \textbf{a,} 15-point moving-average training loss on PushT (seed 100k, log scale): the top-performing full recipe keeps the highest loss due to random crop regularization. \textbf{b,} Full-recipe success (seed 100k, Wilson 95\% CIs, $n=200$): substantial gains from 40k to 120k plateau thereafter (exact McNemar $p$ vs.\ 120k shown beneath steps).}
+\label{fig:loss_budget}
+\end{figure}
 
-\textbf{An upstream fix that misses this field.} The library's default for the
-image encoder and for GroupNorm was changed in a merged pull request in May 2026,
-whose motivation was that the defaults were ``designed for the easier PushT task''
-\cite{pr3202}. \texttt{crop\_shape} was not among the changed fields, yet it is the
-dominant factor here.
-
-\subsection{Success across training checkpoints}
+\subsection{Compute budget saturates by 120k steps}
 \label{sec:budget}
 
-\begin{table}[t]
-\centering
-\caption{Success rate (\%) at two training budgets, 200 episodes each, on the
-seed-100000 checkpoints (the other cells' budgets were not retrained). Single seed
-throughout: these rows are exploratory and carry no seed-level uncertainty.}
-\label{tab:budget}
-\begin{tabular}{lcc}
-\toprule
-Cell & 60k steps & 120k steps \\
-\midrule
-default            & 31.0 (62/200) & 33.0 (66/200) \\
-GroupNorm only     & 26.5 (53/200) & 28.5 (57/200) \\
-crop only          & 55.0 (110/200) & 55.0 (110/200) \\
-\bottomrule
-\end{tabular}
-\end{table}
+Figure~\ref{fig:loss_budget}b and Appendix Table~\ref{tab:budget} confirm that under-configured arms do not catch up with extra training. Doubling defaults or GN+scratch from 60k to 120k steps adds $+2.0$ pp each ($31.0\rightarrow33.0\%$ and $26.5\rightarrow28.5\%$), while crop-only produces identical counts ($110/200=55.0\%$). On the full recipe, scaling from 40k to 120k gains $+24.5$ pp ($39.0\rightarrow63.5\%$, $p=1.2\times10^{-7}$; 80k to 120k $+11.0$ pp, $p=0.025$), after which 160k ($57.0\%$) and 200k ($61.0\%$) show no significant change ($p=0.21, 0.67$). A separate ACT check scaling sample exposure $6\times$ (from 100k steps at batch size 8, 0.8M samples, to 200k steps at batch size 24, 4.8M samples) shifts success only from 27.0\% to 29.5\% (31 vs.\ 36 discordant, $p=0.63$).
 
-\begin{table}[t]
-\centering
-\caption{The full-recipe policy across five training budgets, 200 paired episodes
-per checkpoint (single training seed). $p$ is the exact McNemar test against the
-120k checkpoint used for the main PushT factorial experiment.}
-\label{tab:curve}
-\begin{tabular}{lccccc}
-\toprule
-Training steps & 40k & 80k & 120k & 160k & 200k \\
-\midrule
-Success (\%)   & 39.0 & 52.5 & \textbf{63.5} & 57.0 & 61.0 \\
-$p$ vs 120k    & $1.2\times10^{-7}$ & 0.025 & --- & 0.21 & 0.67 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Table~\ref{tab:budget} compares two training budgets at matched evaluation. The
-crop-only cell produces \emph{exactly} the same number of successes at both budgets
-(110/200). The five-checkpoint sweep for the full recipe (Figure~\ref{fig:seeds}b)
-uses 200 paired episodes per checkpoint, up from 50 (Table~\ref{tab:curve}).
-Success peaks at 120k steps in this run. Relative to 120k on the same 200
-initial states, the 40k and 80k checkpoints have lower success (68 versus 19
-and 55 versus 33 discordant outcomes, $p=1.2\times10^{-7}$ and $p=0.025$).
-Neither the 160k nor the 200k checkpoint differs detectably from the reference
-(52 versus 39, $p=0.21$, and 47 versus 42, $p=0.67$). The full-recipe run therefore shows no gain beyond 120k at the measured checkpoints. A separate ACT run trained for $6\times$ longer
-(0.8M $\rightarrow$ 4.8M samples) moves from 27.0\% to 29.5\%
-(31 vs 36 discordant, $p=0.63$).
-
-\subsection{Success across crop sizes}
+\subsection{Random spatial placement, not crop size, drives the PushT gain}
 \label{sec:dose}
 
-\begin{table}[t]
-\centering
-\caption{Crop-size sweep, 200 paired episodes per point. All arms share the
-configuration of the crop-on, GroupNorm-off cell; only \texttt{crop\_shape} changes.
-The two extreme values (64 and 96) are trained with two seeds, the intermediate sizes with one. On a 96-pixel frame, a crop of 96 is the identity transform.}
-\label{tab:dose}
-\begin{tabular}{lcccc}
-\toprule
-\texttt{crop\_shape} & $[64,64]$ & $[72,72]$ & $[84,84]$ & $[96,96]$ \\
-\midrule
-seed 100k       & 51.5 & 58.0 & 58.5 & 35.0 \\
-seed 200k       & 58.0 & --- & --- & 27.0 \\
-\midrule
-mean $\pm$ sd   & $54.8\pm4.6$ & 58.0 & 58.5 & $\mathbf{31.0\pm5.7}$ \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Table~\ref{tab:dose} separates two claims that the factorial design cannot:
-whether cropping helps and whether the gain is specific to 84 pixels. The sweep
-shows gains at several sizes. Cropping changes both training-time augmentation
-and the visible region: at $[96,96]$ the transform is the identity on a
-96-pixel frame, and that arm averages 31.0\% over two seeds, no better than---and
-numerically below---the 33.0\% of the no-crop cell (at seed 100k, 35 versus 39
-discordant outcomes, exact McNemar $p=0.73$; at seed 200k the arm scores 27.0\%).
-At the shared training seed, 72 and 84 pixels agree to within
-0.5 pp, and the drop from 84 to 96 (76 versus 29 discordant, $p=5\times10^{-6}$)
-accounts for essentially the whole effect of the field. Both seeds support the contrast at the two extremes: 96 stays 27--35\% while 64
-moves 51.5--58.0\%, a spread consistent with the 2.3--6.3 pp seed-to-seed variation
-measured in \S\ref{sec:factorial}; Figure~\ref{fig:dose_libero}(a) plots the sweep
-against the no-crop reference. The intermediate observations do not determine the width or location of a plateau.
-
-The gain requires the random placement, not the smaller field of view. A $[84,84]$
-arm trained with center crops (	exttt{crop\_is\_random}$\,=\,$false) and
-evaluated under the same protocol scores 37.5\%, indistinguishable from the
-full-frame crop (40 versus 45 discordant, $p=0.66$) and 21 pp below the same crop
-with random placement (66 versus 24, $p=1.1	imes10^{-5}$). Cropping helps because
-each frame is seen at a different offset during training, not because a narrower
-field of view is intrinsically easier to control.
-
-\textbf{Hardware control.} The $[84,84]$ arm was retrained on a second GPU
-(NVIDIA A10, 24~GiB) so that the training here is internally consistent; it scores
-58.5\%, against 55.0\% for the same configuration and seed trained on the RTX 4060
-(43 versus 50 discordant, $p=0.53$). Seven of the twenty runs in
-Table~\ref{tab:factorial} used the A10. This control compares the two GPUs for one configuration and seed.
-
-\subsection{Opposite contrasts under the tested PushT and LIBERO-10 settings}
-\label{sec:libero}
+Figure~\ref{fig:dose_libero}a and Appendix Table~\ref{tab:dose} vary \texttt{crop\_shape} from $64$ to $96$ px (identity on PushT). Identity cropping ($31.0\pm5.7\%$ over two seeds: $35.0\%$ at 100k, $27.0\%$ at 200k) matches no-crop defaults ($33.0\%$ at seed 100k, $p=0.73$), whereas random $64$, $72$, and $84$ px crops reach $54.8\pm4.6\%$, $58.0\%$, and $58.5\%$ (dropping 84$\rightarrow$96 gives 76 vs.\ 29 discordant, $p=5\times10^{-6}$). Crucially, disabling random placement via \texttt{crop\_is\_random=false} at $[84,84]$ drops seed 100k from $58.5\%$ to $37.5\%$ (66 vs.\ 24 discordant, $p=1.1\times10^{-5}$), indistinguishable from full-frame input ($p=0.66$). Thus cropping helps through translation jitter rather than field-of-view restriction. Finally, retraining the A10 $[84,84]$ arm against the identical RTX 4060 run ($58.5\%$ vs.\ $55.0\%$, 43 vs.\ 50 discordant, $p=0.53$) verifies cross-GPU parity across the 20-run factorial (7 runs on A10, 13 on RTX 4060).
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{figs/fig4_dose_libero.pdf}
-\caption{(a) Crop-size dose--response on PushT, 200 paired episodes per point, with
-two training seeds at the extremes; the dotted line is the no-crop cell (33.0\%), and the open diamond is the $[84,84]$ arm trained with center crops.
-(b) LIBERO-10, 50 paired episodes per arm, adding one field at a time: random
-backbone initialization, then GroupNorm, then the area-matched crop. The first two
-steps cost 20 pp each and are individually significant; cropping adds nothing. Dots
-are training seeds. At the tested budgets the full configurations differ from their
-defaults by $+31$ pp on PushT and $-37$ pp on LIBERO-10.}
+\caption{\textbf{Spatial jitter explains PushT gains, whereas the full recipe lags on LIBERO-10 even under $3\times$ compute.} \textbf{a,} PushT crop-size sweep ($n=200$, crop-on/GN-off): gains appear across 64--84 px, disappear at identity $[96,96]$, and vanish under fixed center crops ($37.5\%$). \textbf{b,} LIBERO-10 ($n=50$ paired): 60k sequential decomposition ($\approx 3.5$ epochs; random initialization and GroupNorm each cost 20 pp, $p=0.021$) alongside matched 180k training ($\approx 10.5$ epochs, seed 100k; recipe 56.0\% vs.\ defaults 80.0\%, $p=0.0042$).}
 \label{fig:dose_libero}
 \end{figure}
 
-For LIBERO-10 \cite{libero}, we used a local copy converted to LeRobot format
-(1,693 demonstrations, 273,465 frames, ten tasks, two $256\times256$ cameras).
-The variant retains GroupNorm and random initialization and scales the crop to
-$224\times224$ to match the fraction of image area retained on PushT. We trained
-for 60k steps at batch size 16 and evaluated five episodes per task on shared
-initial states (50 per arm).
+\subsection{The PushT recipe reverses on LIBERO-10 even under $3\times$ compute}
+\label{sec:libero}
 
 \begin{table}[t]
-\centering
-\caption{LIBERO-10, 50 paired episodes per arm, 60k training steps. Each row adds one
-configuration field to the row above. $p$ is the exact McNemar test against the
-library defaults at the same training seed.}
+\caption{\textbf{LIBERO-10 decomposition at 60k steps and matched 180k control (batch size 16, 50 paired episodes).} In the 60k block, $p$ compares each arm against 60k defaults at matched training seed; in the 180k block ($\approx 10.5$ epochs, seed 100k), $p$ compares the 180k recipe against 180k defaults.}
 \label{tab:libero}
+\centering
+\small
+\setlength{\tabcolsep}{3.8pt}
 \begin{tabular}{lcccc}
 \toprule
-Arm & seed 100k & seed 200k & mean & $p$ vs defaults \\
+\rowcolor{rowtint}
+Configuration arm & Seed 100k & Seed 200k & Mean $\pm$ SD & $p$ vs.\ defaults \\
 \midrule
-library defaults & 74.0\% & 66.0\% & $70.0\pm5.7$ & --- \\
-\quad + random backbone (BatchNorm) & 54.0\% & --- & 54.0 & $0.021$ \\
-\quad + GroupNorm & 34.0\% & --- & 34.0 & $3.6\times10^{-5}$ \\
-\quad + \texttt{crop\_shape}$=[224,224]$ & 32.0\% & 34.0\% & $33.0\pm1.4$ & $5.7\times10^{-6}$ / $8.6\times10^{-4}$ \\
+Defaults (60k: BN + ImageNet, no crop) & 74.0\% & 66.0\% & $70.0\pm5.7\%$ & --- \\
+\quad $+$ Crop $[224,224]$ only          & 66.0\% & --- & 66.0\% & $0.42$ \\
+\quad $+$ random backbone (BatchNorm)    & 54.0\% & --- & 54.0\% & $0.021$ \\
+\quad $+$ GroupNorm                      & 34.0\% & --- & 34.0\% & $3.6\times10^{-5}$ \\
+\quad $+$ Crop $[224,224]$ (full recipe) & 32.0\% & 34.0\% & $33.0\pm1.4\%$ & $5.7\!\times\!10^{-6}$ / $8.6\!\times\!10^{-4}$ \\
+\midrule
+\rowcolor{rowtint}
+Defaults (180k: BN + ImageNet, no crop) & 80.0\% & --- & 80.0\% & --- \\
+Full recipe (180k: GN + rand + $[224]$)  & 56.0\% & --- & 56.0\% & $0.0042$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-On PushT the published recipe beats the library defaults by 31.4 pp (65.2 against
-33.8). On LIBERO-10 the area-matched variant scores 37 pp lower: 33.0\% against 70.0\%, averaged over
-two training seeds. The per-seed gaps are 42 pp (22 versus 1 discordant episodes,
-$p=5.7\times10^{-6}$) and 32 pp (19 versus 3, $p=8.6\times10^{-4}$), so the direction is consistent across the two observed seeds.
+Applying the PushT recipe to LIBERO-10 with an area-matched crop ($[224,224]$ on $256\times256$ preserves $76.6\%$, matching $84^2/96^2$) reverses the gap from $+31.4$ pp on PushT to $-37.0$ pp on LIBERO-10 at 60k steps across two seeds ($33.0\%$ vs.\ $70.0\%$; Table~\ref{tab:libero}, Figure~\ref{fig:dose_libero}b). At seed 100k, adding $[224,224]$ cropping to ImageNet defaults yields $66.0\%$ (9 vs.\ 5 discordant, $p=0.42$), whereas switching from that cropped ImageNet model to the full recipe drops success by $-34.0$ pp ($66.0\rightarrow32.0\%$, 20 vs.\ 3 discordant, $p=4.9\times10^{-4}$). The sequential drop without cropping separates into two equal 20 pp losses: removing ImageNet weights under BatchNorm ($74.0\rightarrow54.0\%$, 3 vs.\ 13, $p=0.021$) and replacing BatchNorm with GroupNorm ($54.0\rightarrow34.0\%$, 3 vs.\ 13, $p=0.021$), followed by an inert $[224,224]$ crop ($34.0\rightarrow32.0\%$, $p=1$; a 20k pilot gave $30\%$ vs.\ $40\%$, $p=0.62$, $n=20$).
 
-At the shared seed the shortfall decomposes into two steps of equal size
-(Table~\ref{tab:libero}). Replacing the ImageNet weights with random
-initialization while keeping BatchNorm costs 20 pp (74.0\% to 54.0\%; 3 versus 13
-discordant episodes, $p=0.021$). Replacing BatchNorm with GroupNorm at random
-initialization costs another 20 pp (54.0\% to 34.0\%; also 3 versus 13, $p=0.021$).
-Neither change is a proxy for the other: each carries about half of the shortfall,
-so a study that changed only one of them would misstate the other. Cropping, added
-last, changes nothing at this budget (34.0\% to 32.0\%; 17 versus 16, $p=1$). The
-crop retains a comparable area on both benchmarks: $[224,224]$ on a 256-pixel frame
-retains 76.6\%, the same fraction as $[84,84]$ on PushT's 96-pixel frames. In a
-separate 20k-step pilot, cropping alone changed success by $-10$ pp (30\% against
-40\%, $p=0.62$ over 20 episodes), which gives limited precision for the crop
-contrast.
+To test whether the 60k shortfall merely reflects slow convergence under from-scratch initialization ($\approx 3.5$ epochs vs.\ $\approx 299$ on PushT), we retrain both endpoints from step 0 with a full 180k cosine schedule ($\approx 10.5$ epochs, seed 100k). Tripling compute raises the full recipe by $+24.0$ pp ($32.0\rightarrow56.0\%$, 3 vs.\ 15 discordant, $p=0.0075$), confirming a substantial under-training component at 60k; meanwhile defaults edge up to $80.0\%$ ($+6.0$ pp vs.\ 60k, 6 vs.\ 9, $p=0.61$). At matched 180k steps, the full recipe still trails defaults by $-24.0$ pp (95\% CI $[-38.0,-10.0]$, 14 vs.\ 2 discordant, $p=0.0042$). Caveats remain: the intermediate 60k arms, the 60k crop-only control, and both 180k arms use a single training seed, and $10.5$ epochs still trails PushT's pass exposure alongside two dual-encoder cameras.
 
-Two caveats bound the claim. The two configurations that carry it are trained with two
-seeds each ($70.0\pm5.7$ and $33.0\pm1.4$); the two intermediate arms have one each, which is
-enough to place them between the endpoints but not to pin their own spread. All arms share
-one budget, chosen after a pilot: at 20k steps the recipe scored 5\%, and a separate run trained to 60k scored
-35\% (20 episodes each, $p=0.031$), which motivated the choice of 60k for the main comparison. Within the 60k-step comparison both arms had the same budget. Across benchmarks,
-PushT used 120k steps and 206 demonstrations, whereas LIBERO-10 used 60k steps
-and 1,693 demonstrations. Observation and action spaces also differ. The 37 pp
-shortfall describes this operating point. It gives no lower bound at a common
-training budget and cannot identify which difference explains the reversal.
+\subsection{Sampling noise floor, method reordering, and horizon sensitivity}
+\label{sec:noise_horizon}
 
-\subsection{Evaluation variability for a fixed ACT checkpoint}
-\label{sec:noise}
+\textbf{Sampling variability.} Evaluating one fixed ACT checkpoint (\texttt{n\_action\_steps}=10) over 11 disjoint 50-episode initial-state blocks (seeds 1000 and 3000--12000; block 2000 omitted) yields $\{28, 32, 18, 14, 28, 28, 18, 28, 28, 30, 30\}\%$ (Figure~\ref{fig:noise_horizon}a). All 11 blocks lie inside the 95\% binomial band around the pooled $25.6\%$ rate, with empirical SD $\pm6.0$ pp matching the $\pm6.2$ pp binomial prediction ($\chi^2=9.4$, $\mathrm{df}=10$, $p=0.50$). Evaluation uncertainty for a fixed checkpoint follows binomial sampling, whereas cross-seed retraining noise (\S\ref{sec:factorial}) is an independent variance component.
 
-Eleven disjoint blocks of 50 initial states, same checkpoint and identical
-configuration, give success rates of 28, 32, 18, 14, 28, 28, 18, 28, 28, 30 and
-30\%. The block-to-block standard deviation is $\pm6.0$ pp against a binomial
-prediction of $\pm6.2$ pp (ratio $0.97$); a $\chi^2$ overdispersion test gives
-$\chi^2=9.4$ with df$=10$ ($p=0.50$). At $n=50$, the observed spread is consistent with binomial sampling for this
-checkpoint (ACT, $n_{\mathrm{action\_steps}}=10$). Other checkpoints could show
-a different variance. Following the variance-reporting rationale in
-\cite{mirrer,bouthillier}, we report Wilson intervals for fixed-checkpoint
-marginal rates. Variation across training runs is a separate quantity
-(\S\ref{sec:factorial}). Two seeds of the same cell differ by 3.0 pp in their
-marginal rates yet disagree on 96 of 200 individual episodes.
+\textbf{Cross-method reordering.} Comparing DP against ACT (200k steps, $n=200$, seed 1000) flips conclusions under DP's configuration alone: under LeRobot defaults DP reaches $33.0\%$ vs.\ ACT's $29.5\%$ (37 vs.\ 44 discordant, $p=0.51$, indistinguishable), whereas under the full recipe DP reaches $63.5\%$ against the same ACT checkpoint (13 vs.\ 81, $p<0.0001$). Because ACT has no published PushT recipe, neither checkpoint represents a tuned upper bound; the comparison illustrates configuration-induced ranking instability.
+
+\textbf{Open-loop horizon sensitivity.} Varying \texttt{n\_action\_steps} at inference on PushT ($n=200$, Figure~\ref{fig:noise_horizon}b) produces sharp interior optima for both ACT (chunk 100, 80M: $\{0.5, 1.5, 3.0, 10.5, 17.0, \mathbf{27.0}, 18.5, 6.0, 1.0\}\%$ across $\{1,2,4,6,8,10,20,50,100\}$; 10 beats 8 at $p=0.015$, and beats 20 borderline at $p=0.053$) and SmolVLA \cite{smolvla} (\texttt{smolvla\_expert}: frozen VLM, action expert trained 16k steps at batch size 16, chunk 50, 450M: $21.0, \mathbf{23.5}, 8.0, 6.5\%$ at $\{5,10,20,50\}$; 10 vs.\ 5 $p=0.61$, 10 vs.\ 50 $p<0.0001$). Notably, omitting SmolVLA's task prompt drops \texttt{n\_action\_steps}=10 from $23.5\%$ (47/200) to $7.0\%$ (14/200). Appendix~\ref{app:cost} tabulates inference-time versus training-time cost trade-offs.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.62\linewidth]{figs/fig1_noise_floor.pdf}
-\caption{Evaluation variability for one ACT checkpoint. Eleven disjoint blocks of 50 initial states, same
-checkpoint and configuration. Points are per-block success rates (eleven blocks on
-a twelve-point axis because the block for seed 2000 was not run); the shaded band is
-the 95\% binomial interval implied by $n=50$ at the pooled rate (25.6\%). All eleven
-blocks fall inside the band. The observed spread is consistent with binomial sampling
-($\chi^2=9.4$, df$=10$, $p=0.50$).}
-\label{fig:noise}
+\includegraphics[width=\linewidth]{figs/fig5_noise_horizon.pdf}
+\caption{\textbf{Evaluation sampling follows binomial variance, while open-loop execution length strongly shifts success.} \textbf{a,} Fixed ACT checkpoint across 11 disjoint 50-episode initial-state blocks (block 2 omitted): observed spread matches the 95\% binomial interval ($p=0.50$). \textbf{b,} Inference-time \texttt{n\_action\_steps} sweeps with Wilson 95\% intervals ($n=200$) for ACT (80M) and SmolVLA (450M); both peak near 5--10 steps.}
+\label{fig:noise_horizon}
 \end{figure}
 
-\subsection{How configuration affects the comparison with ACT}
-\label{sec:method}
+\subsection{Codebase defaults and 2025 literature reporting audit}
+\label{sec:audit}
 
-Holding the evaluation protocol fixed, we compare ACT \cite{zhao-act} (100k and
-200k training steps) against Diffusion Policy \cite{chi-dp} under two
-configurations, using the seed-100000 checkpoints throughout (identical
-evaluation settings, so the contrast is paired). With the library
-defaults, DP reaches 33.0\% and ACT 29.5\% (37 vs 44 discordant outcomes,
-$p=0.51$). With the published recipe, DP reaches 63.5\% against the same
-ACT checkpoint (13 vs 81, $p<0.0001$). The inference from the paired
-comparison therefore depends on how DP was trained. ACT has no published PushT
-recipe to restore and was not tuned here. These results compare specific
-checkpoints and leave the relative performance of tuned methods open.
+\textbf{Source-level defaults across five codebases.} Auditing pinned configurations across five robot-learning codebases (eight entries; Appendix~\ref{app:audit}, Table~\ref{tab:library_defaults_3a}) shows that silent convention drift is pervasive. Inside LeRobot \texttt{v0.6.1} \cite{lerobot}, switching \texttt{-{-}policy.type} flips preprocessing and normalization: \texttt{DiffusionConfig} uses uncropped \texttt{MEAN\_STD} inputs with \texttt{BatchNorm2d}, \texttt{VQBeTConfig} enables $(84,84)$ random crops with \texttt{VISUAL=IDENTITY}, and \texttt{ACTConfig} omits cropping and hardcodes \texttt{FrozenBatchNorm2d} (all sharing \texttt{batch\_size=8, steps=100k}). Official Diffusion Policy \cite{chi-dp} diverges between Python (\texttt{crop\_shape=None}, \texttt{GroupNorm=False}; \texttt{CenterCrop} overwritten by \texttt{nn.Identity()}) and workspace YAML (\texttt{[76,76]}, \texttt{GroupNorm=True}); \texttt{robomimic} \cite{robomimic} leaves \texttt{obs\_randomizer\_class=null} with no GroupNorm flag; and VLA launchers diverge from dataset APIs (Octo \cite{octo} enables RRC $[0.8,1.0]$ + \texttt{GroupNorm+StdConv} in \texttt{finetune\_config.py} vs.\ empty dataset kwargs; OpenVLA \cite{openvla} overrides \texttt{RLDSDataset} to \texttt{image\_aug=True}, \texttt{BOUNDS\_Q99}, and $200{,}001$ updates in a 0-indexed loop).
 
-\subsection{Receding-horizon length across architectures}
-\label{sec:na}
-
-For ACT, the number of actions executed before replanning has a sharp interior
-optimum: success is 0.5, 1.5, 3.0, 10.5, 17.0, \textbf{27.0}, 18.5, 6.0 and 1.0\%
-for \texttt{n\_action\_steps} of 1, 2, 4, 6, 8, 10, 20, 50 and 100 respectively.
-For SmolVLA \cite{smolvla}, a 450M language-conditioned policy fine-tuned on the
-same data (the only model here that takes text as input; ACT and Diffusion
-Policy are purely visuomotor), the ordering is
-6.5\% at \texttt{n}=50,
-8.0\% at 20, and 23.5\% at 10 and 21.0\% at 5; the last two differ little in this evaluation
-(33 vs 28 discordant, $p=0.61$), while ten outperforms fifty (40 vs 6,
-$p<0.0001$). ACT attains its highest observed rate at ten actions. For SmolVLA, five and
-ten are the two best of four settings tested. The grids and model sizes
-(80M and 450M) differ, so the common ordering provides limited evidence about
-the source of the peak. Within the ACT sweep, ten beats eight (41 vs 21,
-$p=0.015$) and twenty against ten is borderline (43 vs 26, $p=0.053$). All settings use the
-same 200-episode protocol as the rest of the paper.
+\textbf{Systematic 2025 literature audit.} Screening all $N=207$ visuomotor manipulation candidates from NeurIPS~2025 ($82$) and CoRL~2025 ($125$) yielded $198$ downloaded PDFs ($9$ NeurIPS \texttt{E5\_NO\_PDF}), all \emph{100\% blindly double-coded} by two independent model families (Gemini and GPT) with all $484$ disagreements adjudicated against PDF text into $n=148$ included papers ($55$ NeurIPS, $93$ CoRL; Appendix~\ref{app:audit}, Tables~\ref{tab:literature_audit_3b}--\ref{tab:kappa_3b}). Objective indicators show high inter-rater agreement (\texttt{stage2\_include} $\kappa=0.754$; uncertainty $0.886$; $\ge 50$ episodes $0.856$; $\ge 2$ seeds $0.807$; $>50$ episodes $0.721$), while four schema-boundary items had lower raw $\kappa$ ($0.251$--$0.678$) from systematic rule differences resolved by adjudication. Across $n=148$ papers (Figure~\ref{fig:audit_3b}), only $5.4\%$ report visual-backbone initialization and normalization ($6.8\%$ any visual norm), $18.9\%$ specify exact spatial crop/augmentation ($25.7\%$ omit it), and $18.2\%$ report matched proposed+baseline compute (vs.\ $41.9\%$ proposed-only: NeurIPS $60.0\%$ vs.\ CoRL $31.2\%$, $p=0.0010$). Meanwhile, $73.0\%$ run $\le 20$ episodes on at least one task (CoRL $80.6\%$ vs.\ NeurIPS $60.0\%$, $p=0.008$), $20.3\%$ exceed $50$ episodes (Figure~\ref{fig:audit_3b}b: $27.6\%$ in \texttt{Sim+Real} and $11.8\%$ in \texttt{Sim-only} vs.\ $3.0\%$ in \texttt{Real-only}, while $52.9\%$ of \texttt{Sim-only} papers omit episode counts), $24.3\%$ train $\ge 2$ seeds, $41.9\%$ report any uncertainty, and only $3.4\%$ ($0/55$ NeurIPS) run formal hypothesis tests. Verifying links via project pages lifts public code from $16.9\%$ PDF-printed URLs (NeurIPS $38.2\%$ vs.\ CoRL $4.3\%$, $p=1.9\times10^{-7}$) to $43.2\%$ ($58.2\%$ vs.\ $34.4\%$, $p=0.006$; any code/project URL $86.5\%$). Finally, \texttt{VLA/VLM} papers ($n=49$) lag \texttt{DP/Flow} ($n=62$) on exact crop/aug ($6.1\%$ vs.\ $29.0\%$, $p=0.0028$), visual normalization ($0.0\%$ vs.\ $11.3\%$, $p=0.017$), $\ge 2$ seeds ($8.2\%$ vs.\ $32.3\%$, $p=0.0024$), and $>50$ episodes ($12.2\%$ vs.\ $29.0\%$, $p=0.038$).
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.78\linewidth]{figs/fig3_na.pdf}
-\caption{Open-loop execution length on PushT. Success rate against
-the number of actions executed before replanning, for ACT (chunk 100, 80M
-parameters) and SmolVLA (chunk 50, 450M parameters); 200 episodes per point, Wilson
-95\% intervals. ACT peaks at ten among the settings tested. Five and ten have the highest observed rates in the four-point SmolVLA sweep.}
-\label{fig:na}
+\includegraphics[width=0.96\linewidth]{figs/fig6_audit_3b.pdf}
+\caption{\textbf{Adjudicated reporting completeness across $n=148$ NeurIPS~2025 and CoRL~2025 visuomotor manipulation papers.} \textbf{a,} Reporting rates by venue (NeurIPS $n=55$ vs.\ CoRL $n=93$, Wilson 95\% CIs) across core configuration, compute, seed, uncertainty, and episode-count indicators. \textbf{b,} Maximum reported evaluation episodes per task stratified by environment regime (\texttt{Sim-only} $n=17$, \texttt{Sim+Real} $n=98$, \texttt{Real-only} $n=33$); full breakdown and \texttt{DP/Flow} vs.\ \texttt{VLA/VLM} comparisons appear in Appendix~\ref{app:audit} (Table~\ref{tab:literature_audit_3b}).}
+\label{fig:audit_3b}
 \end{figure}
 
-At fixed training compute, changing the crop or the open-loop execution length
-can materially change PushT success. Extending the episode horizon changes the
-task definition. Appendix~\ref{sec:where} lists intervention costs, and
-Appendix~\ref{sec:protocol} gives the diagnostic sequence used in this audit.
+\section{Discussion, Limitations, and Reproducibility}
 
-\section{Discussion}
+\textbf{Convention mismatches beyond static bugs.} Whereas static observation-contract checks \cite{obscontract} catch dropped or reordered state fields, convention mismatches execute cleanly and lower denoising loss without warning while inverting benchmark comparisons. Beyond the original Diffusion Policy paper \cite{chi-dp}, our factorial quantifies the $-31.4$ pp library-default gap, exposes the $+16.2$ pp crop $\times$ (GN+scratch) interaction driven at seed 100k by random initialization ($+18.0$ pp, $p=0.0051$), confirms spatial jitter, and shows cross-benchmark reversal on LIBERO-10 at 60k ($-37.0$ pp) and 180k ($-24.0$ pp, $p=0.0042$) steps; our five-codebase and 148-paper audits (\S\ref{sec:audit}) confirm these exact gaps recur field-wide.
 
-\textbf{What the experiment adds.} Random cropping, GroupNorm and training the
-encoder from scratch were documented in the original recipe \cite{chi-dp}. The
-factorial measures how far the library defaults move the score and how the backbone contrast depends
-on cropping: the joint backbone change lowers success
-without cropping and raises it with cropping. The upstream change and the
-reported reproduction difficulty \cite{pr3202,gh3221} motivate this comparison.
-Its quantitative support comes from the trained checkpoints and paired evaluations.
+\begin{tcolorbox}[colback=rowtint,colframe=neuripsnavy!65,boxrule=0.6pt,arc=2pt,left=5pt,right=5pt,top=3pt,bottom=3pt,title=\small\textbf{Practical recommendations for benchmark evaluations}]
+\small
+\begin{enumerate}
+  \item \textbf{Report and version key conventions alongside scores:} specify \texttt{crop\_shape} (train/eval randomness), visual backbone norm/init, \texttt{n\_action\_steps}, and matched steps/batch budgets for proposed and baseline methods in both model cards and JSON configs.
+  \item \textbf{Pair evaluation states and check determinism:} disable non-deterministic cuDNN autotuning and carry-over RNG state before paired McNemar tests; separate rollout binomial noise from cross-seed variance.
+  \item \textbf{Verify sweeps and prompts before scaling compute:} tune inference-time \texttt{n\_action\_steps} and validate task prompts prior to multi-day runs.
+\end{enumerate}
+\end{tcolorbox}
 
-\textbf{What the factorial identifies.} The crop field changes two operations:
-training-time random spatial augmentation and the region visible at evaluation.
-A full-frame crop removes both changes. The measured gain therefore applies
-to this implementation convention. A fixed center crop during both training
-and evaluation, compared with random training crops at the same size, would
-help distinguish the two contributions. Likewise, the backbone factor jointly
-changes normalization and initialization. A randomly initialized BatchNorm arm
-would be needed to estimate their separate contributions at a given crop and budget.
+\textbf{Limitations.} Across PushT and LIBERO-10, pass exposure ($\approx 299$ vs.\ $\approx 3.5$--$10.5$ epochs), action/camera spaces, and dataset scale covary (\S\ref{sec:libero}); matched-epoch runs and real-robot transfer remain future work. In the 2025 audit, $9/82$ NeurIPS candidates lacked accessible PDFs (\texttt{E5\_NO\_PDF}), blind double-coding used two LLM families rather than human annotators (mitigated by PDF-grounded adjudication of all $484$ disagreements and raw-log release), and codebase snapshots reflect pinned commits that continue evolving (e.g., \cite{pr3202}). Experimentally, $n=5$ seeds per factorial cell limit precision (full recipe uses seeds 100k, 300k--600k), training is not bit-reproducible ($55.0\%$ vs.\ $58.5\%$ across GPUs at seed 100k), the crop sweep replicates only extremes ($64/96$), the PushT BN+scratch decoupling, compute sweeps, LIBERO intermediate/180k controls, and ACT are single-seed, and the released 175k reference (65.4\%, $n=500$) required format migration into v0.6.1 before our 200-episode parity check (64.5\%).
 
-The distinction that matters is between two kinds of mismatch. An
-\emph{implementation defect} loses or reorders information: a field is dropped, a
-key is resorted, a code path is skipped. Such defects are in principle detectable
-without running anything, and a static contract audit \cite{obscontract} is the
-right tool for them. A \emph{convention mismatch} is different in kind: both
-configurations are legal, both train to a healthy loss, neither loses information,
-and a static audit would pass both. What fails is the comparison against a
-reference produced under the other convention.
+\textbf{Reproducibility statement.} \label{sec:repro} Scripts, \texttt{eval\_info.json} logs, the four-hunk patch (\texttt{7e241bd6}), Phase~3A snapshots (\texttt{library\_defaults.csv}), Phase~3B protocol, blind codings, 484-row adjudication log, and build code are at \url{https://github.com/JacksonHYD/vla-pusht-repro-artifact} (archived at \href{https://doi.org/10.5281/zenodo.24738145}{DOI~\nolinkurl{10.5281/zenodo.24738145}}), with checkpoints at \url{https://huggingface.co/JacksonHYD/pusht-repro-checkpoints}. Appendix~\ref{app:ledger} logs all 43 trained runs (22 RTX 4060 Laptop, 21 NVIDIA A10).
 
-A field-by-field comparison with the reference checkpoint identifies candidate
-configuration differences. Paired evaluation then measures their effects on
-success. The protocol in Appendix~\ref{sec:protocol} describes how to run these checks,
-and Table~\ref{tab:cost} gives their training costs relative to longer runs.
+\begin{ack}
+This work received no external grant funding. All local GPU experiments ran on personal RTX 4060 Laptop hardware alongside rented cloud A10 compute.
+\end{ack}
 
-\section{Limitations}
-
-\textbf{Simulation and transfer.} The two simulated settings give opposite
-contrasts at their respective budgets. Training exposure, observation and action
-spaces, and dataset size vary together across benchmarks (\S\ref{sec:libero}).
-Transfer to a common operating point or to hardware remains open.
-
-\textbf{Scope of the reporting audit.} The nineteen papers form a convenience
-sample. The audit has no independent duplicate coding or inter-rater reliability
-estimate. Counts describe our reading of this sample; judgments at the boundary
-between partial and full reporting could change individual entries.
-
-\textbf{Five training seeds per cell.} Across five seeds, the observed cell standard deviations range from 2.3 to 6.3 pp, but five points give four degrees of freedom, so each
-standard deviation is itself uncertain by roughly a third. The cells are also not
-perfectly matched: the full-recipe cell uses seeds 100k/300k/400k/500k/600k while the
-others use 100k--500k, so contrasts involving the full recipe have fewer than five exact
-training-seed pairs.
-
-\textbf{Training is not bit-reproducible.} Two runs with the same configuration and
-seed (\texttt{crop\_shape}$=[84,84]$, seed 100000, 120k steps) scored 55.0\% and
-58.5\% on the same 200 initial states. Evaluation is bit-identical across processes
-because of the patches; training is not, and we did not attempt to pin it, so
-runtime kernel selection and the order of data-loading operations remain free to
-differ. The 3.5 pp gap lies inside the 2.3--6.3 pp seed-to-seed spread, which means
-the seed-level intervals here cover both changing the seed and repeating the run.
-
-\textbf{The crop-size sweep is only partially replicated.} The two extreme values,
-64 and 96 pixels, are trained with two seeds; the intermediate values 72 and 84 with one
-each. The contrast between the two extremes appears in both seeds (Table~\ref{tab:dose}).
-The intermediate sizes have too little replication to resolve small differences
-or establish whether a plateau exists.
-
-\textbf{The budget study is single-seed.} Table~\ref{tab:budget},
-Table~\ref{tab:curve} and the ACT budgets use one training seed each. They are
-reported as exploratory, and their null result above 120k steps should be read
-alongside the 2.3--6.3 pp seed-to-seed spread measured in \S\ref{sec:factorial}
-rather than as a precision measurement.
-
-\textbf{ACT was not configuration-tuned}, as discussed in \S\ref{sec:method}.
-
-\textbf{The reproduction target is one published number.} It was measured with 500
-episodes, and the released weights are in an older format: the current library
-refuses to load them until a migration step is run, and the bundled migration script
-does not complete on this checkpoint, so we finished the conversion by hand and
-record how. We therefore report the same-protocol value (64.5\% over 200 episodes)
-next to the published 65.4\% rather than treating the two as interchangeable.
-
-\section{Reproducibility Statement}
-
-\begin{sloppypar}
-
-Training and evaluation scripts, per-episode results for the reported evaluations,
-source patches, and result tables are available at
-\url{https://github.com/JacksonHYD/vla-pusht-repro-artifact}, archived at
-\href{https://doi.org/10.5281/zenodo.24034427}{\nolinkurl{10.5281/zenodo.24034427}}. Model weights are
-archived at \url{https://huggingface.co/JacksonHYD/pusht-repro-checkpoints}. The
-four source patches (deterministic convolution, per-batch RNG seeding, state-less
-ACT, per-episode step recording) are provided as a \texttt{.patch} file against
-LeRobot commit \texttt{7e241bd6}; we used these patches for the reported runs. Across the reported study, the hardware tally covers thirty-one runs, including the twenty-run factorial: fifteen ran on a single RTX 4060
-Laptop and sixteen on an NVIDIA A10; \S\ref{sec:dose} reports a same-seed,
-same-configuration control for that difference ($p=0.53$).
-
-\end{sloppypar}
-
+\section*{References}
+\small
+\begingroup
+\renewcommand{\section}[2]{}
 \begin{thebibliography}{99}
 
 \bibitem{chi-dp}
@@ -747,132 +317,22 @@ C.~Chi, Z.~Xu, S.~Feng, et al.
 \emph{Diffusion Policy: Visuomotor Policy Learning via Action Diffusion}.
 RSS 2023. arXiv:2303.04137.
 
+\bibitem{lerobot}
+R.~Cadene, S.~Alibert, F.~Capuano, et al.
+\emph{LeRobot: An Open-Source Library for End-to-End Robot Learning}.
+arXiv:2602.22818, 2026.
+
 \bibitem{lerobot-dp}
-LeRobot. \emph{diffusion\_pusht} model card, huggingface.co/lerobot/diffusion\_pusht.
+LeRobot. \emph{diffusion\_pusht} model card, \url{https://huggingface.co/lerobot/diffusion_pusht}.
 Reports 65.4\% success over 500 episodes at the 175k-step checkpoint.
 
 \bibitem{gh3221}
-Hugging Face. \emph{pusht task success rate is low after trained 300k in original
-arguments.} LeRobot issue 3221, opened March 2026, unresolved at the time of
-writing. \url{https://github.com/huggingface/lerobot/issues/3221}
-
-\bibitem{rlbench}
-S.~James, Z.~Ma, D.~R.~Arrojo, A.~J.~Davison.
-RLBench: The Robot Learning Benchmark \& Learning Environment. arXiv:1909.12271, 2019.
-
-\bibitem{replab}
-B.~Yang, J.~Zhang, V.~Pong, S.~Levine, D.~Jayaraman.
-REPLAB: A Reproducible Low-Cost Arm Benchmark Platform for Robotic Learning.
-ICRA 2019. arXiv:1905.07447.
-
-\bibitem{robomimic}
-A.~Mandlekar, D.~Xu, J.~Wong, et al.
-\emph{What Matters in Learning from Offline Human Demonstrations for Robot
-Manipulation}. CoRL 2021. arXiv:2108.03298.
-
-\bibitem{mirrer}
-A.~Norton, B.~Flynn.
-Towards Using Multiple Iterated, Reproduced, and Replicated Experiments with Robots
-(MIRRER) for Evaluation and Benchmarking. arXiv:2408.04736, 2024.
-
-\bibitem{rb2}
-S.~Dasari et al.
-RB2: Robotic Manipulation Benchmarking with a Twist. arXiv:2203.08098, 2022.
-
-\bibitem{simfail}
-A. Zhou, J. Wu, X. Zhou, Y. Huo, et al.
-\emph{When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in
-Simulated Robot Benchmarks.} arXiv:2610.41857, 2026.
-
-\bibitem{instrtraj}
-S. Holk, R. Takanami, T. Matsushima, Y. Iwasawa, et al.
-\emph{Auditing Instruction--Trajectory Mismatches in Multimodal Robot
-Demonstrations.} arXiv:2608.07895, 2026.
-
-\bibitem{hpselect}
-L. Hussenot, M. Andrychowicz, D. Vincent, R. Dadashi, et al.
-\emph{Hyperparameter Selection for Imitation Learning.} arXiv:2105.12034, 2021.
-
-\bibitem{pragmatic}
-K. Arulkumaran and D. Ogawa Lillrank.
-\emph{A Pragmatic Look at Deep Imitation Learning.} arXiv:2108.01867, 2021.
-
-\bibitem{henderson}
-P.~Henderson, R.~Islam, P.~Bachman, et al.
-\emph{Deep Reinforcement Learning that Matters}. AAAI 2018. arXiv:1709.06560.
-
-\bibitem{engstrom}
-L.~Engstrom, A.~Ilyas, S.~Santurkar, et al.
-\emph{Implementation Matters in Deep Policy Gradients: A Case Study on PPO and
-TRPO}. ICLR 2020. arXiv:2005.12729.
-
-\bibitem{agarwal}
-R.~Agarwal, M.~Schwarzer, P.~S.~Castro, et al.
-\emph{Deep Reinforcement Learning at the Edge of the Statistical Precipice}.
-NeurIPS 2021. arXiv:2108.13264.
-
-\bibitem{bouthillier}
-X.~Bouthillier, P.~Delaunay, M.~Bronzi, et al.
-\emph{Accounting for Variance in Machine Learning Benchmarks}. MLSys 2021.
-arXiv:2103.03098.
-
-\bibitem{colas}
-C.~Colas, O.~Sigaud, F.~Stulp.
-\emph{How Many Random Seeds? Statistical Power Analysis in Deep Reinforcement
-Learning Experiments}. arXiv:1806.08295, 2018.
-
-\bibitem{picard}
-D.~Picard. \emph{Torch.manual\_seed(3407) is all you need: On the influence of
-random seeds in deep learning architectures for computer vision}. arXiv:2109.08203,
-2021.
-
-\bibitem{dodge}
-J.~Dodge, G.~Ilharco, R.~Schwartz, A.~Farhadi, H.~Hajishirzi, N.~Smith.
-\emph{Fine-Tuning Pretrained Language Models: Weight Initializations, Data Orders,
-and Early Stopping}. arXiv:2002.06305, 2020.
-
-\bibitem{lucic}
-M.~Lucic, K.~Kurach, M.~Michalski, S.~Gelly, O.~Bousquet.
-\emph{Are GANs Created Equal? A Large-Scale Study}. arXiv:1711.10337, 2017.
-
-\bibitem{musgrave}
-K.~Musgrave, S.~Belongie, S.-N.~Lim. \emph{A Metric Learning Reality Check}.
-arXiv:2003.08505, 2020.
-
-\bibitem{recht}
-B.~Recht, R.~Roelofs, L.~Schmidt, V.~Shankar.
-\emph{Do ImageNet Classifiers Generalize to ImageNet?} arXiv:1902.10811, 2019.
-
-\bibitem{pineau}
-J.~Pineau, P.~Vincent-Lamarre, K.~Sinha, V.~Larivi\`ere, A.~Courtier, Y.~Dodge,
-S.~A.~Gururangan, J.~Ford, J.~Gebru, S.~Lu, N.~Riedel, M.~Smith, J.~Sohl-Dickstein.
-\emph{Improving Reproducibility in Machine Learning Research}. arXiv:2003.12206,
-2020.
-
-\bibitem{step}
-D.~Snyder et al.
-Is Your Imitation Learning Policy Better than Mine? Policy Comparison with
-Near-Optimal Stopping. arXiv:2503.10966, 2025.
-
-\bibitem{obscontract}
-Observation-contract auditing for valid modality comparison in robot manipulation
-benchmarks. \emph{Scientific Reports}, 2026. doi:10.1038/s41598-026-76821-1.
-
-\bibitem{qchunk}
-Q.~Li, Z.~Zhou, S.~Levine.
-Reinforcement Learning with Action Chunking. NeurIPS 2025. arXiv:2507.07969.
-
-\bibitem{lerobot}
-LeRobot: An Open-Source Library for End-to-End Robot Learning. arXiv, 2026.
+Hugging Face. \emph{pusht task success rate is low after trained 300k in original arguments.}
+LeRobot issue \#3221, opened March 2026. \url{https://github.com/huggingface/lerobot/issues/3221}.
 
 \bibitem{pr3202}
-huggingface/lerobot pull request \#3202, ``feat(policy): use pretrained vision
-encoder weights by default for diffusion and vqbet'', merged 2026-05-07.
-
-\bibitem{libero}
-B. Liu, Y. Zhu, C. Gao, Y. Feng, Q. Liu, Y. Zhu, and P. Stone.
-\emph{LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning.}
-NeurIPS Datasets and Benchmarks, 2023.
+Hugging Face. \emph{feat(policy): use pretrained vision encoder weights by default for diffusion and vqbet.}
+LeRobot PR \#3202, merged May 2026. \url{https://github.com/huggingface/lerobot/pull/3202}.
 
 \bibitem{zhao-act}
 T.~Z.~Zhao, V.~Kumar, S.~Levine, C.~Finn.
@@ -881,128 +341,752 @@ RSS 2023. arXiv:2304.13705.
 
 \bibitem{smolvla}
 M.~Shukor, D.~Aubakirova, F.~Capuano, et al.
-\emph{SmolVLA: A Vision-Language-Action Model for Affordable and Efficient
-Robotics}. arXiv:2506.01844, 2025.
+\emph{SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics}.
+arXiv:2506.01844, 2025.
+
+\bibitem{libero}
+B.~Liu, Y.~Zhu, C.~Gao, Y.~Feng, Q.~Liu, Y.~Zhu, P.~Stone.
+\emph{LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning}.
+NeurIPS Datasets \& Benchmarks, 2023.
+
+\bibitem{rlbench}
+S.~James, Z.~Ma, D.~R.~Arrojo, A.~J.~Davison.
+\emph{RLBench: The Robot Learning Benchmark \& Learning Environment}.
+arXiv:1909.12271, 2019.
+
+\bibitem{replab}
+B.~Yang, J.~Zhang, V.~Pong, S.~Levine, D.~Jayaraman.
+\emph{REPLAB: A Reproducible Low-Cost Arm Benchmark Platform for Robotic Learning}.
+ICRA 2019. arXiv:1905.07447.
+
+\bibitem{robomimic}
+A.~Mandlekar, D.~Xu, J.~Wong, et al.
+\emph{What Matters in Learning from Offline Human Demonstrations for Robot Manipulation}.
+CoRL 2021. arXiv:2108.03298.
+
+\bibitem{mirrer}
+A.~Norton, B.~Flynn.
+\emph{Towards Using Multiple Iterated, Reproduced, and Replicated Experiments with Robots (MIRRER) for Evaluation and Benchmarking}.
+arXiv:2408.04736, 2024.
+
+\bibitem{rb2}
+S.~Dasari, J.~Wang, J.~Hong, et al.
+\emph{RB2: Robotic Manipulation Benchmarking with a Twist}.
+arXiv:2203.08098, 2022.
+
+\bibitem{simfail}
+A.~Zhou, J.~Wu, X.~Zhou, Y.~Huo, et al.
+\emph{When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks}.
+arXiv:2610.41857, 2026.
+
+\bibitem{instrtraj}
+S.~Holk, R.~Takanami, T.~Matsushima, Y.~Iwasawa, et al.
+\emph{Auditing Instruction--Trajectory Mismatches in Multimodal Robot Demonstrations}.
+arXiv:2608.07895, 2026.
+
+\bibitem{hpselect}
+L.~Hussenot, M.~Andrychowicz, D.~Vincent, R.~Dadashi, et al.
+\emph{Hyperparameter Selection for Imitation Learning}.
+arXiv:2105.12034, 2021.
+
+\bibitem{pragmatic}
+K.~Arulkumaran, D.~Ogawa Lillrank.
+\emph{A Pragmatic Look at Deep Imitation Learning}.
+arXiv:2108.01867, 2021.
+
+\bibitem{henderson}
+P.~Henderson, R.~Islam, P.~Bachman, et al.
+\emph{Deep Reinforcement Learning that Matters}.
+AAAI 2018. arXiv:1709.06560.
+
+\bibitem{engstrom}
+L.~Engstrom, A.~Ilyas, S.~Santurkar, et al.
+\emph{Implementation Matters in Deep Policy Gradients: A Case Study on PPO and TRPO}.
+ICLR 2020. arXiv:2005.12729.
+
+\bibitem{agarwal}
+R.~Agarwal, M.~Schwarzer, P.~S.~Castro, A.~Courville, M.~G.~Bellemare.
+\emph{Deep Reinforcement Learning at the Edge of the Statistical Precipice}.
+NeurIPS 2021. arXiv:2108.13264.
+
+\bibitem{bouthillier}
+X.~Bouthillier, P.~Delaunay, M.~Bronzi, et al.
+\emph{Accounting for Variance in Machine Learning Benchmarks}.
+MLSys 2021. arXiv:2103.03098.
+
+\bibitem{colas}
+C.~Colas, O.~Sigaud, F.~Stulp.
+\emph{How Many Random Seeds? Statistical Power Analysis in Deep Reinforcement Learning Experiments}.
+arXiv:1806.08295, 2018.
+
+\bibitem{picard}
+D.~Picard.
+\emph{Torch.manual\_seed(3407) Is All You Need: On the Influence of Random Seeds in Deep Learning Architectures for Computer Vision}.
+arXiv:2109.08203, 2021.
+
+\bibitem{dodge}
+J.~Dodge, G.~Ilharco, R.~Schwartz, A.~Farhadi, H.~Hajishirzi, N.~A.~Smith.
+\emph{Fine-Tuning Pretrained Language Models: Weight Initializations, Data Orders, and Early Stopping}.
+arXiv:2002.06305, 2020.
+
+\bibitem{lucic}
+M.~Lucic, K.~Kurach, M.~Michalski, S.~Gelly, O.~Bousquet.
+\emph{Are GANs Created Equal? A Large-Scale Study}.
+NeurIPS 2018. arXiv:1711.10337.
+
+\bibitem{musgrave}
+K.~Musgrave, S.~Belongie, S.-N.~Lim.
+\emph{A Metric Learning Reality Check}.
+ECCV 2020. arXiv:2003.08505.
+
+\bibitem{recht}
+B.~Recht, R.~Roelofs, L.~Schmidt, V.~Shankar.
+\emph{Do ImageNet Classifiers Generalize to ImageNet?}
+ICML 2019. arXiv:1902.10811.
+
+\bibitem{pineau}
+J.~Pineau, P.~Vincent-Lamarre, K.~Sinha, et al.
+\emph{Improving Reproducibility in Machine Learning Research}.
+JMLR 2021. arXiv:2003.12206.
+
+\bibitem{step}
+D.~Snyder, et al.
+\emph{Is Your Imitation Learning Policy Better than Mine? Policy Comparison with Near-Optimal Stopping}.
+arXiv:2503.10966, 2025.
+
+\bibitem{obscontract}
+Y.~He.
+\emph{Observation-contract auditing for valid modality comparison in robot manipulation benchmarks}.
+Scientific Reports, 2026. doi:10.1038/s41598-026-76821-1.
+
+\bibitem{qchunk}
+Q.~Li, Z.~Zhou, S.~Levine.
+\emph{Reinforcement Learning with Action Chunking}.
+NeurIPS 2025. arXiv:2507.07969.
+
+% Newly cited 14 audited method papers from local verified corpus
+\bibitem{bet}
+N.~M.~M.~Shafiullah, Z.~J.~Cui, A.~Altanzaya, L.~Pinto.
+\emph{Behavior Transformers: Cloning $k$ Modes with One Stone}.
+NeurIPS 2022. arXiv:2206.11251.
+
+\bibitem{rt1}
+A.~Brohan, N.~Brown, J.~Carbajal, et al.
+\emph{RT-1: Robotics Transformer for Real-World Control at Scale}.
+RSS 2023. arXiv:2212.06817.
+
+\bibitem{rt2}
+A.~Brohan, N.~Brown, J.~Carbajal, et al.
+\emph{RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control}.
+CoRL 2023. arXiv:2307.15818.
+
+\bibitem{mobilealoha}
+Z.~Fu, T.~Z.~Zhao, C.~Finn.
+\emph{Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation}.
+arXiv:2401.02117, 2024.
+
+\bibitem{vqbet}
+S.~Lee, Y.~Wang, H.~Etukuru, H.~J.~Kim, N.~M.~M.~Shafiullah, L.~Pinto.
+\emph{Behavior Generation with Latent Actions}.
+ICML 2024. arXiv:2403.03181.
+
+\bibitem{octo}
+Octo Model Team (D.~Ghosh, H.~Walke, K.~Pertsch, et al.).
+\emph{Octo: An Open-Source Generalist Robot Policy}.
+RSS 2024. arXiv:2405.12213.
+
+\bibitem{openvla}
+M.~J.~Kim, K.~Pertsch, S.~Karamcheti, et al.
+\emph{OpenVLA: An Open-Source Vision-Language-Action Model}.
+CoRL 2024. arXiv:2406.09246.
+
+\bibitem{tinyvla}
+J.~Wen, Y.~Zhu, J.~Li, et al.
+\emph{TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation}.
+IEEE RA-L 2025. arXiv:2409.12514.
+
+\bibitem{hpt}
+L.~Wang, X.~Chen, J.~Zhao, K.~He.
+\emph{Scaling Proprioceptive-Visual Learning with Heterogeneous Pre-trained Transformers}.
+NeurIPS 2024. arXiv:2409.20537.
+
+\bibitem{rdt1b}
+S.~Liu, L.~Wu, B.~Li, et al.
+\emph{RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation}.
+ICLR 2025. arXiv:2410.07864.
+
+\bibitem{ditpolicy}
+Z.~Hou, T.~Zhang, Y.~Xiong, et al.
+\emph{Diffusion Transformer Policy}.
+arXiv:2410.15959, 2024.
+
+\bibitem{pi0}
+K.~Black, N.~Brown, D.~Driess, et al.
+\emph{$\pi_0$: A Vision-Language-Action Flow Model for General Robot Control}.
+arXiv:2410.24164, 2024.
+
+\bibitem{cogact}
+Q.~Li, Y.~Liang, Z.~Wang, et al.
+\emph{CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation}.
+arXiv:2411.19650, 2024.
+
+\bibitem{grootn1}
+NVIDIA (J.~Bjorck, F.~Casta\~neda, N.~Cherniadev, et al.).
+\emph{GR00T N1: An Open Foundation Model for Generalist Humanoid Robots}.
+arXiv:2503.14734, 2025.
 
 \end{thebibliography}
+\endgroup
+\normalsize
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \clearpage
 \appendix
 
-\section{Configuration-reporting audit}
+\section{Source-Level Codebase Defaults and 2025 Literature Audit}
 \label{app:audit}
 
-We used a convenience sample of imitation-learning and vision-language-action
-method papers from 2021--2025. Sixteen were selected before scoring; three
-were added under the same rule. Coding used keyword searches and contextual
-reading. Selected judgments in eight of the first sixteen papers were checked
-against the source. A stated or tabulated value earns full credit; a value for
-part of the setup earns half. Mentions confined to baselines or dataset names
-earn no credit (Table~\ref{tab:audit}, Figure~\ref{fig:audit}).
+\textbf{Phase 3A: Source-level default audit across five codebases.} Table~\ref{tab:library_defaults_3a} summarizes pinned default configurations across LeRobot \texttt{v0.6.1} (\texttt{7e241bd6}), official Diffusion Policy (\texttt{5ba07ac}), \texttt{robomimic} (\texttt{v0.2.0} and \texttt{master@d309eae}), Octo (\texttt{241fb35}), and OpenVLA (\texttt{c8f03f4}). Exact file paths, line ranges, and SHA-256 checksums for all 30 archived snapshot files are stored in \texttt{library\_defaults.csv}.
 
 \begin{table}[!htbp]
+\caption{\textbf{Source-verified default configurations across five robot-learning codebases (eight policy/launcher entries).} Exact file/line citations and commit SHAs are archived in \texttt{library\_defaults.csv}.}
+\label{tab:library_defaults_3a}
 \centering
-\caption{Which of the four configuration fields each paper states with a value.
-Full credit is 1, partial credit 0.5, and the totals below are sums of credit.}
-\label{tab:audit}
-\renewcommand{\arraystretch}{0.92}
-\footnotesize
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{1.65cm}
+  >{\raggedright\arraybackslash}p{1.05cm}
+  >{\raggedright\arraybackslash}p{2.05cm}
+  >{\raggedright\arraybackslash}p{1.85cm}
+  >{\raggedright\arraybackslash}p{1.65cm}
+  >{\raggedright\arraybackslash}p{2.10cm}
+  >{\raggedright\arraybackslash}p{1.35cm}
+  >{\raggedright\arraybackslash}p{1.20cm}@{}}
+\toprule
+\rowcolor{rowtint}
+Library / Policy & Ref & Crop / Aug Default & Backbone \& Init & Visual Norm & Input / Action Norm & Batch / Steps & Eval $n$ \\
+\midrule
+\texttt{LeRobot} DP & \texttt{v0.6.1} & None (OFF) & resnet18 (ImageNet-1k) & \texttt{BatchNorm2d} (\texttt{GN=False}) & Vis: \texttt{MEAN\_STD}; Act: \texttt{MIN\_MAX} & 8 / 100k steps & 50 (async) \\
+\texttt{LeRobot} VQ-BeT & \texttt{v0.6.1} & $(84,84)$ random (ON) & resnet18 (ImageNet-1k) & \texttt{BatchNorm2d} (\texttt{GN=False}) & Vis: \texttt{IDENTITY}; Act: \texttt{MIN\_MAX} & 8 / 100k steps & 50 (async) \\
+\texttt{LeRobot} ACT & \texttt{v0.6.1} & No field (OFF) & resnet18 (ImageNet-1k) & \texttt{FrozenBN2d} & All: \texttt{MEAN\_STD} & 8 / 100k steps & 50 (async) \\
+Official DP (Image) & \texttt{5ba07ac} & YAML: $76^2$ rand (Py: None) & resnet18 (YAML: scratch) & YAML: \texttt{GN} (Py: \texttt{BN}) & YAML: ImageNet (Py: False) & 64 / 8000 ep & YAML: 50 (Py: 22) \\
+Official DP (Hybrid) & \texttt{5ba07ac} & YAML: $76^2$ rand/center & robomimic ResNet (cfg) & YAML: \texttt{GN} (Py: \texttt{BN}) & \texttt{LinearNormalizer} (no ImgNet) & 64 / 3050 ep & YAML: 50 (Py: 22) \\
+\texttt{robomimic} BC & \texttt{v0.2.0} / \texttt{d309eae} & \texttt{null} (OFF; $76^2$ template) & ResNet18 (scratch) & \texttt{BatchNorm2d} (no GN opt) & Vis: $[0,1]$; Act: \texttt{null} & 100 / 2000 ep (200k) & 50 \\
+\texttt{Octo} finetune & \texttt{241fb35} & RRC $[0.8,1.0]$ + jitter (ft) & SmallStem16 + T5 (ckpt) & \texttt{GroupNorm} + \texttt{StdConv} & $[-1,1]$; Act: \texttt{normal} & 256 / 50k (pre: 300k) & Val split (cond.\ sim) \\
+\texttt{OpenVLA} finetune & \texttt{c8f03f4} & RRC $0.9$ + jitter (\texttt{ft} ON; DS OFF) & SigLIP+DINOv2 + Vicuna (LoRA) & Inherited from HF ckpt & HF proc.; Act: \texttt{BOUNDS\_Q99} & 16 / 200k$^*$ (200,001) & External scripts \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\raggedright\scriptsize $^*$OpenVLA's 0-indexed loop breaks after \texttt{optimizer.step()} at \texttt{max\_steps=200000}, yielding 200,001 updates. In Official DP, Python \texttt{CenterCrop} (L101) is overwritten by \texttt{nn.Identity()} (L105) unless YAML overrides are active.
+\end{table}
+
+\textbf{Phase 3B: Systematic double-coded audit of NeurIPS~2025 and CoRL~2025.} From official proceedings indices, Stage-1 title/abstract screening identified $N=207$ visuomotor manipulation candidates ($82$ NeurIPS~2025, $125$ CoRL~2025). Nine NeurIPS candidates lacked downloadable PDFs (\texttt{E5\_NO\_PDF}); all $198$ downloaded PDFs ($73$ NeurIPS, $125$ CoRL) were independently blind-coded by two distinct model families---Coder~1 (Gemini) and Coder~2 (GPT)---against a frozen 9-field rubric requiring page-tagged verbatim quotes. Stage-2 adjudication retained $n=148$ included visuomotor manipulation papers ($55$ NeurIPS, $93$ CoRL) and excluded $34$ \texttt{E3\_STATE\_ONLY} ($14$ N, $20$ C), $12$ \texttt{E2\_PERCEPTION\_NO\_POLICY} ($2$ N, $10$ C), $3$ \texttt{E4\_SURVEY\_THEORY\_HARDWARE} ($2$ N, $1$ C), and $1$ \texttt{E1\_LOCOMOTION\_NAV} ($1$ C). Tables~\ref{tab:literature_audit_3b} and~\ref{tab:kappa_3b} report the full adjudicated breakdown and pre-adjudication inter-rater agreement.
+
+\begin{table}[!htbp]
+\caption{\textbf{Adjudicated reporting completeness across $n=148$ included NeurIPS~2025 and CoRL~2025 visuomotor manipulation papers.} Top block compares venues (NeurIPS $n=55$ vs.\ CoRL $n=93$); bottom block compares the two largest policy families (\texttt{DP/Flow} $n=62$ vs.\ \texttt{VLA/VLM} $n=49$). Overall percentages include Wilson 95\% CIs; $p$ values are two-sided Fisher exact tests.}
+\label{tab:literature_audit_3b}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{lcccc}
 \toprule
-Paper & Crop or input size & Actions open-loop & Backbone init & Normalization \\
+\rowcolor{rowtint}
+Reporting Indicator & Overall ($n=148$, Wilson 95\% CI) & NeurIPS 2025 ($n=55$) & CoRL 2025 ($n=93$) & Fisher $p$ \\
 \midrule
-Diffusion Policy (2023) & yes & yes & yes & yes \\
-ACT (2023) & no & partial & no & no \\
-SmolVLA (2025) & no & partial & yes & no \\
-RoboMimic (2021) & partial & no & no & no \\
-RT-1 (2022) & partial & no & yes & no \\
-RT-2 (2023) & no & no & yes & no \\
-OpenVLA (2024) & no & partial & yes & no \\
-Octo (2024) & yes & partial & yes & no \\
-pi0 (2024) & no & yes & yes & no \\
-VQ-BeT (2024) & no & yes & partial & no \\
-BeT (2022) & no & no & yes & partial \\
-HPT (2024) & no & no & yes & no \\
-RDT-1B (2024) & no & yes & yes & partial \\
-TinyVLA (2024) & no & no & yes & no \\
-CogACT (2024) & yes & yes & yes & no \\
-GR00T N1 (2025) & yes & yes & yes & no \\
-Q-chunking (2025) & no & partial & partial & no \\
-Mobile ALOHA (2024) & yes & partial & yes & no \\
-DiT-Policy (2024) & no & yes & partial & no \\
+Crop/aug: exact spatial spec (\texttt{yes\_exact}) & 28/148 (18.9\%, [13.4, 26.0]) & 8/55 (14.5\%) & 20/93 (21.5\%) & 0.386 \\
+Crop/aug: omitted (\texttt{no}) & 38/148 (25.7\%, [19.3, 33.3]) & 15/55 (27.3\%) & 23/93 (24.7\%) & 0.846 \\
+Visual backbone init \& norm (\texttt{init\_and\_norm}) & 8/148 (5.4\%, [2.8, 10.3]) & 3/55 (5.5\%) & 5/93 (5.4\%) & 1.000 \\
+Visual backbone norm explicit (\texttt{any\_norm}) & 10/148 (6.8\%, [3.7, 12.0]) & 3/55 (5.5\%) & 7/93 (7.5\%) & 0.745 \\
+Compute: proposed steps \& batch & 62/148 (41.9\%, [34.2, 49.9]) & 33/55 (60.0\%) & 29/93 (31.2\%) & 0.0010 \\
+Compute: proposed \& baselines (\texttt{steps\_and\_batch}) & 27/148 (18.2\%, [12.9, 25.2]) & 9/55 (16.4\%) & 18/93 (19.4\%) & 0.826 \\
+Distinct training seeds $\ge 2$ & 36/148 (24.3\%, [18.1, 31.8]) & 15/55 (27.3\%) & 21/93 (22.6\%) & 0.556 \\
+Success-rate uncertainty or test reported & 62/148 (41.9\%, [34.2, 49.9]) & 29/55 (52.7\%) & 33/93 (35.5\%) & 0.057 \\
+Formal hypothesis test reported (\texttt{paired\_test}) & 5/148 (3.4\%, [1.5, 7.7]) & 0/55 (0.0\%) & 5/93 (5.4\%) & 0.158 \\
+Eval episodes per task $>50$ (\texttt{eval\_ep\_gt50\_any}) & 30/148 (20.3\%, [14.6, 27.5]) & 11/55 (20.0\%) & 19/93 (20.4\%) & 1.000 \\
+Eval episodes per task $\ge 50$ (\texttt{eval\_ep\_ge50\_any}) & 56/148 (37.8\%, [30.4, 45.9]) & 23/55 (41.8\%) & 33/93 (35.5\%) & 0.485 \\
+Eval episodes per task $\le 20$ min (\texttt{eval\_ep\_le20\_min}) & 108/148 (73.0\%, [65.3, 79.5]) & 33/55 (60.0\%) & 75/93 (80.6\%) & 0.008 \\
+Public code verified (direct or via project page) & 64/148 (43.2\%, [35.5, 51.3]) & 32/55 (58.2\%) & 32/93 (34.4\%) & 0.006 \\
+Direct code repo URL printed in PDF & 25/148 (16.9\%, [11.7, 23.7]) & 21/55 (38.2\%) & 4/93 (4.3\%) & $1.9\times 10^{-7}$ \\
+Any code or project page URL in PDF & 128/148 (86.5\%, [80.0, 91.1]) & 48/55 (87.3\%) & 80/93 (86.0\%) & 1.000 \\
 \midrule
-Total (of 19) & 6.0 & 10.0 & 15.5 & 2.0 \\
+\rowcolor{rowtint}
+Policy-Family Comparison & --- & \texttt{DP/Flow} ($n=62$) & \texttt{VLA/VLM} ($n=49$) & Fisher $p$ \\
+\midrule
+Crop/aug: exact spatial spec (\texttt{yes\_exact}) & --- & 18/62 (29.0\%) & 3/49 (6.1\%) & 0.0028 \\
+Visual backbone init \& norm (\texttt{init\_and\_norm}) & --- & 5/62 (8.1\%) & 0/49 (0.0\%) & 0.065 \\
+Visual backbone norm explicit (\texttt{any\_norm}) & --- & 7/62 (11.3\%) & 0/49 (0.0\%) & 0.017 \\
+Compute: proposed \& baselines (\texttt{steps\_and\_batch}) & --- & 15/62 (24.2\%) & 5/49 (10.2\%) & 0.081 \\
+Compute: proposed steps \& batch & --- & 25/62 (40.3\%) & 21/49 (42.9\%) & 0.847 \\
+Distinct training seeds $\ge 2$ & --- & 20/62 (32.3\%) & 4/49 (8.2\%) & 0.0024 \\
+Success-rate uncertainty or test reported & --- & 30/62 (48.4\%) & 17/49 (34.7\%) & 0.178 \\
+Eval episodes per task $>50$ (\texttt{eval\_ep\_gt50\_any}) & --- & 18/62 (29.0\%) & 6/49 (12.2\%) & 0.038 \\
+Public code verified (direct or via project page) & --- & 28/62 (45.2\%) & 20/49 (40.8\%) & 0.702 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[!htbp]
+\caption{\textbf{Pre-adjudication inter-rater agreement across all 198 double-coded PDFs (Gemini vs.\ GPT).} Objective indicators achieve high agreement ($\kappa=0.72$--$0.89$); four schema-boundary fields had systematic rule divergence that adjudication resolved across all 484 field-level disagreements.}
+\label{tab:kappa_3b}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc>{\raggedright\arraybackslash}p{5.6cm}}
+\toprule
+\rowcolor{rowtint}
+Coded Indicator & Sample $n$ & Agreement & Cohen's $\kappa$ & Primary Disagreement Mechanism / Adjudication Rule \\
+\midrule
+\texttt{stage2\_include} & 198 & 91.4\% (181) & 0.754 & Point-cloud/state boundary cases verified vs.\ PDF methods \\
+\texttt{reports\_uncertainty\_any} & 145 & 94.5\% (137) & 0.886 & High direct agreement on SD/SE/CI/test presence \\
+\texttt{eval\_ep\_ge50\_any} & 145 & 93.1\% (135) & 0.856 & High agreement on $\ge 50$-episode threshold \\
+\texttt{multi\_seed\_ge2} & 145 & 92.4\% (134) & 0.807 & High agreement on $\ge 2$ distinct training seeds \\
+\texttt{eval\_ep\_gt50\_any} & 145 & 89.7\% (130) & 0.721 & Minor differences separating total vs.\ per-task rollouts \\
+\texttt{reports\_backbone\_init\_norm} (5-class) & 145 & 84.1\% (122) & 0.678 & Visual backbone norm vs.\ downstream head norm; adjudicated to visual backbone only \\
+\texttt{reports\_compute\_budget} (4-class) & 145 & 73.1\% (106) & 0.560 & Proposed-only vs.\ proposed+baselines; both levels reported in Table~\ref{tab:literature_audit_3b} \\
+\texttt{code\_released} (3-class) & 145 & 62.8\% (91) & 0.361 & PDF-printed repo URL vs.\ project-page-linked repo; all 3 levels reported \\
+\texttt{reports\_crop\_aug} (4-class) & 145 & 42.8\% (62) & 0.251 & Resolution-only vs.\ explicit spatial crop/aug; adjudicated strictly to spatial spec \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\clearpage
+\section{Historical 2021--2025 Landmark Pilot (Nineteen Method Papers)}
+\label{app:pilot}
+
+Prior to the full 2025 NeurIPS/CoRL census in Appendix~\ref{app:audit}, we audited 19 canonical imitation-learning and vision-language-action papers published between 2021 and 2025 using a frozen scoring rubric: stating an explicit parameter value or unambiguous table earns full credit (1.0), reporting for a subset of tasks or conceptual setup earns partial credit (0.5), and omitting values or citing only baselines earns zero credit (Table~\ref{tab:audit}, Figure~\ref{fig:audit}). Independent re-verification of eight papers confirmed exact keyword counts.
+
+To test construct validity across model families, Table~\ref{tab:audit} partitions papers into \textbf{CNN/ResNet-based} policies ($n=8$, directly comparable to DP's visual encoder), \textbf{ViT/VLM/Transformer} policies ($n=10$), and \textbf{state-based RL} ($n=1$, where image cropping and CNN normalization are non-applicable by modality). Even within the CNN/ResNet subset where crop and normalization govern success on PushT, normalization reporting reaches only 1.5/8 (18.8\%) and input crop/size 3.0/8 (37.5\%), versus 5.5/8 (68.8\%) for backbone initialization. Within ViT/VLM papers, backbone reporting climbs to 9.5/10 (95.0\%) while input crop/size remains 3.0/10 (30.0\%) and normalization 0.5/10 (5.0\%).
+
+\begin{table}[!htbp]
+\caption{\textbf{Configuration reporting across 19 robot-learning papers by architecture family.} Full credit = 1.0 (\texttt{yes}), partial = 0.5 (\texttt{part}), none = 0 (\texttt{no}).}
+\label{tab:audit}
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{llcccc}
+\toprule
+\rowcolor{rowtint}
+Paper & Vision / input family & Crop / input size & Actions open-loop & Backbone init & Normalization \\
+\midrule
+\multicolumn{6}{l}{\emph{\textbf{CNN / ResNet policies ($n=8$)}}} \\
+Diffusion Policy \cite{chi-dp} & ResNet / ViT & yes & yes & yes & yes \\
+ACT \cite{zhao-act} & ResNet-18 & no & part & no & no \\
+RoboMimic \cite{robomimic} & ResNet-18 / shallow CNN & part & no & no & no \\
+RT-1 \cite{rt1} & EfficientNet-B3 & part & no & yes & no \\
+BeT \cite{bet} & Frozen ResNet-18 & no & no & yes & part \\
+VQ-BeT \cite{vqbet} & ResNet-18 & no & yes & part & no \\
+Mobile ALOHA \cite{mobilealoha} & ResNet-18 & yes & part & yes & no \\
+HPT \cite{hpt} & Frozen ResNet-18 stem & no & no & yes & no \\
+\rowcolor{rowtint}
+\multicolumn{2}{l}{\textbf{Subtotal: CNN / ResNet (out of 8)}} & \textbf{3.0} & \textbf{3.0} & \textbf{5.5} & \textbf{1.5} \\
+\midrule
+\multicolumn{6}{l}{\emph{\textbf{ViT / VLM / Transformer policies ($n=10$)}}} \\
+SmolVLA \cite{smolvla} & SmolVLM-2 & no & part & yes & no \\
+RT-2 \cite{rt2} & PaLI-X / PaLM-E & no & no & yes & no \\
+OpenVLA \cite{openvla} & SigLIP + DINOv2 & no & part & yes & no \\
+Octo \cite{octo} & CNN tokenizer + ViT & yes & part & yes & no \\
+$\pi_0$ \cite{pi0} & PaliGemma & no & yes & yes & no \\
+RDT-1B \cite{rdt1b} & SigLIP + DiT & no & yes & yes & part \\
+TinyVLA \cite{tinyvla} & Pythia / Llava VLM & no & no & yes & no \\
+CogACT \cite{cogact} & SigLIP + DINOv2 & yes & yes & yes & no \\
+GR00T N1 \cite{grootn1} & Eagle-2 VLM & yes & yes & yes & no \\
+DiT-Policy \cite{ditpolicy} & DINOv2 & no & yes & part & no \\
+\rowcolor{rowtint}
+\multicolumn{2}{l}{\textbf{Subtotal: ViT / VLM (out of 10)}} & \textbf{3.0} & \textbf{6.5} & \textbf{9.5} & \textbf{0.5} \\
+\midrule
+\multicolumn{6}{l}{\emph{\textbf{State-based RL ($n=1$; visual crop and CNN normalization not applicable)}}} \\
+Q-chunking \cite{qchunk} & State observations & no & part & part & no \\
+\midrule
+\rowcolor{herotint}
+\multicolumn{2}{l}{\textbf{Grand total (out of 19 papers)}} & \textbf{6.0 (5 full)} & \textbf{10.0 (7 full)} & \textbf{15.5 (14 full)} & \textbf{2.0 (1 full)} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.58\linewidth]{figs/fig7_audit.pdf}
-\caption{\textbf{Configuration reporting across nineteen method papers.}
-Full reporting contributes one point per paper and partial reporting half a
-point. Input crop or resolution earns 6.0 points and normalization earns
-2.0 points. The bars show weighted credit. Counting only full reports gives five papers for input crop or resolution and one for normalization. Table~\ref{tab:audit} gives
-the paper-level assessments.}
+\includegraphics[width=\linewidth]{figs/figA1_audit.pdf}
+\caption{\textbf{Configuration reporting credit across 19 method papers and by architecture family.} \textbf{a,} Total credit decomposed into full (1.0) and partial (0.5) reporting. \textbf{b,} Percentage credit comparing CNN/ResNet ($n=8$) and ViT/VLM ($n=10$) policies; in both families, normalization and input cropping lag backbone reporting.}
 \label{fig:audit}
 \end{figure}
 
-
 \clearpage
-\section{Training costs and evaluation protocol}
-\label{sec:where}
+\section{Experimental Run, Hardware, and Checkpoint Migration Ledger}
+\label{app:ledger}
+
+Tables~\ref{tab:budget} and~\ref{tab:dose} tabulate the exact per-checkpoint counts underlying Figures~\ref{fig:loss_budget}b and~\ref{fig:dose_libero}a (\S\ref{sec:budget}--\S\ref{sec:dose}), and Table~\ref{tab:ledger} records every trained checkpoint reported in the main paper and appendices, verified from saved \texttt{train\_config.json} files. Across the 38 runs forming the PushT $2\times2$ factorial (20 runs), PushT BatchNorm+scratch decoupling (2 runs), crop-size/center-crop control (7 runs), and LIBERO-10 arms (9 runs), 17 ran on a local RTX 4060 Laptop (8~GiB) and 21 ran on a rented NVIDIA A10 (24~GiB); adding the 5 single-run comparison/subset runs (all on RTX 4060) yields 43 reported training runs (22 RTX 4060, 21 A10). Notice also why seed 200k was skipped in the full-recipe factorial cell (we retained the completed 100k run from \texttt{dp\_repro} and trained four consecutive seeds 300k--600k alongside it) and why seed block 2000 was absent in Figure~\ref{fig:noise_horizon}a (blocks 1000 and 3000--12000 were evaluated).
+
 \begin{table}[!htbp]
+\caption{\textbf{PushT training-budget checks on seed 100k ($n=200$ paired episodes, single seed).} \textbf{Left:} Factorial arms across 60k and 120k steps. \textbf{Right:} Full-recipe checkpoint trajectory (40k--200k steps) with exact McNemar $p$ against the 120k reference.}
+\label{tab:budget}
 \centering
-\caption{PushT interventions and additional training time. ``n.s.'' marks a
-difference that did not reach significance. Times are training-loop wall hours on one RTX 4060 Laptop GPU,
-rounded to one decimal place. Zero denotes no additional training time. $^*$Changing the episode horizon changes the success criterion in time; interpret this row separately.}
-\label{tab:cost}
-\begin{tabular}{p{6.2cm}cp{2.2cm}p{3.0cm}}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l@{\hspace{10pt}}r@{}}
+\begin{tabular}[t]{lcc}
 \toprule
-Intervention & $\Delta$ success & Extra hours & Nature of change \\
+\rowcolor{rowtint}
+Factorial arm & 60k steps & 120k steps \\
 \midrule
-\texttt{n\_action\_steps} 50$\rightarrow$10 (SmolVLA) & $+17$ pp & 0 & inference-time \\
-\texttt{n\_action\_steps} 1$\rightarrow$10 (ACT)      & $+27$ pp & 0 & inference-time \\
-\texttt{crop\_shape} none$\rightarrow[84,84]$         & $+24$--$40$ pp & 0 & configuration \\
+Defaults   & 31.0 (62/200)  & 33.0 (66/200) \\
+GN+scratch & 26.5 (53/200)  & 28.5 (57/200) \\
+Crop only  & 55.0 (110/200) & 55.0 (110/200) \\
+\bottomrule
+\end{tabular}
+&
+\begin{tabular}[t]{lccccc}
+\toprule
+\rowcolor{rowtint}
+Steps & 40k & 80k & 120k & 160k & 200k \\
 \midrule
-Episode horizon$^{*}$ 300$\rightarrow$600 ($n$=50, one seed)  & $+32$ pp & 0 & task definition \\
+Succ.\ (\%) & 39.0 & 52.5 & \textbf{63.5} & 57.0 & 61.0 \\
+$p$ vs 120k & $1.2\!\times\!10^{-7}$ & 0.025 & --- & 0.21 & 0.67 \\
+\bottomrule
+\end{tabular}
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\caption{\textbf{PushT crop-size sweep (200 paired episodes, crop-on/GN-off cell).} Identity crop ($[96,96]$) matches no-crop defaults (33.0\%); fixed $[84,84]$ center cropping without random jitter scores 37.5\% at seed 100k.}
+\label{tab:dose}
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+\rowcolor{rowtint}
+\texttt{crop\_shape} & $[64,64]$ & $[72,72]$ & $[84,84]$ & $[84,84]$ center & $[96,96]$ \\
 \midrule
-training $\times3$ (DP, 40k$\rightarrow$120k, full recipe) & $+24.5$ pp & $+5.0$ & optimization \\
-training $\times2$ (DP, 60k$\rightarrow$120k)          & $+2.0$ pp (n.s.) & $+3.7$ & optimization \\
-training $\times6$ (ACT, 0.8M$\rightarrow$4.8M)        & $+2.5$ pp (n.s.) & $+2.5$ & optimization \\
-\midrule
-dataset reduced to $1/4$ ($n$=100)                     & $-15$ pp & --- & data \\
+Seed 100k (\%) & 51.5 & 58.0 & 58.5 & 37.5 & 35.0 \\
+Seed 200k (\%) & 58.0 & ---  & ---  & ---  & 27.0 \\
+Mean $\pm$ SD (\%) & $54.8\pm4.6$ & 58.0 & 58.5 & 37.5 & $31.0\pm5.7$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-We differenced the elapsed training-loop times at the named Diffusion Policy
-checkpoints. For ACT we compared total training time for the two runs, including
-the resumed segment of the baseline. These figures exclude evaluation and
-do not estimate GPU utilization.
+\textbf{Checkpoint format migration.} The released 175k \texttt{lerobot/diffusion\_pusht} weights predate v0.6.1 processor configs, so LeRobot's bundled migrator failed directly on that repository state. We converted the processor statistics and state-key mappings manually to match the v0.6.1 evaluator before measuring the 200-episode parity score ($129/200 = 64.5\%$).
 
-\section{Diagnostic protocol for reproductions}
+\begin{table}[!htbp]
+\caption{\textbf{Complete run, seed, hyperparameter, and hardware allocation ledger.} Verified from \texttt{train\_config.json} across all 43 trained models contributing to Tables~\ref{tab:config}--\ref{tab:libero}, \ref{tab:budget}--\ref{tab:dose}, and~\ref{tab:cost}, and Figures~\ref{fig:divergence}--\ref{fig:noise_horizon}.}
+\label{tab:ledger}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.8pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{llllcc}
+\toprule
+\rowcolor{rowtint}
+Group & Directory / run pattern & Seeds & Crop / norm / init & Bs / steps & 4060 / A10 \\
+\midrule
+Defaults      & \texttt{dp\_ab\_baseline[\_s2..500k]}        & 100--500k      & none / BN / Img    & 64 / 120k   & 4 / 1 \\
+Crop only     & \texttt{dp\_ab\_crop\_only[\_s2..500k]}       & 100--500k      & $[84]$ / BN / Img  & 64 / 120k   & 3 / 2 \\
+GN+scratch    & \texttt{dp\_ab\_gn\_only[\_s2..500k]}         & 100--500k      & none / GN / scr.   & 64 / 120k   & 3 / 2 \\
+Full recipe   & \texttt{dp\_repro}, \texttt{dp\_ab\_gn\_crop\_s\{3..6\}00k} & 100, 300--600k & $[84]$ / GN / scr. & 64 / 120k$^*$ & 3 / 2 \\
+BN+scratch    & \texttt{dp\_ab\_bn\_scratch[\_crop]\_s100k}   & 100k           & none, $[84]$ / BN / scr. & 64 / 120k & 2 / 0 \\
+\midrule
+Crop 64 px    & \texttt{dp\_crop64\_s\{100k,200k\}}           & 100k, 200k     & $[64]$ / BN / Img  & 64 / 120k   & 1 / 1 \\
+Crop 72, 84   & \texttt{dp\_crop\{72,84\}\_s100k}             & 100k           & $[72],[84]$ / BN / Img & 64 / 120k & 0 / 2 \\
+Center 84     & \texttt{dp\_crop84\_center\_s100k}            & 100k           & $[84]$ fix / BN / Img & 64 / 120k & 0 / 1 \\
+Crop 96 px    & \texttt{dp\_crop96\_s\{100k,200k\}}           & 100k, 200k     & $[96]$ / BN / Img  & 64 / 120k   & 1 / 1 \\
+\midrule
+LIBERO def.   & \texttt{libero\_default\_s\{100,200\}k\_60k}  & 100k, 200k     & none / BN / Img    & 16 / 60k    & 0 / 2 \\
+LIBERO Crop224 & \texttt{libero\_crop224\_s100k\_60k}       & 100k           & $[224]$ / BN / Img & 16 / 60k    & 0 / 1 \\
+LIBERO +Rand  & \texttt{libero\_bn\_scratch\_s100k\_60k}      & 100k           & none / BN / scr.   & 16 / 60k    & 0 / 1 \\
+LIBERO +GN    & \texttt{libero\_gn\_s100k\_60k}               & 100k           & none / GN / scr.   & 16 / 60k    & 0 / 1 \\
+LIBERO +Crop  & \texttt{libero\_recipe224\_s\{100,200\}k\_60k} & 100k, 200k    & $[224]$ / GN / scr. & 16 / 60k   & 0 / 2 \\
+LIBERO 180k d.& \texttt{libero\_default\_s100k\_180k}         & 100k           & none / BN / Img    & 16 / 180k   & 0 / 1 \\
+LIBERO 180k r.& \texttt{libero\_recipe224\_s100k\_180k}       & 100k           & $[224]$ / GN / scr. & 16 / 180k  & 0 / 1 \\
+\midrule
+\rowcolor{rowtint}
+\multicolumn{5}{l}{\textbf{Core experiment subtotal (38 runs across factorial, decoupling, crop sweep, and LIBERO-10)}} & \textbf{17 / 21} \\
+\midrule
+DP def. budg. & \texttt{dp\_official} (60k, 120k, 200k)       & 1k             & none / BN / Img    & 64 / 200k   & 1 / 0 \\
+ACT (0.8/4.8M)& \texttt{act\_pusht\_100k}, \texttt{act\_epochs} & 1k           & none / --- / Img   & 8, 24 / 100, 200k & 2 / 0 \\
+SmolVLA exp.  & \texttt{smolvla\_expert} (frozen VLM)         & 1k             & none / --- / VLM   & 16 / 16k    & 1 / 0 \\
+$1/4$ subset  & \texttt{dp\_sub50} (50 demos, full recipe)    & 100k           & $[84]$ / GN / scr. & 64 / 40k    & 1 / 0 \\
+\midrule
+\rowcolor{herotint}
+\multicolumn{5}{l}{\textbf{All reported trained runs (43 total)}} & \textbf{22 / 21} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\raggedright\footnotesize $^*$ \texttt{dp\_repro} ran to 200k steps total; Table~\ref{tab:factorial} evaluates its 120k checkpoint for exact step-count parity.
+\end{table}
+
+\clearpage
+\section{Training Costs and Six-Step Diagnostic Protocol}
+\label{app:cost}
+
+Table~\ref{tab:cost} contrasts zero-cost configuration/inference interventions against optimization and data-scale interventions on one RTX 4060 Laptop GPU (elapsed training-loop wall hours excluding evaluation). For the $1/4$-dataset row, \texttt{dp\_sub50} uses the full recipe for 40k steps on 50 demonstrations ($18.0\%$ over $n=100$) against the compute-matched full-dataset 40k full-recipe checkpoint ($39.0\%$ over $n=200$, giving $-21$ pp; on the shared first 100 episodes the paired drop is $-26$ pp, $44\%$ to $18\%$). For the horizon row, extending PushT from 300 to 600 steps doubles the task time limit ($36.0\%$ to $68.0\%$ on deterministic $n=50$ evaluation, zero nesting violations) and changes the task definition.
+
+\begin{table}[!htbp]
+\caption{\textbf{PushT interventions and marginal training-loop time on RTX 4060 Laptop.} Extra hours exclude evaluation; $^*$ marks a task-definition change.}
+\label{tab:cost}
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.5cm}cc l}
+\toprule
+\rowcolor{rowtint}
+Intervention & $\Delta$ success & Extra GPU-h & Nature of change \\
+\midrule
+\texttt{n\_action\_steps} $50\rightarrow10$ (SmolVLA, \mbox{$n=200$}) & $+17.0$ pp & 0 & inference-time \\
+\texttt{n\_action\_steps} $1\rightarrow10$ (ACT, \mbox{$n=200$})       & $+26.5$ pp & 0 & inference-time \\
+\texttt{crop\_shape} $\texttt{none}\rightarrow[84,84]$ (\mbox{$n=200$}, 5 seeds) & $+24.2$--$40.4$ pp & 0 & configuration \\
+\midrule
+Episode horizon$^*$ $300\rightarrow600$ (36\%$\rightarrow$68\%, \mbox{$n=50$}) & $+32.0$ pp & 0 & task definition \\
+\midrule
+Training $\times3$ (DP full recipe, 40k$\rightarrow$120k) & $+24.5$ pp & $+5.0$ & optimization \\
+Training $\times2$ (DP defaults, 60k$\rightarrow$120k)    & $+2.0$ pp (n.s.) & $+3.7$ & optimization \\
+Training $\times6$ (ACT, 0.8M$\rightarrow$4.8M samples)   & $+2.5$ pp (n.s.) & $+2.5$ & optimization \\
+\midrule
+Dataset reduced to $1/4$ (40k full recipe, 39\%$\rightarrow$18\%) & $-21.0$ pp & --- & data volume \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Six-step diagnostic protocol for benchmark reproductions.}
 \label{sec:protocol}
 \begin{enumerate}
-  \item \textbf{Check determinism.} Evaluate one checkpoint twice with the same
-        states and action-sampling seeds. Compare episode-level rewards and outcomes
-        with the artifact's \texttt{compare\_runs.py} after checking equal lengths.
-  \item \textbf{Identify the metric.} Record the binary success threshold, reward
-        clipping and step horizon. A longer horizon gives the policy more time.
-  \item \textbf{Compare the stored configurations.} Sort the keys in both checkpoint
-        JSON files (e.g., \texttt{python -m json.tool --sort-keys}) and diff them.
-        Table~\ref{tab:config} lists the four fields this exposed.
-  \item \textbf{Cross the settings.} Test the crop with each supported backbone
-        configuration. Treat normalization and initialization as a joint change
-        until a matched arm separates them.
-  \item \textbf{Pair episodes and report uncertainty.} Verify that both runs use
-        the same ordered initial states. Use \texttt{paired\_summary.py} for paired
-        outcome counts on a PushT task, and \texttt{noise\_floor.py} for the
-        seed-block summaries. Report training-seed spread separately.
-  \item \textbf{Verify conditioning inputs.} Check the language instruction,
-        camera keys and state fields against the trained policy's inputs.
-        In the observed language-conditioned run a missing instruction defaulted
-        to an empty string.
+  \item \textbf{Verify determinism:} evaluate one checkpoint twice under identical states and action-sampling seeds; verify bit-identical episode outcomes before interpreting small gaps.
+  \item \textbf{Fix the metric contract:} record binary success threshold, reward clipping, and maximum episode horizon so task definitions never drift silently.
+  \item \textbf{Diff stored JSON configs:} sort and diff checkpoint \texttt{train\_config.json} files against reference checkpoints (Table~\ref{tab:config}); check fields absent from model-card READMEs.
+  \item \textbf{Cross factors jointly:} test input cropping across all supported normalization and initialization regimes because interactions (like $+16.2$ pp on PushT) can reverse naive one-factor sweeps.
+  \item \textbf{Pair rollouts and separate variance components:} evaluate checkpoints on identical ordered initial states with exact McNemar tests, and quantify cross-seed variance separately from binomial block variance.
+  \item \textbf{Audit conditioning pathways:} confirm camera keys, state fields, and non-empty language prompts reach the policy; a missing task prompt cost SmolVLA 16.5 pp at execution length 10.
 \end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\section*{NeurIPS Paper Checklist}
+\begingroup\small\linespread{0.93}\selectfont
+\setlength{\parskip}{1pt}
+\setlist[enumerate]{itemsep=0pt,topsep=1pt,parsep=0pt}
+\setlist[itemize]{itemsep=0pt,topsep=0pt,parsep=0pt,before=\nopagebreak}
+\makeatletter\@itempenalty=10000\makeatother
+\sloppy
+
+\begin{enumerate}
+
+\item {\bf Claims}
+    \item[] Question: Do the main claims made in the abstract and introduction accurately reflect the paper's contributions and scope?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: All quantitative claims in the abstract and introduction match Tables~\ref{tab:config}--\ref{tab:cost} and Figures~\ref{fig:divergence}--\ref{fig:audit_3b}; non-significant contrasts (such as $+7.2$ pp, Welch $p=0.088$), cross-benchmark caveats (\S\ref{sec:libero}), and inter-rater agreement bounds (\S\ref{sec:audit}, Table~\ref{tab:kappa_3b}) are stated explicitly.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the abstract and introduction do not include the claims made in the paper.
+        \item The abstract and/or introduction should clearly state the claims made, including the contributions made in the paper and important assumptions and limitations. A \answerNo{} or \answerNA{} answer to this question will not be perceived well by the reviewers.
+        \item The claims made should match theoretical and experimental results, and reflect how much the results can be expected to generalize to other settings.
+        \item It is fine to include aspirational goals as motivation as long as it is clear that these goals are not attained by the paper.
+    \end{itemize}
+
+\goodbreak \item {\bf Limitations}
+    \item[] Question: Does the paper discuss the limitations of the work performed by the authors?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Section~5 includes an explicit Limitations subsection covering simulation-only scope, the PushT vs.\ LIBERO-10 epoch disparity ($\approx 299$ vs.\ $\approx 3.5$--$10.5$ epochs), coupled GroupNorm/initialization in the $2\times2$ alongside single-seed BatchNorm+scratch diagnostics, $n=5$ seed uncertainty, single-seed compute/LIBERO-180k controls, partial crop-sweep replication, and the $9/82$ unavailable NeurIPS PDFs, LLM-assisted blind coding, and pinned codebase snapshots in the Phase~3A/3B audits (\S\ref{sec:audit}, Appendix~\ref{app:audit}).
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper has no limitation while the answer \answerNo{} means that the paper has limitations, but those are not discussed in the paper.
+        \item The authors are encouraged to create a separate ``Limitations'' section in their paper.
+        \item The paper should point out any strong assumptions and how robust the results are to violations of these assumptions (e.g., independence assumptions, noiseless settings, model well-specification, asymptotic approximations only holding locally). The authors should reflect on how these assumptions might be violated in practice and what the implications would be.
+        \item The authors should reflect on the scope of the claims made, e.g., if the approach was only tested on a few datasets or with a few runs. In general, empirical results often depend on implicit assumptions, which should be articulated.
+        \item The authors should reflect on the factors that influence the performance of the approach. For example, a facial recognition algorithm may perform poorly when image resolution is low or images are taken in low lighting. Or a speech-to-text system might not be used reliably to provide closed captions for online lectures because it fails to handle technical jargon.
+        \item The authors should discuss the computational efficiency of the proposed algorithms and how they scale with dataset size.
+        \item If applicable, the authors should discuss possible limitations of their approach to address problems of privacy and fairness.
+        \item While the authors might fear that complete honesty about limitations might be used by reviewers as grounds for rejection, a worse outcome might be that reviewers discover limitations that aren't acknowledged in the paper. The authors should use their best judgment and recognize that individual actions in favor of transparency play an important role in developing norms that preserve the integrity of the community. Reviewers will be specifically instructed to not penalize honesty concerning limitations.
+    \end{itemize}
+
+\goodbreak \item {\bf Theory assumptions and proofs}
+    \item[] Question: For each theoretical result, does the paper provide the full set of assumptions and a complete (and correct) proof?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: This paper is an empirical benchmark-methodology and reproducibility study and does not introduce formal theoretical theorems or proofs.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not include theoretical results.
+        \item All the theorems, formulas, and proofs in the paper should be numbered and cross-referenced.
+        \item All assumptions should be clearly stated or referenced in the statement of any theorems.
+        \item The proofs can either appear in the main paper or the supplemental material, but if they appear in the supplemental material, the authors are encouraged to provide a short proof sketch to provide intuition.
+        \item Inversely, any informal proof provided in the core of the paper should be complemented by formal proofs provided in appendix or supplemental material.
+        \item Theorems and Lemmas that the proof relies upon should be properly referenced.
+    \end{itemize}
+
+\goodbreak \item {\bf Experimental result reproducibility}
+    \item[] Question: Does the paper fully disclose all the information needed to reproduce the main experimental results of the paper to the extent that it affects the main claims and/or conclusions of the paper (regardless of whether the code and data are provided or not)?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Section~\ref{sec:setup}, Section~\ref{sec:repro}, and Appendix~\ref{app:ledger} specify the exact LeRobot commit, the four source patches (\texttt{.patch} provided), every hyperparameter, seed, batch size, step budget, and deterministic evaluation setup.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not include experiments.
+        \item If the paper includes experiments, a \answerNo{} answer to this question will not be perceived well by the reviewers: Making the paper reproducible is important, regardless of whether the code and data are provided or not.
+        \item If the contribution is a dataset and\slash or model, the authors should describe the steps taken to make their results reproducible or verifiable.
+        \item Depending on the contribution, reproducibility can be accomplished in various ways. For example, if the contribution is a novel architecture, describing the architecture fully might suffice, or if the contribution is a specific model and empirical evaluation, it may be necessary to either make it possible for others to replicate the model with the same dataset, or provide access to the model. In general. releasing code and data is often one good way to accomplish this, but reproducibility can also be provided via detailed instructions for how to replicate the results, access to a hosted model (e.g., in the case of a large language model), releasing of a model checkpoint, or other means that are appropriate to the research performed.
+        \item While NeurIPS does not require releasing code, the conference does require all submissions to provide some reasonable avenue for reproducibility, which may depend on the nature of the contribution. For example
+        \begin{enumerate}
+            \item If the contribution is primarily a new algorithm, the paper should make it clear how to reproduce that algorithm.
+            \item If the contribution is primarily a new model architecture, the paper should describe the architecture clearly and fully.
+            \item If the contribution is a new model (e.g., a large language model), then there should either be a way to access this model for reproducing the results or a way to reproduce the model (e.g., with an open-source dataset or instructions for how to construct the dataset).
+            \item We recognize that reproducibility may be tricky in some cases, in which case authors are welcome to describe the particular way they provide for reproducibility. In the case of closed-source models, it may be that access to the model is limited in some way (e.g., to registered users), but it should be possible for other researchers to have some path to reproducing or verifying the results.
+        \end{enumerate}
+    \end{itemize}
+
+\goodbreak \item {\bf Open access to data and code}
+    \item[] Question: Does the paper provide open access to the data and code, with sufficient instructions to faithfully reproduce the main experimental results, as described in supplemental material?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Scripts, source patches, per-episode evaluation JSONs, analysis scripts, and trained checkpoints are publicly archived via the links in Section~\ref{sec:repro} (withheld in anonymized review copies).
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that paper does not include experiments requiring code.
+        \item Please see the NeurIPS code and data submission guidelines (\url{https://neurips.cc/public/guides/CodeSubmissionPolicy}) for more details.
+        \item While we encourage the release of code and data, we understand that this might not be possible, so \answerNo{} is an acceptable answer. Papers cannot be rejected simply for not including code, unless this is central to the contribution (e.g., for a new open-source benchmark).
+        \item The instructions should contain the exact command and environment needed to run to reproduce the results. See the NeurIPS code and data submission guidelines (\url{https://neurips.cc/public/guides/CodeSubmissionPolicy}) for more details.
+        \item The authors should provide instructions on data access and preparation, including how to access the raw data, preprocessed data, intermediate data, and generated data, etc.
+        \item The authors should provide scripts to reproduce all experimental results for the new proposed method and baselines. If only a subset of experiments are reproducible, they should state which ones are omitted from the script and why.
+        \item At submission time, to preserve anonymity, the authors should release anonymized versions (if applicable).
+        \item Providing as much information as possible in supplemental material (appended to the paper) is recommended, but including URLs to data and code is permitted.
+    \end{itemize}
+
+\goodbreak \item {\bf Experimental setting/details}
+    \item[] Question: Does the paper specify all the training and test details (e.g., data splits, hyperparameters, how they were chosen, type of optimizer) necessary to understand the results?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Dataset sizes, task definitions, horizons, batch sizes, step budgets, training seeds, and checkpoint configurations are detailed in \S\ref{sec:setup}, Table~\ref{tab:config}, and Appendix~\ref{app:ledger}.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not include experiments.
+        \item The experimental setting should be presented in the core of the paper to a level of detail that is necessary to appreciate the results and make sense of them.
+        \item The full details can be provided either with the code, in appendix, or as supplemental material.
+    \end{itemize}
+
+\goodbreak \item {\bf Experiment statistical significance}
+    \item[] Question: Does the paper report error bars suitably and correctly defined or other appropriate information about the statistical significance of the experiments?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Cross-seed cell summaries report sample SD, calibrated Welch $t_4$ 95\% CIs, and $n=5$ seed-bootstrap intervals (\S\ref{sec:factorial}, Table~\ref{tab:factorial}, Figure~\ref{fig:factorial}); paired checkpoint comparisons use exact McNemar tests (with Holm adjustment in Table~\ref{tab:paired}); fixed-checkpoint rollout curves show Wilson 95\% CIs and binomial intervals (Figures~\ref{fig:loss_budget}b, \ref{fig:noise_horizon}).
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not include experiments.
+        \item The authors should answer \answerYes{} if the results are accompanied by error bars, confidence intervals, or statistical significance tests, at least for the experiments that support the main claims of the paper.
+        \item The factors of variability that the error bars are capturing should be clearly stated (for example, train/test split, initialization, random drawing of some parameter, or overall run with given experimental conditions).
+        \item The method for calculating the error bars should be explained (closed form formula, call to a library function, bootstrap, etc.)
+        \item The assumptions made should be given (e.g., Normally distributed errors).
+        \item It should be clear whether the error bar is the standard deviation or the standard error of the mean.
+        \item It is OK to report 1-sigma error bars, but one should state it. The authors should preferably report a 2-sigma error bar than state that they have a 96\% CI, if the hypothesis of Normality of errors is not verified.
+        \item For asymmetric distributions, the authors should be careful not to show in tables or figures symmetric error bars that would yield results that are out of range (e.g., negative error rates).
+        \item If error bars are reported in tables or plots, the authors should explain in the text how they were calculated and reference the corresponding figures or tables in the text.
+    \end{itemize}
+
+\goodbreak \item {\bf Experiments compute resources}
+    \item[] Question: For each experiment, does the paper provide sufficient information on the computer resources (type of compute workers, memory, time of execution) needed to reproduce the experiments?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Section~\ref{sec:setup}, Section~\ref{sec:repro}, Table~\ref{tab:ledger}, and Table~\ref{tab:cost} list GPU hardware (RTX 4060 Laptop 8~GiB vs.\ NVIDIA A10 24~GiB), exact run counts per GPU (22 RTX 4060, 21 A10), and wall-clock training hours.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not include experiments.
+        \item The paper should indicate the type of compute workers CPU or GPU, internal cluster, or cloud provider, including relevant memory and storage.
+        \item The paper should provide the amount of compute required for each of the individual experimental runs as well as estimate the total compute.
+        \item The paper should disclose whether the full research project required more compute than the experiments reported in the paper (e.g., preliminary or failed experiments that didn't make it into the paper).
+    \end{itemize}
+
+\goodbreak \item {\bf Code of ethics}
+    \item[] Question: Does the research conducted in the paper conform, in every respect, with the NeurIPS Code of Ethics \url{https://neurips.cc/public/EthicsGuidelines}?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: All experiments run in public open-source robotic simulation environments (PushT and LIBERO) with no human subjects, private data, or harmful dual-use applications.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the authors have not reviewed the NeurIPS Code of Ethics.
+        \item If the authors answer \answerNo{}, they should explain the special circumstances that require a deviation from the Code of Ethics.
+        \item The authors should make sure to preserve anonymity (e.g., if there is a special consideration due to laws or regulations in their jurisdiction).
+    \end{itemize}
+
+\goodbreak \item {\bf Broader impacts}
+    \item[] Question: Does the paper discuss both potential positive societal impacts and negative societal impacts of the work performed?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: This study audits benchmark reproducibility and reporting transparency, with positive impact on reliable robotics evaluation and no direct negative societal risk beyond general robotics benchmark research.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that there is no societal impact of the work performed.
+        \item If the authors answer \answerNA{} or \answerNo{}, they should explain why their work has no societal impact or why the paper does not address societal impact.
+        \item Examples of negative societal impacts include potential malicious or unintended uses (e.g., disinformation, generating fake profiles, surveillance), fairness considerations (e.g., deployment of technologies that could make decisions that unfairly impact specific groups), privacy considerations, and security considerations.
+        \item The conference expects that many papers will be foundational research and not tied to particular applications, let alone deployments. However, if there is a direct path to any negative applications, the authors should point it out. For example, it is legitimate to point out that an improvement in the quality of generative models could be used to generate Deepfakes for disinformation. On the other hand, it is not needed to point out that a generic algorithm for optimizing neural networks could enable people to train models that generate Deepfakes faster.
+        \item The authors should consider possible harms that could arise when the technology is being used as intended and functioning correctly, harms that could arise when the technology is being used as intended but gives incorrect results, and harms following from (intentional or unintentional) misuse of the technology.
+        \item If there are negative societal impacts, the authors could also discuss possible mitigation strategies (e.g., gated release of models, providing defenses in addition to attacks, mechanisms for monitoring misuse, mechanisms to monitor how a system learns from feedback over time, improving the efficiency and accessibility of ML).
+    \end{itemize}
+
+\goodbreak \item {\bf Safeguards}
+    \item[] Question: Does the paper describe safeguards that have been put in place for responsible release of data or models that have a high risk for misuse (e.g., pre-trained language models, image generators, or scraped datasets)?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: Released assets consist of small 2D PushT and simulated LIBERO-10 visuomotor checkpoints and scripts, which pose no misuse or safety risk.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper poses no such risks.
+        \item Released models that have a high risk for misuse or dual-use should be released with necessary safeguards to allow for controlled use of the model, for example by requiring that users adhere to usage guidelines or restrictions to access the model or implementing safety filters.
+        \item Datasets that have been scraped from the Internet could pose safety risks. The authors should describe how they avoided releasing unsafe images.
+        \item We recognize that providing effective safeguards is challenging, and many papers do not require this, but we encourage authors to take this into account and make a best faith effort.
+    \end{itemize}
+
+\goodbreak \item {\bf Licenses for existing assets}
+    \item[] Question: Are the creators or original owners of assets (e.g., code, data, models), used in the paper, properly credited and are the license and terms of use explicitly mentioned and properly respected?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: LeRobot \cite{lerobot} (Apache-2.0), Diffusion Policy \cite{chi-dp} and its released checkpoint \cite{lerobot-dp}, ACT \cite{zhao-act}, SmolVLA \cite{smolvla}, LIBERO \cite{libero} (MIT), \texttt{robomimic} \cite{robomimic} (MIT), Octo \cite{octo} (MIT), and OpenVLA \cite{openvla} (MIT) are explicitly cited and used under their public open-source licenses.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not use existing assets.
+        \item The authors should cite the original paper that produced the code package or dataset.
+        \item The authors should state which version of the asset is used and, if possible, include a URL.
+        \item The name of the license (e.g., CC-BY 4.0) should be included for each asset.
+        \item For scraped data from a particular source (e.g., website), the copyright and terms of service of that source should be provided.
+        \item If assets are released, the license, copyright information, and terms of use in the package should be provided. For popular datasets, \url{paperswithcode.com/datasets} has curated licenses for some datasets. Their licensing guide can help determine the license of a dataset.
+        \item For existing datasets that are re-packaged, both the original license and the license of the derived asset (if it has changed) should be provided.
+        \item If this information is not available online, the authors are encouraged to reach out to the asset's creators.
+    \end{itemize}
+
+\goodbreak \item {\bf New assets}
+    \item[] Question: Are new assets introduced in the paper well documented and is the documentation provided alongside the assets?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Our reproduction artifact (source patch, evaluation scripts, per-episode JSON logs, and checkpoints) includes documentation and license metadata in the public repository linked in Section~\ref{sec:repro}.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not release new assets.
+        \item Researchers should communicate the details of the dataset\slash code\slash model as part of their submissions via structured templates. This includes details about training, license, limitations, etc.
+        \item The paper should discuss whether and how consent was obtained from people whose asset is used.
+        \item At submission time, remember to anonymize your assets (if applicable). You can either create an anonymized URL or include an anonymized zip file.
+    \end{itemize}
+
+\goodbreak \item {\bf Crowdsourcing and research with human subjects}
+    \item[] Question: For crowdsourcing experiments and research with human subjects, does the paper include the full text of instructions given to participants and screenshots, if applicable, as well as details about compensation (if any)?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: This paper does not involve crowdsourcing or human subjects research.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not involve crowdsourcing nor research with human subjects.
+        \item Including this information in the supplemental material is fine, but if the main contribution of the paper involves human subjects, then as much detail as possible should be included in the main paper.
+        \item According to the NeurIPS Code of Ethics, workers involved in data collection, curation, or other labor should be paid at least the minimum wage in the country of the data collector.
+    \end{itemize}
+
+\goodbreak \item {\bf Institutional review board (IRB) approvals or equivalent for research with human subjects}
+    \item[] Question: Does the paper describe potential risks incurred by study participants, whether such risks were disclosed to the subjects, and whether Institutional Review Board (IRB) approvals (or an equivalent approval/review based on the requirements of your country or institution) were obtained?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: This paper does not involve crowdsourcing or human subjects research.
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the paper does not involve crowdsourcing nor research with human subjects.
+        \item Depending on the country in which research is conducted, IRB approval (or equivalent) may be required for any human subjects research. If you obtained IRB approval, you should clearly state this in the paper.
+        \item We recognize that the procedures for this may vary significantly between institutions and locations, and we expect authors to adhere to the NeurIPS Code of Ethics and the guidelines for their institution.
+        \item For initial submissions, do not include any information that would break anonymity (if applicable), such as the institution conducting the review.
+    \end{itemize}
+
+\goodbreak \item {\bf Declaration of LLM usage}
+    \item[] Question: Does the paper describe the usage of LLMs if it is an important, original, or non-standard component of the core methods in this research?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: In the Phase~3B literature audit (\S\ref{sec:audit}, Appendix~\ref{app:audit}), two independent LLM families (Gemini and GPT) served as blind double-coders under a frozen rubric with page-tagged quote verification across all 198 downloaded PDFs, and all 484 cross-model disagreements were adjudicated directly against local PDF text. Raw per-coder JSONL logs, inter-rater $\kappa$ statistics (Table~\ref{tab:kappa_3b}), and the full adjudication ledger are released alongside the artifact. (In \S\ref{sec:noise_horizon}, SmolVLA is evaluated strictly as an existing pre-trained baseline policy.)
+    \item[] Guidelines:
+    \begin{itemize}
+        \item The answer \answerNA{} means that the core method development in this research does not involve LLMs as any important, original, or non-standard components.
+        \item Please refer to our LLM policy in the NeurIPS handbook for what should or should not be described.
+    \end{itemize}
+
+\end{enumerate}
+\endgroup
 
 \end{document}

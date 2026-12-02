@@ -1,0 +1,353 @@
+{
+  "coder1": "hydrogen",
+  "coder2": "astra",
+  "coder1_files": [
+    "batch_01",
+    "batch_02",
+    "batch_03",
+    "batch_04",
+    "batch_05",
+    "batch_06",
+    "batch_07",
+    "batch_08",
+    "batch_09",
+    "batch_10"
+  ],
+  "coder2_files": [
+    "batch_02"
+  ],
+  "n_overlap": 18,
+  "n_both_include": 17,
+  "metrics": {
+    "stage2_include": {
+      "n": 18,
+      "agree": 18,
+      "percent_agreement": 100.0,
+      "po": 1.0,
+      "pe": 0.8951,
+      "kappa": 1.0,
+      "note": "ok"
+    },
+    "reports_crop_aug_4class": {
+      "n": 17,
+      "agree": 13,
+      "percent_agreement": 76.47,
+      "po": 0.7647,
+      "pe": 0.4048,
+      "kappa": 0.6047,
+      "note": "ok"
+    },
+    "reports_crop_aug_yes_exact": {
+      "n": 17,
+      "agree": 13,
+      "percent_agreement": 76.47,
+      "po": 0.7647,
+      "pe": 0.6817,
+      "kappa": 0.2609,
+      "note": "ok"
+    },
+    "reports_backbone_init_norm_5class": {
+      "n": 17,
+      "agree": 14,
+      "percent_agreement": 82.35,
+      "po": 0.8235,
+      "pe": 0.6851,
+      "kappa": 0.4396,
+      "note": "ok"
+    },
+    "reports_backbone_init_and_norm_binary": {
+      "n": 17,
+      "agree": 15,
+      "percent_agreement": 88.24,
+      "po": 0.8824,
+      "pe": 0.8893,
+      "kappa": -0.0625,
+      "note": "ok"
+    },
+    "reports_backbone_any_norm_binary": {
+      "n": 17,
+      "agree": 16,
+      "percent_agreement": 94.12,
+      "po": 0.9412,
+      "pe": 0.8374,
+      "kappa": 0.6383,
+      "note": "ok"
+    },
+    "reports_compute_budget_4class": {
+      "n": 17,
+      "agree": 17,
+      "percent_agreement": 100.0,
+      "po": 1.0,
+      "pe": 0.5433,
+      "kappa": 1.0,
+      "note": "ok"
+    },
+    "reports_compute_steps_and_batch_binary": {
+      "n": 17,
+      "agree": 17,
+      "percent_agreement": 100.0,
+      "po": 1.0,
+      "pe": 0.5848,
+      "kappa": 1.0,
+      "note": "ok"
+    },
+    "multi_seed_ge2": {
+      "n": 17,
+      "agree": 16,
+      "percent_agreement": 94.12,
+      "po": 0.9412,
+      "pe": 0.8374,
+      "kappa": 0.6383,
+      "note": "ok"
+    },
+    "eval_ep_gt50_any": {
+      "n": 17,
+      "agree": 16,
+      "percent_agreement": 94.12,
+      "po": 0.9412,
+      "pe": 0.5606,
+      "kappa": 0.8661,
+      "note": "ok"
+    },
+    "eval_ep_ge50_any": {
+      "n": 17,
+      "agree": 16,
+      "percent_agreement": 94.12,
+      "po": 0.9412,
+      "pe": 0.4983,
+      "kappa": 0.8828,
+      "note": "ok"
+    },
+    "reports_uncertainty_any": {
+      "n": 17,
+      "agree": 15,
+      "percent_agreement": 88.24,
+      "po": 0.8824,
+      "pe": 0.5087,
+      "kappa": 0.7606,
+      "note": "ok"
+    },
+    "code_released_3class": {
+      "n": 17,
+      "agree": 10,
+      "percent_agreement": 58.82,
+      "po": 0.5882,
+      "pe": 0.3529,
+      "kappa": 0.3636,
+      "note": "ok"
+    },
+    "code_released_yes_url": {
+      "n": 17,
+      "agree": 11,
+      "percent_agreement": 64.71,
+      "po": 0.6471,
+      "pe": 0.4533,
+      "kappa": 0.3544,
+      "note": "ok"
+    }
+  },
+  "disagreement_count": 24,
+  "disagreement_by_field": {
+    "code_released": 7,
+    "n_eval_episodes_per_task": 5,
+    "reports_crop_aug": 4,
+    "reports_backbone_init_norm": 3,
+    "reports_uncertainty_or_tests": 2,
+    "policy_family": 2,
+    "n_train_seeds": 1
+  },
+  "disagreements": [
+    {
+      "paper_id": "NeurIPS2025_117358",
+      "venue_year": "NeurIPS2025",
+      "title": "PointMapPolicy: Structured Point Cloud Processing for Multi-Modal Imitation Learning",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "astra_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119747",
+      "venue_year": "NeurIPS2025",
+      "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "100-500",
+      "astra_val": "100"
+    },
+    {
+      "paper_id": "NeurIPS2025_117079",
+      "venue_year": "NeurIPS2025",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "10",
+      "astra_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_117079",
+      "venue_year": "NeurIPS2025",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "paired_test",
+      "astra_val": "none"
+    },
+    {
+      "paper_id": "NeurIPS2025_117587",
+      "venue_year": "NeurIPS2025",
+      "title": "Touch in the Wild: Learning Fine-Grained Manipulation with a Portable Visuo-Tactile Gripper",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "astra_val": "init_and_norm"
+    },
+    {
+      "paper_id": "NeurIPS2025_117587",
+      "venue_year": "NeurIPS2025",
+      "title": "Touch in the Wild: Learning Fine-Grained Manipulation with a Portable Visuo-Tactile Gripper",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_116985",
+      "venue_year": "NeurIPS2025",
+      "title": "Human-assisted Robotic Policy Refinement via Action Preference Optimization",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "50",
+      "astra_val": "20-50"
+    },
+    {
+      "paper_id": "NeurIPS2025_116975",
+      "venue_year": "NeurIPS2025",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "171-200",
+      "astra_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_116975",
+      "venue_year": "NeurIPS2025",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_116531",
+      "venue_year": "NeurIPS2025",
+      "title": "EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "astra_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119957",
+      "venue_year": "NeurIPS2025",
+      "title": "Blindfolded Experts Generalize Better:  Insights from Robotic Manipulation and Videogames",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "astra_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_116350",
+      "venue_year": "NeurIPS2025",
+      "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
+      "field": "reports_uncertainty_or_tests",
+      "hydrogen_val": "sd_only",
+      "astra_val": "none"
+    },
+    {
+      "paper_id": "NeurIPS2025_116350",
+      "venue_year": "NeurIPS2025",
+      "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115132",
+      "venue_year": "NeurIPS2025",
+      "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_only",
+      "astra_val": "neither"
+    },
+    {
+      "paper_id": "NeurIPS2025_115132",
+      "venue_year": "NeurIPS2025",
+      "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
+      "field": "n_train_seeds",
+      "hydrogen_val": "10",
+      "astra_val": "not_reported"
+    },
+    {
+      "paper_id": "NeurIPS2025_115843",
+      "venue_year": "NeurIPS2025",
+      "title": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
+      "field": "n_eval_episodes_per_task",
+      "hydrogen_val": "17-100",
+      "astra_val": "17-300"
+    },
+    {
+      "paper_id": "NeurIPS2025_115843",
+      "venue_year": "NeurIPS2025",
+      "title": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_115816",
+      "venue_year": "NeurIPS2025",
+      "title": "DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation",
+      "field": "policy_family",
+      "hydrogen_val": "Other",
+      "astra_val": "ACT/Transformer"
+    },
+    {
+      "paper_id": "NeurIPS2025_115803",
+      "venue_year": "NeurIPS2025",
+      "title": "BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_118438",
+      "venue_year": "NeurIPS2025",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "field": "reports_backbone_init_norm",
+      "hydrogen_val": "init_and_norm",
+      "astra_val": "norm_only"
+    },
+    {
+      "paper_id": "NeurIPS2025_118438",
+      "venue_year": "NeurIPS2025",
+      "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "yes_url"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "policy_family",
+      "hydrogen_val": "DP/Flow",
+      "astra_val": "ACT/Transformer"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "reports_crop_aug",
+      "hydrogen_val": "yes_vague",
+      "astra_val": "yes_exact"
+    },
+    {
+      "paper_id": "NeurIPS2025_119049",
+      "venue_year": "NeurIPS2025",
+      "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
+      "field": "code_released",
+      "hydrogen_val": "no",
+      "astra_val": "promised"
+    }
+  ]
+}

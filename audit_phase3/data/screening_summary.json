@@ -1,0 +1,28 @@
+{
+  "neurips_2025": {
+    "total_papers": 6002,
+    "stage1_keyword_hits": 117,
+    "stage1_excluded_logged": 6,
+    "stage1_candidates": 111
+  },
+  "corl_2025": {
+    "total_papers": 263,
+    "stage1_excluded_logged": 37,
+    "stage1_candidates": 226,
+    "stage1_ambiguous_kept": 13,
+    "has_abstract_count": 263
+  },
+  "total_stage1_candidates": 337,
+  "benchmark_mentions_in_candidates": {
+    "LIBERO": 8,
+    "MetaWorld": 7,
+    "Robomimic": 5,
+    "RLBench": 5,
+    "CALVIN": 5,
+    "Adroit/Dex": 4,
+    "SIMPLER": 4,
+    "RoboCasa": 3,
+    "FrankaKitchen": 2,
+    "MimicGen": 1
+  }
+}

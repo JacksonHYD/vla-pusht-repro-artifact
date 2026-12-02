@@ -1,0 +1,122 @@
+[
+  {
+    "paper_id": "NeurIPS2025_116644",
+    "venue": "NeurIPS2025",
+    "title": "UniDomain: Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Robot Task Planning",
+    "page_count": 38,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116644.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116644.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_116965",
+    "venue": "NeurIPS2025",
+    "title": "A Practical Guide for Incorporating Symmetry in Diffusion Policy",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116965.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116965.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_118381",
+    "venue": "NeurIPS2025",
+    "title": "FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118381.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118381.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_119423",
+    "venue": "NeurIPS2025",
+    "title": "Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI coordination",
+    "page_count": 30,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119423.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119423.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_121871",
+    "venue": "NeurIPS2025",
+    "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_121871.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_121871.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_118280",
+    "venue": "NeurIPS2025",
+    "title": "Time Reversal Symmetry for Efficient Robotic Manipulations in Deep Reinforcement Learning",
+    "page_count": 32,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118280.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118280.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_118219",
+    "venue": "NeurIPS2025",
+    "title": "VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models",
+    "page_count": 26,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118219.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118219.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_118204",
+    "venue": "NeurIPS2025",
+    "title": "Scaffolding Dexterous Manipulation with Vision-Language Models",
+    "page_count": 29,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118204.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118204.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_117747",
+    "venue": "NeurIPS2025",
+    "title": "Real-Time Execution of Action Chunking Flow Policies",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117747.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117747.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_117230",
+    "venue": "NeurIPS2025",
+    "title": "Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117230.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117230.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_116975",
+    "venue": "NeurIPS2025",
+    "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
+    "page_count": 32,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116975.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116975.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_119957",
+    "venue": "NeurIPS2025",
+    "title": "Blindfolded Experts Generalize Better:  Insights from Robotic Manipulation and Videogames",
+    "page_count": 20,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119957.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119957.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115816",
+    "venue": "NeurIPS2025",
+    "title": "DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation",
+    "page_count": 20,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115816.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115816.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115803",
+    "venue": "NeurIPS2025",
+    "title": "BadVLA: Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115803.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115803.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_116620",
+    "venue": "NeurIPS2025",
+    "title": "Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116620.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116620.json"
+  }
+]

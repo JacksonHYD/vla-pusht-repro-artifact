@@ -1,0 +1,197 @@
+{
+  "coded_batches_present": [
+    "batch_01",
+    "batch_02",
+    "batch_03",
+    "batch_04",
+    "batch_05",
+    "batch_06",
+    "batch_07",
+    "batch_08",
+    "batch_09",
+    "batch_10"
+  ],
+  "coded_batches_missing": [],
+  "coded_pdf_rows": 198,
+  "e5_no_pdf_rows": 9,
+  "overall": {
+    "total_rows": 207,
+    "stage2_decision": {
+      "INCLUDE": 157,
+      "E3_STATE_ONLY": 32,
+      "E5_NO_PDF": 9,
+      "E2_PERCEPTION_NO_POLICY": 6,
+      "E4_SURVEY_THEORY_HARDWARE": 2,
+      "E1_LOCOMOTION_NAV": 1
+    },
+    "included_count": 157,
+    "policy_family": {
+      "DP/Flow": 64,
+      "VLA/VLM": 50,
+      "ACT/Transformer": 17,
+      "Other": 14,
+      "Visual-RL": 8,
+      "BC-RNN/MLP": 4
+    },
+    "reports_crop_aug": {
+      "yes_vague": 81,
+      "no": 51,
+      "yes_exact": 25
+    },
+    "reports_backbone_init_norm": {
+      "init_only": 101,
+      "neither": 35,
+      "init_and_norm": 15,
+      "norm_only": 6
+    },
+    "reports_compute_budget": {
+      "partial": 67,
+      "steps_and_batch": 65,
+      "neither": 25
+    },
+    "n_train_seeds": {
+      "not_reported": 112,
+      "3": 25,
+      "5": 5,
+      "1-3": 3,
+      "10": 2,
+      "3-5": 2,
+      "4-8": 1,
+      "2-3": 1,
+      "3-10": 1,
+      "8": 1,
+      "6": 1,
+      "4": 1,
+      "4-5": 1,
+      "2-5": 1
+    },
+    "reports_uncertainty_or_tests": {
+      "none": 90,
+      "sd_only": 43,
+      "ci_or_se": 16,
+      "paired_test": 8
+    },
+    "code_released": {
+      "no": 109,
+      "yes_url": 31,
+      "promised": 17
+    },
+    "multi_seed_ge2_count": 45
+  },
+  "by_venue": {
+    "NeurIPS2025": {
+      "total_rows": 82,
+      "stage2_decision": {
+        "INCLUDE": 57,
+        "E3_STATE_ONLY": 12,
+        "E5_NO_PDF": 9,
+        "E2_PERCEPTION_NO_POLICY": 2,
+        "E4_SURVEY_THEORY_HARDWARE": 2
+      },
+      "included_count": 57,
+      "policy_family": {
+        "VLA/VLM": 24,
+        "DP/Flow": 19,
+        "BC-RNN/MLP": 4,
+        "Other": 4,
+        "Visual-RL": 3,
+        "ACT/Transformer": 3
+      },
+      "reports_crop_aug": {
+        "yes_vague": 33,
+        "no": 17,
+        "yes_exact": 7
+      },
+      "reports_backbone_init_norm": {
+        "init_only": 45,
+        "neither": 7,
+        "init_and_norm": 5
+      },
+      "reports_compute_budget": {
+        "steps_and_batch": 34,
+        "partial": 19,
+        "neither": 4
+      },
+      "n_train_seeds": {
+        "not_reported": 38,
+        "3": 9,
+        "5": 2,
+        "4-8": 1,
+        "10": 1,
+        "2-3": 1,
+        "3-10": 1,
+        "3-5": 1,
+        "8": 1,
+        "6": 1,
+        "4": 1
+      },
+      "reports_uncertainty_or_tests": {
+        "none": 26,
+        "sd_only": 24,
+        "ci_or_se": 6,
+        "paired_test": 1
+      },
+      "code_released": {
+        "yes_url": 27,
+        "no": 25,
+        "promised": 5
+      },
+      "multi_seed_ge2_count": 19
+    },
+    "CoRL2025": {
+      "total_rows": 125,
+      "stage2_decision": {
+        "INCLUDE": 100,
+        "E3_STATE_ONLY": 20,
+        "E2_PERCEPTION_NO_POLICY": 4,
+        "E1_LOCOMOTION_NAV": 1
+      },
+      "included_count": 100,
+      "policy_family": {
+        "DP/Flow": 45,
+        "VLA/VLM": 26,
+        "ACT/Transformer": 14,
+        "Other": 10,
+        "Visual-RL": 5
+      },
+      "reports_crop_aug": {
+        "yes_vague": 48,
+        "no": 34,
+        "yes_exact": 18
+      },
+      "reports_backbone_init_norm": {
+        "init_only": 56,
+        "neither": 28,
+        "init_and_norm": 10,
+        "norm_only": 6
+      },
+      "reports_compute_budget": {
+        "partial": 48,
+        "steps_and_batch": 31,
+        "neither": 21
+      },
+      "n_train_seeds": {
+        "not_reported": 74,
+        "3": 16,
+        "1-3": 3,
+        "5": 3,
+        "3-5": 1,
+        "4-5": 1,
+        "2-5": 1,
+        "10": 1
+      },
+      "reports_uncertainty_or_tests": {
+        "none": 64,
+        "sd_only": 19,
+        "ci_or_se": 10,
+        "paired_test": 7
+      },
+      "code_released": {
+        "no": 84,
+        "promised": 12,
+        "yes_url": 4
+      },
+      "multi_seed_ge2_count": 26
+    }
+  }
+}

@@ -1,0 +1,2024 @@
+{
+  "NeurIPS2025_116644": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_130288": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SAGE video object state recognition (duplicate oral/poster record)"
+  },
+  "NeurIPS2025_121658": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Causal representation learning visual dataset, not robot control"
+  },
+  "NeurIPS2025_121868": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Clinical doctor-patient LLM dialogue simulator"
+  },
+  "NeurIPS2025_121865": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121512": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "HO-Cap 3D hand-object reconstruction and pose tracking dataset"
+  },
+  "NeurIPS2025_116965": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_120169": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118381": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119931": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119600": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ADG offline RL dataset denoising on state MuJoCo/Kitchen/Adroit"
+  },
+  "NeurIPS2025_119423": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119348": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119019": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118955": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118803": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Medical dermatology synthetic image generation"
+  },
+  "NeurIPS2025_121871": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118280": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118219": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118213": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118204": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118121": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117884": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117811": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117747": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117653": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117510": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SAFE multitask failure detector for frozen policies"
+  },
+  "NeurIPS2025_117411": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117358": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119369": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "FIPER runtime OOD failure detection for generative policies"
+  },
+  "NeurIPS2025_117230": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118649": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Medical RAG framework"
+  },
+  "NeurIPS2025_119747": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117079": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117587": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116985": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116975": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116918": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116531": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119957": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116464": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SAGE video object state recognition"
+  },
+  "NeurIPS2025_116433": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "RLVR-World post-trains world models on prediction quality metrics"
+  },
+  "NeurIPS2025_116350": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121553": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "PAC Bench evaluates VLM physical reasoning VQA accuracy"
+  },
+  "NeurIPS2025_116057": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115132": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115968": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115843": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115816": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115803": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118438": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119049": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121678": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Robo2VLM generates VQA datasets from robot trajectories"
+  },
+  "NeurIPS2025_116836": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116818": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "M3W state-based MARL world model on Bi-DexHands and MAMuJoCo"
+  },
+  "NeurIPS2025_116674": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116620": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115398": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "BREEZE zero-shot offline RL on ExORL and D4RL Kitchen states"
+  },
+  "NeurIPS2025_117768": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115842": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115775": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "DIMA state-based MARL world model on Bi-DexHands and MAMuJoCo"
+  },
+  "NeurIPS2025_115166": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119037": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115042": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117303": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115268": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116465": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SAGE video object state recognition (duplicate session record)"
+  },
+  "NeurIPS2025_119092": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121650": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116823": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121866": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "MyoChallenge musculoskeletal biomechanics competition report"
+  },
+  "NeurIPS2025_120253": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "MAQ trajectory optimization on D4RL Adroit state tasks"
+  },
+  "NeurIPS2025_118226": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115779": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118633": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115477": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121919": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Position paper on AI benchmarking broadly"
+  },
+  "NeurIPS2025_117675": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119072": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_121800": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119023": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116092": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115262": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Interactive QA / LLM conformal information pursuit"
+  },
+  "NeurIPS2025_117261": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116373": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116060": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118368": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119630": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118416": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CRA multi-task reward shaping on state Meta-World"
+  },
+  "NeurIPS2025_116077": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Continuous Q-Score Matching on state-based continuous control"
+  },
+  "NeurIPS2025_119658": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116719": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117515": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117499": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118635": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118979": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "MEgoHand synthesizes egocentric hand-object motion videos"
+  },
+  "NeurIPS2025_121376": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "OctoNet multi-modal human activity MoCap dataset"
+  },
+  "NeurIPS2025_119355": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_120199": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117949": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_116908": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118198": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "LLM privacy / property inference benchmark"
+  },
+  "NeurIPS2025_120127": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_117673": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_118407": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119507": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_115408": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "NeurIPS2025_119251": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ReAgent-V agentic video understanding / reasoning VQA framework"
+  },
+  "NeurIPS2025_116436": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "AdvEDM adversarial image attack evaluation on VLM agents"
+  },
+  "NeurIPS2025_121620": {
+    "code": "E0_NON_ROBOTICS",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Minecraft architecture spatial planning benchmark"
+  },
+  "NeurIPS2025_121645": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_001": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_002": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_003": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Geometric red-teaming mesh deformation attack on pretrained policies"
+  },
+  "CoRL2025_005": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_006": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_007": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "StackItUp 3D block pose generation from 2D sketch"
+  },
+  "CoRL2025_008": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Cross-sensor visuo-tactile image translation"
+  },
+  "CoRL2025_009": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "One-shot 6D object pose and scale estimation"
+  },
+  "CoRL2025_010": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_012": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_013": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_015": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ScrewSplat RGB articulated object kinematic joint estimation"
+  },
+  "CoRL2025_016": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_017": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_018": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_019": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_020": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_021": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_022": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_023": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgbd_or_pc",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_024": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_025": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "LocoFormer generalist legged/wheeled locomotion policy"
+  },
+  "CoRL2025_026": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_027": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SPI-Active legged robot system identification"
+  },
+  "CoRL2025_028": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_029": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_030": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "KineSoft proprioceptive shape-sensing manipulation (explicitly non-visual)"
+  },
+  "CoRL2025_031": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Unified force/position policy from historical proprioceptive states"
+  },
+  "CoRL2025_033": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "HuB humanoid balance control"
+  },
+  "CoRL2025_034": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "FACET force-adaptive legged locomotion/impedance tracking"
+  },
+  "CoRL2025_035": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_036": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Unsupervised skill discovery evaluated on quadrupedal locomotion"
+  },
+  "CoRL2025_037": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_038": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "VideoMimic humanoid staircase/chair whole-body loco control"
+  },
+  "CoRL2025_039": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_040": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_041": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_042": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_043": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Wheeled Lab wheeled robotics sim-to-real"
+  },
+  "CoRL2025_044": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "FlashBack consistency model shared autonomy"
+  },
+  "CoRL2025_045": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CLAMP multimodal haptic perception dataset"
+  },
+  "CoRL2025_046": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "DEQ-MPC differentiable MPC solver architecture"
+  },
+  "CoRL2025_047": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_048": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_050": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_051": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_052": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "VOA online POMDP planning heuristics"
+  },
+  "CoRL2025_053": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_054": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SocialNav-SUB social robot navigation VQA benchmark"
+  },
+  "CoRL2025_056": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_057": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_058": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ActLoc active viewpoint selection for navigation localization"
+  },
+  "CoRL2025_059": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_060": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_061": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_062": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "FFHFlow multi-finger static grasp pose generation"
+  },
+  "CoRL2025_063": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CogniPlan generative layout path planning for mobile nav"
+  },
+  "CoRL2025_064": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ObjectReact object-relative visual navigation"
+  },
+  "CoRL2025_065": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_066": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Residual neural terminal constraint for MPC collision avoidance"
+  },
+  "CoRL2025_067": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Multi-critic RL whole-body end-effector twist tracking"
+  },
+  "CoRL2025_068": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_069": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "PrioriTouch contextual bandit physical HRI contact preference"
+  },
+  "CoRL2025_071": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "O3Afford one-shot 3D object-to-object affordance grounding"
+  },
+  "CoRL2025_072": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "MMFL Generalized Traveling Salesman task planning"
+  },
+  "CoRL2025_073": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CASH multi-robot coordination on JaxMARL/Robotarium"
+  },
+  "CoRL2025_074": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ReCoDe multi-agent constraint coordination"
+  },
+  "CoRL2025_075": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "RoboART predictive red-teaming vulnerability discovery for policies"
+  },
+  "CoRL2025_076": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Active experiment selection framework for multi-task evaluation"
+  },
+  "CoRL2025_079": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Steerable 3D scene generation"
+  },
+  "CoRL2025_080": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Cloth state estimation and forward dynamics modeling"
+  },
+  "CoRL2025_081": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_082": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_083": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CoDiG constraint-aware diffusion for autonomous racing"
+  },
+  "CoRL2025_085": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ReasonNav VLM robot navigation system"
+  },
+  "CoRL2025_086": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "GC-VLN training-free vision-and-language navigation"
+  },
+  "CoRL2025_087": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_088": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "DiTree kinodynamic motion planning"
+  },
+  "CoRL2025_090": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_091": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Recursive Koopman learning on planar 2-link arm/soft actuators"
+  },
+  "CoRL2025_093": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_094": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "JaxRobotarium multi-robot 2D swarm/navigation platform"
+  },
+  "CoRL2025_095": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_096": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_097": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_098": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_100": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_101": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "TWIST teleoperated humanoid whole-body motion imitation"
+  },
+  "CoRL2025_103": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Pointing3D 3D referring object segmentation benchmark"
+  },
+  "CoRL2025_104": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_105": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_106": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Bayesian active learning failure discovery / falsification"
+  },
+  "CoRL2025_107": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_109": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "PercepSkin pretrained magnetic tactile skin representation"
+  },
+  "CoRL2025_110": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "One-leg hopper rotational flip locomotion control"
+  },
+  "CoRL2025_111": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_112": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CoRI natural-language intent communication user study"
+  },
+  "CoRL2025_113": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_114": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_115": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_116": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "MPMC sampling-based motion planning discrepancy"
+  },
+  "CoRL2025_117": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_118": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_119": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_121": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_122": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "IRIS XR teleoperation and interaction system"
+  },
+  "CoRL2025_123": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "GraspQP differentiable force-closure grasp synthesis"
+  },
+  "CoRL2025_124": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_125": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_126": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgbd_or_pc",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_127": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "STAF coordinated multi-robot navigation"
+  },
+  "CoRL2025_128": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Unsupervised skill discovery for agile legged locomotion"
+  },
+  "CoRL2025_129": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_130": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "GraphEQA 3D scene graph embodied question answering"
+  },
+  "CoRL2025_131": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_132": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": true,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_133": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "LocoTouch quadrupedal tactile transport locomotion"
+  },
+  "CoRL2025_134": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Elevation modeling for off-road navigation"
+  },
+  "CoRL2025_135": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_136": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_137": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_138": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_139": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_141": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_142": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "GraspMolmo open-vocabulary grasp pose prediction"
+  },
+  "CoRL2025_143": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_144": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_145": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ReasonPlan closed-loop autonomous driving"
+  },
+  "CoRL2025_146": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_147": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_148": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ZipMPC compressed MPC cost imitation"
+  },
+  "CoRL2025_149": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "LLM-guided probabilistic program induction for POMDP estimation"
+  },
+  "CoRL2025_151": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_152": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_153": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_154": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "HALO offline reward learning for mobile navigation"
+  },
+  "CoRL2025_156": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Self-supervised LED relative pose estimation"
+  },
+  "CoRL2025_157": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ImLPR LiDAR place recognition"
+  },
+  "CoRL2025_158": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Door(s) state occupancy entropy exploration in RL"
+  },
+  "CoRL2025_159": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_160": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_161": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_162": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ManipBench VLM low-level reasoning benchmark (no closed-loop policy rollout)"
+  },
+  "CoRL2025_165": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgbd_or_pc",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_166": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_167": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_168": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "UnPose zero-shot 6D object pose estimation"
+  },
+  "CoRL2025_169": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "WoMAP open-vocabulary object localization policy"
+  },
+  "CoRL2025_170": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_171": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_173": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgbd_or_pc",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_174": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CARE collision avoidance for visual navigation"
+  },
+  "CoRL2025_175": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Embrace Contacts whole-body humanoid ground contact locomotion"
+  },
+  "CoRL2025_176": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_179": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "SIREN multi-robot Gaussian Splatting map registration"
+  },
+  "CoRL2025_180": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ArtiPoint articulated object kinematic estimation"
+  },
+  "CoRL2025_181": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Decentralized MAV aerial cable-suspended load transport"
+  },
+  "CoRL2025_182": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_183": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_184": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_185": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "NeRD neural robot dynamics simulator"
+  },
+  "CoRL2025_186": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_187": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_188": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "GLOVER++ / HOVA-500K affordance prediction benchmark"
+  },
+  "CoRL2025_189": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_190": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_191": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "AnyPlace object placement pose prediction"
+  },
+  "CoRL2025_192": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "HEAD humanoid navigation, locomotion, and reaching from Aria"
+  },
+  "CoRL2025_193": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_196": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_197": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "TrackVLA embodied visual target tracking navigation"
+  },
+  "CoRL2025_198": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ToddlerBot open-source humanoid hardware platform"
+  },
+  "CoRL2025_199": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_200": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Conformal uncertainty crowd navigation"
+  },
+  "CoRL2025_201": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_202": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ComposableNav instruction-following navigation"
+  },
+  "CoRL2025_203": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_204": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "PicoPose RGB novel object 6D pose estimation"
+  },
+  "CoRL2025_205": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Soft gripper stiffness co-design via neural physics surrogate"
+  },
+  "CoRL2025_206": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "JM2D joint model-based/model-free diffusion trajectory planning"
+  },
+  "CoRL2025_207": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_208": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "UniTac2Pose visuotactile in-hand object pose estimation"
+  },
+  "CoRL2025_211": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_212": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Uncertainty-aware latent safety filter on world models"
+  },
+  "CoRL2025_213": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_214": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CLONE closed-loop whole-body humanoid teleoperation"
+  },
+  "CoRL2025_216": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_217": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_218": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "DiffusiveGRAIN legged robot sand avalanche locomotion"
+  },
+  "CoRL2025_219": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Articulate AnyMesh 3D articulated mesh generation"
+  },
+  "CoRL2025_220": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_221": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_222": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Bipedal balance control musculoskeletal simulations"
+  },
+  "CoRL2025_224": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "DG-MAP diffusion-guided multi-arm collision-free motion planning"
+  },
+  "CoRL2025_227": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Quadrupedal robot soccer MARL"
+  },
+  "CoRL2025_228": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_229": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ASIMOV semantic safety benchmark and constitutional text rules"
+  },
+  "CoRL2025_231": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+3d",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_232": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "PRISM distilling on-device SLMs for LLM task planning"
+  },
+  "CoRL2025_233": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "HyperMPC time-varying dynamics prediction for MPC"
+  },
+  "CoRL2025_234": {
+    "code": "E3_STATE_ONLY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Dynamics-compliant trajectory diffusion for payload constraints"
+  },
+  "CoRL2025_235": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_236": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "ParticleFormer 3D point cloud dynamics world model"
+  },
+  "CoRL2025_237": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_238": {
+    "code": "E4_SURVEY_THEORY_HARDWARE",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "TypeTele dexterous teleoperation type system"
+  },
+  "CoRL2025_239": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_240": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_241": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_242": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgbd_or_pc",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_243": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Enter the Mind Palace long-term active EQA"
+  },
+  "CoRL2025_244": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "Motion Blender Gaussian Splatting dynamic scene reconstruction"
+  },
+  "CoRL2025_245": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_246": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_247": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_248": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "GENNAV polygon segmentation for navigable regions"
+  },
+  "CoRL2025_249": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "NeuralSVCD swept volume collision detection"
+  },
+  "CoRL2025_251": {
+    "code": "E2_PERCEPTION_NO_POLICY",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "RME probabilistic dynamics mismatch estimation for impedance control"
+  },
+  "CoRL2025_253": {
+    "code": "E1_LOCOMOTION_NAV",
+    "modality": "n/a",
+    "is_benchmark_paper": false,
+    "rationale": "CaRL RL planning for autonomous driving"
+  },
+  "CoRL2025_254": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_255": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_256": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_257": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_258": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_259": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb+tactile_or_force",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_260": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  },
+  "CoRL2025_263": {
+    "code": "INCLUDE_STAGE2",
+    "modality": "rgb_or_vla",
+    "is_benchmark_paper": false,
+    "rationale": "Stage-1.5 abstract indicates visuomotor/manipulation policy or benchmark evaluation"
+  }
+}

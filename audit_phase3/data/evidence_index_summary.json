@@ -1,0 +1,106 @@
+{
+  "eligible_total": 207,
+  "pdfs_downloaded": 198,
+  "pdfs_unresolved": 9,
+  "venue_split": {
+    "CoRL2025": {
+      "eligible": 125,
+      "downloaded": 125,
+      "extracted_ok": 125
+    },
+    "NeurIPS2025": {
+      "eligible": 82,
+      "downloaded": 73,
+      "extracted_ok": 73
+    }
+  },
+  "extracted_ok": 198,
+  "extraction_errors": [],
+  "scanned_or_low_text_count": 0,
+  "scanned_or_low_text_papers": [],
+  "avg_pages": 22.84,
+  "avg_total_chars": 71755.6,
+  "avg_packet_bytes": 8584.6,
+  "max_packet_bytes": 12000,
+  "category_coverage": {
+    "BENCHMARKS_EVAL": 198,
+    "CROP_PREPROC": 182,
+    "BACKBONE_NORM_INIT": 186,
+    "BUDGET_SEEDS_STATS": 188,
+    "CODE_APPENDIX": 197
+  },
+  "unresolved_papers": [
+    {
+      "paper_id": "NeurIPS2025_117884",
+      "venue": "NeurIPS2025",
+      "title": "RAPID Hand: Robust, Affordable, Perception-Integrated, Dexterous Manipulation Platfrom for Embodied Intelligence",
+      "best_sim": 0.8108,
+      "best_candidate_title": "RAPID Hand: A Robust, Affordable, Perception-Integrated, Dexterous Manipulation Platform for Generalist Robot Autonomy",
+      "error": "openalex_skipped_after_429; arxiv_low_sim"
+    },
+    {
+      "paper_id": "NeurIPS2025_116918",
+      "venue": "NeurIPS2025",
+      "title": "Don’t Trade Off Safety: Diffusion Regularization for Constrained Offline RL",
+      "best_sim": 0.0,
+      "best_candidate_title": "",
+      "error": "openalex_skipped_after_429; arxiv_no_results"
+    },
+    {
+      "paper_id": "NeurIPS2025_116057",
+      "venue": "NeurIPS2025",
+      "title": "Uncertainty-aware Preference Alignment for Diffusion Policies",
+      "best_sim": 0.0,
+      "best_candidate_title": "",
+      "error": "openalex_skipped_after_429; arxiv_no_results"
+    },
+    {
+      "paper_id": "NeurIPS2025_116836",
+      "venue": "NeurIPS2025",
+      "title": "Less is More: an Attention-free Sequence Prediction Modeling for Offline Embodied Learning",
+      "best_sim": 0.3669,
+      "best_candidate_title": "Sampling Is All You Need on Modeling Long-Term User Behaviors for CTR Prediction",
+      "error": "openalex_skipped_after_429; arxiv_low_sim"
+    },
+    {
+      "paper_id": "NeurIPS2025_119072",
+      "venue": "NeurIPS2025",
+      "title": "DPAIL: Training Diffusion Policy for Adversarial Imitation Learning without Policy Optimization",
+      "best_sim": 0.0,
+      "best_candidate_title": "",
+      "error": "openalex_skipped_after_429; arxiv_no_results"
+    },
+    {
+      "paper_id": "NeurIPS2025_116092",
+      "venue": "NeurIPS2025",
+      "title": "InstructFlow: Adaptive Symbolic Constraint-Guided Code Generation for Long-Horizon Planning",
+      "best_sim": 0.0,
+      "best_candidate_title": "",
+      "error": "openalex_skipped_after_429; arxiv_no_results"
+    },
+    {
+      "paper_id": "NeurIPS2025_116060",
+      "venue": "NeurIPS2025",
+      "title": "Dynamic Test-Time Compute Scaling in Control Policy: Difficulty-Aware Stochastic Interpolant Policy",
+      "best_sim": 0.7708,
+      "best_candidate_title": "DASIP: Dynamic Test-Time Compute Scaling for Robot Control with Stochastic Interpolant Policies",
+      "error": "openalex_skipped_after_429; arxiv_low_sim"
+    },
+    {
+      "paper_id": "NeurIPS2025_119630",
+      "venue": "NeurIPS2025",
+      "title": "Enhancing LLM Planning for Robotics Manipulation through Hierarchical Procedural Knowledge Graphs",
+      "best_sim": 0.0,
+      "best_candidate_title": "",
+      "error": "openalex_skipped_after_429; arxiv_no_results"
+    },
+    {
+      "paper_id": "NeurIPS2025_120199",
+      "venue": "NeurIPS2025",
+      "title": "ChatVLA-2: Vision-Language-Action Model with Open-World Reasoning",
+      "best_sim": 0.0,
+      "best_candidate_title": "",
+      "error": "openalex_skipped_after_429; arxiv_no_results"
+    }
+  ]
+}

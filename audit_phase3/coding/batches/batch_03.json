@@ -1,0 +1,146 @@
+[
+  {
+    "paper_id": "NeurIPS2025_116674",
+    "venue": "NeurIPS2025",
+    "title": "Exploring the Limits of Vision-Language-Action Manipulation in Cross-task Generalization",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116674.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116674.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_116620",
+    "venue": "NeurIPS2025",
+    "title": "Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116620.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116620.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_117768",
+    "venue": "NeurIPS2025",
+    "title": "VideoVLA: Video Generators Can Be Generalizable Robot Manipulators",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117768.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117768.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115842",
+    "venue": "NeurIPS2025",
+    "title": "What Can RL Bring to VLA Generalization? An Empirical Study",
+    "page_count": 24,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115842.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115842.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115166",
+    "venue": "NeurIPS2025",
+    "title": "4D-VLA:  Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration",
+    "page_count": 17,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115166.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115166.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_119037",
+    "venue": "NeurIPS2025",
+    "title": "Latent Policy Barrier: Learning Robust Visuomotor Policies by Staying In-Distribution",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119037.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119037.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115042",
+    "venue": "NeurIPS2025",
+    "title": "RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115042.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115042.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_117303",
+    "venue": "NeurIPS2025",
+    "title": "DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation",
+    "page_count": 23,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117303.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117303.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115268",
+    "venue": "NeurIPS2025",
+    "title": "Token Bottleneck: One Token to Remember Dynamics",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115268.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115268.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_119092",
+    "venue": "NeurIPS2025",
+    "title": "Predictive Preference Learning from Human Interventions",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119092.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119092.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_121650",
+    "venue": "NeurIPS2025",
+    "title": "SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing",
+    "page_count": 23,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_121650.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_121650.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_116823",
+    "venue": "NeurIPS2025",
+    "title": "BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models",
+    "page_count": 32,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116823.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116823.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_118226",
+    "venue": "NeurIPS2025",
+    "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
+    "page_count": 30,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118226.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118226.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115779",
+    "venue": "NeurIPS2025",
+    "title": "BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115779.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115779.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_118633",
+    "venue": "NeurIPS2025",
+    "title": "Self-Improving Embodied Foundation Models",
+    "page_count": 29,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118633.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118633.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_115477",
+    "venue": "NeurIPS2025",
+    "title": "Generalizable Domain Adaptation for Sim-and-Real Policy Co-Training",
+    "page_count": 29,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115477.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115477.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_117675",
+    "venue": "NeurIPS2025",
+    "title": "RobotSmith: Generative Robotic Tool Design for Acquisition of Complex Manipulation Skills",
+    "page_count": 22,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117675.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117675.json"
+  },
+  {
+    "paper_id": "NeurIPS2025_121800",
+    "venue": "NeurIPS2025",
+    "title": "LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents",
+    "page_count": 30,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_121800.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_121800.json"
+  }
+]

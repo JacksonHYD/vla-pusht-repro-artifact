@@ -1,0 +1,31 @@
+% ADJUDICATED FINAL (100% (198/198) blindly double-coded and adjudicated)
+\begin{table}[t]
+\centering
+\caption{Adjudicated reporting completeness across $n=148$ included visuomotor manipulation papers from NeurIPS 2025 ($n=55$) and CoRL 2025 ($n=93$); two-sided Fisher exact $p$.}
+\label{tab:literature_audit_3b}
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lcccc}
+\toprule
+Reporting Indicator & Overall ($n=148$) & NeurIPS 2025 ($n=55$) & CoRL 2025 ($n=93$) & Fisher $p$ \\
+\midrule
+Crop/aug: exact spatial spec (\texttt{yes\_exact}) & 28/148 (18.9\%) & 8/55 (14.5\%) & 20/93 (21.5\%) & 0.386 \\
+Crop/aug: omitted (\texttt{no}) & 38/148 (25.7\%) & 15/55 (27.3\%) & 23/93 (24.7\%) & 0.846 \\
+Visual backbone init \& norm (\texttt{init\_and\_norm}) & 8/148 (5.4\%) & 3/55 (5.5\%) & 5/93 (5.4\%) & 1.000 \\
+Visual backbone norm explicit (\texttt{any\_norm}) & 10/148 (6.8\%) & 3/55 (5.5\%) & 7/93 (7.5\%) & 0.745 \\
+Compute: proposed steps \& batch & 62/148 (41.9\%) & 33/55 (60.0\%) & 29/93 (31.2\%) & 0.0010 \\
+Compute: proposed \& baselines (\texttt{steps\_and\_batch}) & 27/148 (18.2\%) & 9/55 (16.4\%) & 18/93 (19.4\%) & 0.826 \\
+Distinct training seeds $\ge 2$ & 36/148 (24.3\%) & 15/55 (27.3\%) & 21/93 (22.6\%) & 0.556 \\
+Success-rate uncertainty or test reported & 62/148 (41.9\%) & 29/55 (52.7\%) & 33/93 (35.5\%) & 0.057 \\
+Formal hypothesis test reported (\texttt{paired\_test}) & 5/148 (3.4\%) & 0/55 (0.0\%) & 5/93 (5.4\%) & 0.158 \\
+Eval episodes per task $>50$ (\texttt{eval\_ep\_gt50\_any}) & 30/148 (20.3\%) & 11/55 (20.0\%) & 19/93 (20.4\%) & 1.000 \\
+Eval episodes per task $\le 20$ min (\texttt{eval\_ep\_le20\_min}) & 108/148 (73.0\%) & 33/55 (60.0\%) & 75/93 (80.6\%) & 0.008 \\
+\midrule
+Public code verified (direct or via project page) & 64/148 (43.2\%) & 32/55 (58.2\%) & 32/93 (34.4\%) & 0.006 \\
+Direct code repo URL printed in PDF & 25/148 (16.9\%) & 21/55 (38.2\%) & 4/93 (4.3\%) & $1.9\times 10^{-7}$ \\
+Any code or project page URL in PDF & 128/148 (86.5\%) & 48/55 (87.3\%) & 80/93 (86.0\%) & 1.000 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\raggedright\scriptsize Notes: Stage-2 screen evaluated $N=207$ candidates ($82$ NeurIPS, $125$ CoRL): $148$ \texttt{INCLUDE}, $34$ \texttt{E3\_STATE\_ONLY}, $12$ \texttt{E2\_PERCEPTION\_NO\_POLICY}, $3$ \texttt{E4\_SURVEY\_THEORY\_HARDWARE}, $1$ \texttt{E1\_LOCOMOTION\_NAV}, and $9$ NeurIPS \texttt{E5\_NO\_PDF}. Based on 100% (198/198) blindly double-coded and adjudicated across two independent model families.
+\end{table}

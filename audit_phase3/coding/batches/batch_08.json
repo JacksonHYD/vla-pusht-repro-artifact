@@ -1,0 +1,170 @@
+[
+  {
+    "paper_id": "CoRL2025_132",
+    "venue": "CoRL2025",
+    "title": "AgentWorld: An Interactive Simulation Platform for Scene Construction and Mobile Robotic Manipulation",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_132.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_132.json"
+  },
+  {
+    "paper_id": "CoRL2025_135",
+    "venue": "CoRL2025",
+    "title": "Generative Visual Foresight Meets Task-Agnostic Pose Estimation in Robotic Table-top Manipulation",
+    "page_count": 24,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_135.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_135.json"
+  },
+  {
+    "paper_id": "CoRL2025_136",
+    "venue": "CoRL2025",
+    "title": "Text2Touch: Tactile In-Hand Manipulation with LLM-Designed Reward Functions",
+    "page_count": 41,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_136.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_136.json"
+  },
+  {
+    "paper_id": "CoRL2025_137",
+    "venue": "CoRL2025",
+    "title": "Humanoid Policy Human Policy",
+    "page_count": 19,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_137.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_137.json"
+  },
+  {
+    "paper_id": "CoRL2025_138",
+    "venue": "CoRL2025",
+    "title": "CUPID: Curating Data your Robot Loves with Influence Functions",
+    "page_count": 26,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_138.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_138.json"
+  },
+  {
+    "paper_id": "CoRL2025_139",
+    "venue": "CoRL2025",
+    "title": "MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_139.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_139.json"
+  },
+  {
+    "paper_id": "CoRL2025_141",
+    "venue": "CoRL2025",
+    "title": "SLAC: Simulation-Pretrained Latent Action Space for Whole-Body Real-World RL",
+    "page_count": 17,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_141.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_141.json"
+  },
+  {
+    "paper_id": "CoRL2025_143",
+    "venue": "CoRL2025",
+    "title": "Poke and Strike: Learning Task-Informed Exploration Policies",
+    "page_count": 27,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_143.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_143.json"
+  },
+  {
+    "paper_id": "CoRL2025_144",
+    "venue": "CoRL2025",
+    "title": "Robust Dexterous Grasping of General Objects",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_144.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_144.json"
+  },
+  {
+    "paper_id": "CoRL2025_146",
+    "venue": "CoRL2025",
+    "title": "FastUMI: A Scalable and Hardware-Independent Universal Manipulation Interface with Dataset",
+    "page_count": 25,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_146.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_146.json"
+  },
+  {
+    "paper_id": "CoRL2025_147",
+    "venue": "CoRL2025",
+    "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_147.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_147.json"
+  },
+  {
+    "paper_id": "CoRL2025_151",
+    "venue": "CoRL2025",
+    "title": "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models",
+    "page_count": 18,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_151.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_151.json"
+  },
+  {
+    "paper_id": "CoRL2025_152",
+    "venue": "CoRL2025",
+    "title": "SafeBimanual: Diffusion-based trajectory optimization for safe bimanual manipulation",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_152.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_152.json"
+  },
+  {
+    "paper_id": "CoRL2025_153",
+    "venue": "CoRL2025",
+    "title": "Shortcut Learning in Generalist Robot Policies: The Role of Dataset Diversity and Fragmentation",
+    "page_count": 28,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_153.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_153.json"
+  },
+  {
+    "paper_id": "CoRL2025_159",
+    "venue": "CoRL2025",
+    "title": "Fast Flow-based Visuomotor Policies via Conditional Optimal Transport Couplings",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_159.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_159.json"
+  },
+  {
+    "paper_id": "CoRL2025_160",
+    "venue": "CoRL2025",
+    "title": "DiWA: Diffusion Policy Adaptation with World Models",
+    "page_count": 23,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_160.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_160.json"
+  },
+  {
+    "paper_id": "CoRL2025_161",
+    "venue": "CoRL2025",
+    "title": "SimShear: Sim-to-Real Shear-based Tactile Servoing",
+    "page_count": 12,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_161.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_161.json"
+  },
+  {
+    "paper_id": "CoRL2025_165",
+    "venue": "CoRL2025",
+    "title": "Mobi-$\\pi$: Mobilizing Your Robot Learning Policy",
+    "page_count": 21,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_165.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_165.json"
+  },
+  {
+    "paper_id": "CoRL2025_166",
+    "venue": "CoRL2025",
+    "title": "RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation",
+    "page_count": 32,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_166.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_166.json"
+  },
+  {
+    "paper_id": "CoRL2025_167",
+    "venue": "CoRL2025",
+    "title": "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation",
+    "page_count": 20,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_167.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_167.json"
+  },
+  {
+    "paper_id": "CoRL2025_170",
+    "venue": "CoRL2025",
+    "title": "Constraint-Preserving Data Generation for One-Shot Visuomotor Policy Generalization",
+    "page_count": 16,
+    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_170.txt",
+    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_170.json"
+  }
+]

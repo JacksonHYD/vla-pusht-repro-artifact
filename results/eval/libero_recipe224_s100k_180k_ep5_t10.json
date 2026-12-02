@@ -1,0 +1,546 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_10",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "done_steps": [
+          520,
+          520,
+          235,
+          520,
+          520
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 1,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "done_steps": [
+          509,
+          302,
+          520,
+          376,
+          235
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 2,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "done_steps": [
+          268,
+          251,
+          252,
+          520,
+          520
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 3,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "done_steps": [
+          240,
+          208,
+          286,
+          193,
+          231
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 4,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "done_steps": [
+          520,
+          520,
+          216,
+          520,
+          520
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 5,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "done_steps": [
+          205,
+          186,
+          170,
+          165,
+          138
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 6,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "done_steps": [
+          199,
+          520,
+          520,
+          207,
+          520
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 7,
+      "metrics": {
+        "sum_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_rewards": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "successes": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "done_steps": [
+          239,
+          362,
+          315,
+          520,
+          520
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 8,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "max_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "successes": [
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "done_steps": [
+          520,
+          520,
+          352,
+          520,
+          381
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    },
+    {
+      "task_group": "libero_10",
+      "task_id": 9,
+      "metrics": {
+        "sum_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max_rewards": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "successes": [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        "done_steps": [
+          520,
+          520,
+          433,
+          230,
+          520
+        ],
+        "video_paths": [
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_0.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_1.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_2.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_3.mp4",
+          "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_4.mp4"
+        ],
+        "predicted_video_paths": []
+      }
+    }
+  ],
+  "per_group": {
+    "libero_10": {
+      "avg_sum_reward": 0.56,
+      "avg_max_reward": 0.56,
+      "pc_success": 56.00000000000001,
+      "n_episodes": 50,
+      "video_paths": [
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_4.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_0.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_1.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_2.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_3.mp4",
+        "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_4.mp4"
+      ],
+      "predicted_video_paths": []
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 0.56,
+    "avg_max_reward": 0.56,
+    "pc_success": 56.00000000000001,
+    "n_episodes": 50,
+    "eval_s": 4303.69936466217,
+    "eval_ep_s": 86.07398730754852,
+    "video_paths": [
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_0/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_1/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_2/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_3/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_4/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_5/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_6/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_7/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_8/eval_episode_4.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_0.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_1.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_2.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_3.mp4",
+      "/mnt/f/vla/outputs/eval/libero_recipe224_s100k_180k_ep5_t10/videos/libero_10_9/eval_episode_4.mp4"
+    ],
+    "predicted_video_paths": []
+  }
+}
