@@ -78,16 +78,21 @@
 
 \maketitle
 
-\begin{abstract}
-On PushT, Diffusion Policy reaches 33.8\% success under LeRobot v0.6.1 policy defaults (batch~64, 120k steps) and 65.2\% after restoring published cropping and backbone settings, matching the 65.4\% reference and its 64.5\% deterministically re-evaluated 175k checkpoint. A $2\times2$ factorial (five training seeds/cell, 200 shared initial states) isolates random cropping (\texttt{crop\_shape=[84,84]}) from GroupNorm with random initialization. Cropping alone raises mean success from 33.8\% to 58.0\% ($+24.2$ pp; Welch 95\% CI $[+16.1,+32.3]$), whereas GroupNorm+scratch lowers success by $-9.0$ pp uncropped ($p=0.022$) and shifts it by $+7.2$ pp cropped ($p=0.088$), yielding a $+16.2$ pp interaction (Welch $p=0.0039$, $[+6.2,+26.2]$; seed-bootstrap $[+8.1,+24.2]$; four matched blocks $+16.4\pm4.5$ pp). At seed 100k, BatchNorm+scratch jumps 20.0\%$\rightarrow$60.0\% with cropping, attributing that seed's interaction primarily to random init ($+18.0$ pp, $p=0.0051$) over GroupNorm ($-5.0$ pp, $p=0.48$), while fixed center cropping (37.5\%) isolates spatial jitter ($p=1.1\times10^{-5}$). On LIBERO-10 at 60k steps ($\approx 3.5$ vs.\ $\approx 299$ epochs on PushT), an area-matched recipe reverses to $-37.0$ pp (33.0\% vs.\ 70.0\%), and still trails at 180k ($-24.0$ pp: 56.0\% vs.\ 80.0\%, $p=0.0042$). Checkpoint sweeps, 11 ACT blocks ($\pm 6.0$ pp SD vs.\ $\pm 6.2$ pp binomial), a single-seed VQ-BeT $2\times2$ ($+15.5$ pp at 200k, $p=0.012$; flipping DP vs.\ VQ-BeT from 33.0\% vs.\ 46.0\%, $p=0.0095$, to 63.5\% vs.\ 53.0\%, $p=0.028$; checkpoint DiD $+23.5$ pp, $[+11.0,+36.0]$), a five-codebase audit, and a double-coded audit of 148 NeurIPS/CoRL~2025 papers ($N=207$ screened; 198 PDFs across two LLM families) document pervasive static default divergences and disclosure omissions under our rubric (without measuring performance loss externally): 5.4\% report visual init and norm, 18.9\% exact crop/aug, 18.2\% matched compute, 24.3\% $\ge 2$ seeds, 3.4\% tests, and 73.0\% $\le 20$ episodes on some task---with VLA/VLM lagging Diffusion/Flow on exact crop (6.1\% vs.\ 29.0\%, Holm $p=0.023$) and $\ge 2$ seeds (8.2\% vs.\ 32.3\%, Holm $p=0.021$), alongside exploratory gaps on visual norm (0.0\% vs.\ 11.3\%, Holm $p=0.119$) and $>50$ episodes (12.2\% vs.\ 29.0\%, Holm $p=0.230$).
-\end{abstract}
-
-\begin{figure}[t]
+\ifdefined\linenumbers\nolinenumbers\fi
+\par\vspace{-12pt}
+\noindent\begin{minipage}{\linewidth}
 \centering
 \includegraphics[width=\linewidth]{figs/fig1_divergence.pdf}
-\caption{\textbf{Identical initial states diverge silently under valid library configurations.} Rollouts from episode~1 of the paired 200-episode PushT evaluation ($384\times384$ raw renders at 0/25/50/75/100\% episode duration). With the published recipe (\textbf{top}), Diffusion Policy solves the task in 272 steps; with LeRobot v0.6.1 defaults (\textbf{bottom}), training finishes without warning to a lower training loss yet fails to complete alignment before the 300-step timeout.}
+\vspace{-6pt}
+\captionof{figure}{\textbf{Valid defaults diverge silently, reverse across benchmarks, and flip rankings.} \textbf{a,} PushT ep.~1 (0/50/100\%): full recipe finishes in 272 steps while defaults time out at 300. \textbf{b,} LIBERO-10 180k (Task~2, ep.~3): the same shift tips the pot aside at 520 steps while defaults succeed in 240. \textbf{c,} PushT ($+31.4$ pp) vs.\ LIBERO-10 ($-37.0$/$-24.0$ pp, \textbf{top}); aligning PushT's three visual fields flips DP vs.\ VQ-BeT ($33.0\%$ vs.\ $46.0\% \rightarrow 63.5\%$ vs.\ $53.0\%$, DiD $+23.5$ pp, \textbf{bottom}).}
 \label{fig:divergence}
-\end{figure}
+\end{minipage}\par
+\vspace{-2pt}
+\ifdefined\linenumbers\linenumbers\fi
+
+\begin{abstract}
+On PushT, Diffusion Policy (DP) reaches 33.8\% under LeRobot v0.6.1 policy defaults (batch~64, 120k steps) and 65.2\% restored (matching the 65.4\% reference and 64.5\% re-evaluated 175k checkpoint). A five-seed/cell $2\times2$ ($n=200$ paired states) isolates random cropping (\texttt{crop\_shape=[84,84]}, $+24.2$ pp alone, $[+16.1,+32.3]$) from GroupNorm+scratch ($-9.0$ pp uncropped, $p=0.022$; $+7.2$ pp cropped, $p=0.088$), yielding a $+16.2$ pp interaction (Welch $p=0.0039$, $[+6.2,+26.2]$; bootstrap $[+8.1,+24.2]$; four matched blocks $+16.4\pm4.5$ pp). At seed 100k, BatchNorm+scratch ($+40.0$ pp cropped) points to random init ($+18.0$ pp, $p=0.0051$) over GroupNorm ($-5.0$ pp, $p=0.48$), while center cropping (37.5\%) isolates spatial jitter ($p=1.1\times10^{-5}$). On LIBERO-10, an area-matched recipe reverses to $-37.0$ pp at 60k steps (2 seeds: 33.0\% vs.\ 70.0\%) and $-24.0$ pp at 180k (56.0\% vs.\ 80.0\%, $p=0.0042$). Budget sweeps, 11 ACT blocks ($\pm6.0$ pp SD), a single-seed VQ-BeT $2\times2$ ($+15.5$ pp at 200k, $p=0.012$; flipping DP vs.\ VQ-BeT from 33.0\% vs.\ 46.0\%, $p=0.0095$, to 63.5\% vs.\ 53.0\%, $p=0.028$; DiD $+23.5$ pp), five codebases, and 148 double-coded NeurIPS/CoRL~2025 papers ($N=207$ screened, 198 PDFs) document pervasive static default drift and disclosure gaps under our rubric (5.4\% visual init+norm, 18.9\% exact crop, 18.2\% matched compute, 24.3\% $\ge2$ seeds, 3.4\% tests, 73.0\% $\le20$ ep.; VLA/VLM lagging Diffusion/Flow on crop Holm $p=0.023$ and seeds $p=0.021$, nominal norm/ep.\ Holm $0.119/0.230$).
+\end{abstract}
 
 \section{Introduction}
 
