@@ -11,9 +11,10 @@ Configuration, Compute, and Sampling in Robot Learning Benchmarks"*.
 |---|---|
 | `paper/` | manuscript source (`main.tex`), compiled PDF (`main.pdf`), anonymizer (`make_anonymous.py`), and figures |
 | `audit_phase3/` | Phase 3A five-codebase source-default audit (`library_defaults.csv`, `sources/provenance.json`) and Phase 3B 100% double-coded NeurIPS 2025 + CoRL 2025 literature audit (`PROTOCOL.md`, raw blind codings, `kappa_hydrogen_vs_sol.json`, 484-row `adjudication_hydrogen_vs_sol_resolved.csv`, `adjudicated_all207.csv`, `adjudicated_included.csv`, and figure/table build scripts; third-party PDFs excluded for copyright) |
-| `results/eval/` | `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every PushT and LIBERO-10 evaluation reported in the paper |
+| `results/eval/` | `eval_info.json` files — per-episode `successes`, `max_rewards`, `done_steps` for every PushT (DP, ACT, SmolVLA, VQ-BeT) and LIBERO-10 evaluation reported in the paper |
 | `patches/` | four source patches against LeRobot `7e241bd6`, without which the numbers are not reproducible |
-| `scripts/` | training, evaluation and statistics scripts |
+| `scripts/` | training, evaluation, statistics, offline table verification, audit CLI, and anonymous supplement packaging scripts |
+| `tests/` | unit and artifact integration tests for `scripts/repro_audit.py` |
 | `训练结果汇总.md` | the consolidated result tables |
 | `噪声地板表.md` | the evaluation noise-floor analysis |
 
@@ -124,6 +125,24 @@ interval for the interaction.
 
 Every evaluation writes `outputs/eval/<tag>/eval_info.json`; `scripts/eval_stat.py`
 prints a one-line summary for a given run.
+
+### Offline verification, audit CLI, and anonymous supplement
+
+```bash
+# 1. Pure-stdlib offline recomputation & assertion of PushT DP 2x2, LIBERO-10 (60k & 180k),
+#    PushT VQ-BeT 2x2 + DP/VQ-BeT reversal, and Phase 3B 148-paper audit tables
+python scripts/rebuild_tables_from_artifact.py
+
+# 2. Pure-stdlib audit CLI (config diff, deterministic eval check, paired McNemar/Wilson/bootstrap comparison)
+python scripts/repro_audit.py diff-config <config_a.json> <config_b.json>
+python scripts/repro_audit.py check-det <eval_a.json> [<eval_b.json>]
+python scripts/repro_audit.py compare <eval_a.json> <eval_b.json> [--json]
+python -m unittest discover -s tests -v
+
+# 3. Build a double-blind supplementary ZIP, scan all bundled members (names, raw/wide bytes,
+#    JSON unicode escapes) for identity/local-path tokens, and verify offline table rebuild in a temp dir
+python scripts/build_anonymous_supplement.py --out /tmp/anonymous_supplement.zip --verify-extract
+```
 
 ## Note on the patches
 
