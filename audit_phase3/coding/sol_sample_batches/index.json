@@ -13,8 +13,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_01.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_01.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_sample_batches\\sol_batch_01.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_01.jsonl",
       "paper_ids": [
         "NeurIPS2025_116644",
         "NeurIPS2025_116965",
@@ -39,8 +39,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_02.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_02.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_sample_batches\\sol_batch_02.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_02.jsonl",
       "paper_ids": [
         "NeurIPS2025_117768",
         "NeurIPS2025_115842",
@@ -64,8 +64,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_03.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_03.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_sample_batches\\sol_batch_03.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_03.jsonl",
       "paper_ids": [
         "CoRL2025_001",
         "CoRL2025_002",
@@ -92,8 +92,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_04.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_04.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_sample_batches\\sol_batch_04.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_04.jsonl",
       "paper_ids": [
         "CoRL2025_096",
         "CoRL2025_098",
@@ -120,8 +120,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_sample_batches\\sol_batch_05.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_05.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_sample_batches\\sol_batch_05.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_05.jsonl",
       "paper_ids": [
         "CoRL2025_167",
         "CoRL2025_176",

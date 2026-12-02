@@ -12,8 +12,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_06.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_06.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_06.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_06.jsonl",
       "paper_ids": [
         "NeurIPS2025_121865",
         "NeurIPS2025_120169",
@@ -38,8 +38,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_07.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_07.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_07.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_07.jsonl",
       "paper_ids": [
         "NeurIPS2025_116985",
         "NeurIPS2025_116531",
@@ -64,8 +64,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_08.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_08.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_08.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_08.jsonl",
       "paper_ids": [
         "NeurIPS2025_118633",
         "NeurIPS2025_121800",
@@ -89,8 +89,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_09.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_09.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_09.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_09.jsonl",
       "paper_ids": [
         "CoRL2025_005",
         "CoRL2025_010",
@@ -119,8 +119,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_10.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_10.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_10.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_10.jsonl",
       "paper_ids": [
         "CoRL2025_053",
         "CoRL2025_081",
@@ -149,8 +149,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_11.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_11.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_11.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_11.jsonl",
       "paper_ids": [
         "CoRL2025_136",
         "CoRL2025_139",
@@ -179,8 +179,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\sol_remaining_batches\\sol_batch_12.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\sol\\sol_batch_12.jsonl",
+      "batch_file": "audit_phase3/coding\\sol_remaining_batches\\sol_batch_12.json",
+      "output_jsonl": "audit_phase3/coding\\sol\\sol_batch_12.jsonl",
       "paper_ids": [
         "CoRL2025_207",
         "CoRL2025_213",

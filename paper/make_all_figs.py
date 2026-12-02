@@ -30,7 +30,7 @@ from matplotlib.transforms import ScaledTranslation
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-EVAL_DIR = ROOT / "outputs" / "eval"
+EVAL_DIR = (ROOT / "outputs" / "eval") if (ROOT / "outputs" / "eval").is_dir() else (ROOT / "results" / "eval")
 PAPER_DIR = Path(__file__).resolve().parent
 FIG_DIR = PAPER_DIR / "figs"
 EFFECTS_PATH = FIG_DIR / "effects.json"

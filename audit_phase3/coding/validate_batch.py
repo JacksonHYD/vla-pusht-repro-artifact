@@ -10,7 +10,7 @@ import pathlib
 import re
 import sys
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 CODING_DIR = ROOT / "coding"
 BATCH_DIR = CODING_DIR / "batches"
 

@@ -13,7 +13,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.stats import fisher_exact
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 CODING_DIR = ROOT / "coding"
 OUT_DIR = ROOT / "paper_drafts"
 

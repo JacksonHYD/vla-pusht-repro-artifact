@@ -4,135 +4,135 @@
     "venue": "CoRL2025",
     "title": "Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_096.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_096.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_096.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_096.json"
   },
   {
     "paper_id": "CoRL2025_098",
     "venue": "CoRL2025",
     "title": "Learn from What We HAVE: History-Aware VErifier that Reasons about Past Interactions Online",
     "page_count": 30,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_098.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_098.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_098.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_098.json"
   },
   {
     "paper_id": "CoRL2025_100",
     "venue": "CoRL2025",
     "title": "MEReQ: Max-Ent Residual-Q Inverse RL for Sample-Efficient Alignment from Intervention",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_100.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_100.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_100.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_100.json"
   },
   {
     "paper_id": "CoRL2025_105",
     "venue": "CoRL2025",
     "title": "Enabling Long(er) Horizon Imitation for Manipulation Tasks by Modeling Subgoal Transitions",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_105.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_105.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_105.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_105.json"
   },
   {
     "paper_id": "CoRL2025_111",
     "venue": "CoRL2025",
     "title": "3DS-VLA: A 3D Spatial-Aware Vision Language Action Model for Robust Multi-Task Manipulation",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_111.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_111.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_111.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_111.json"
   },
   {
     "paper_id": "CoRL2025_114",
     "venue": "CoRL2025",
     "title": "AimBot: A Simple Auxiliary Visual Cue to Enhance Spatial Awareness of Visuomotor Policies",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_114.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_114.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_114.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_114.json"
   },
   {
     "paper_id": "CoRL2025_115",
     "venue": "CoRL2025",
     "title": "Latent Adaptive Planner for Dynamic Manipulation",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_115.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_115.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_115.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_115.json"
   },
   {
     "paper_id": "CoRL2025_119",
     "venue": "CoRL2025",
     "title": "Few-Shot Neuro-Symbolic Imitation Learning for Long-Horizon Planning and Acting",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_119.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_119.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_119.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_119.json"
   },
   {
     "paper_id": "CoRL2025_125",
     "venue": "CoRL2025",
     "title": "ARCH: Hierarchical Hybrid Learning for Long-Horizon Contact-Rich Robotic Assembly",
     "page_count": 15,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_125.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_125.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_125.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_125.json"
   },
   {
     "paper_id": "CoRL2025_131",
     "venue": "CoRL2025",
     "title": "Mechanistic Interpretability for Steering Vision-Language-Action Models",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_131.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_131.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_131.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_131.json"
   },
   {
     "paper_id": "CoRL2025_137",
     "venue": "CoRL2025",
     "title": "Humanoid Policy Human Policy",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_137.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_137.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_137.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_137.json"
   },
   {
     "paper_id": "CoRL2025_138",
     "venue": "CoRL2025",
     "title": "CUPID: Curating Data your Robot Loves with Influence Functions",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_138.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_138.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_138.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_138.json"
   },
   {
     "paper_id": "CoRL2025_143",
     "venue": "CoRL2025",
     "title": "Poke and Strike: Learning Task-Informed Exploration Policies",
     "page_count": 27,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_143.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_143.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_143.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_143.json"
   },
   {
     "paper_id": "CoRL2025_144",
     "venue": "CoRL2025",
     "title": "Robust Dexterous Grasping of General Objects",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_144.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_144.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_144.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_144.json"
   },
   {
     "paper_id": "CoRL2025_147",
     "venue": "CoRL2025",
     "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_147.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_147.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_147.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_147.json"
   },
   {
     "paper_id": "CoRL2025_152",
     "venue": "CoRL2025",
     "title": "SafeBimanual: Diffusion-based trajectory optimization for safe bimanual manipulation",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_152.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_152.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_152.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_152.json"
   },
   {
     "paper_id": "CoRL2025_166",
     "venue": "CoRL2025",
     "title": "RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation",
     "page_count": 32,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_166.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_166.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_166.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_166.json"
   }
 ]

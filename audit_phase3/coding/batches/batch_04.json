@@ -4,143 +4,143 @@
     "venue": "NeurIPS2025",
     "title": "CogVLA: Cognition-Aligned Vision-Language-Action Models via Instruction-Driven Routing & Sparsification",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119023.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119023.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119023.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119023.json"
   },
   {
     "paper_id": "NeurIPS2025_117261",
     "venue": "NeurIPS2025",
     "title": "$\\textit{Hyper-GoalNet}$: Goal-Conditioned Manipulation Policy Learning with HyperNetworks",
     "page_count": 25,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117261.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117261.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117261.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117261.json"
   },
   {
     "paper_id": "NeurIPS2025_116373",
     "venue": "NeurIPS2025",
     "title": "3D Equivariant Visuomotor Policy Learning via Spherical Projection",
     "page_count": 24,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116373.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116373.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116373.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116373.json"
   },
   {
     "paper_id": "NeurIPS2025_118368",
     "venue": "NeurIPS2025",
     "title": "ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks",
     "page_count": 40,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118368.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118368.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118368.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118368.json"
   },
   {
     "paper_id": "NeurIPS2025_119658",
     "venue": "NeurIPS2025",
     "title": "Pretraining a Shared Q-Network for Data-Efficient Offline Reinforcement Learning",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119658.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119658.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119658.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119658.json"
   },
   {
     "paper_id": "NeurIPS2025_116719",
     "venue": "NeurIPS2025",
     "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned Reinforcement Learning",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116719.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116719.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116719.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116719.json"
   },
   {
     "paper_id": "NeurIPS2025_117515",
     "venue": "NeurIPS2025",
     "title": "DynaGuide: Steering Diffusion Polices with Active Dynamic Guidance",
     "page_count": 30,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117515.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117515.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117515.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117515.json"
   },
   {
     "paper_id": "NeurIPS2025_117499",
     "venue": "NeurIPS2025",
     "title": "Reinforcement Learning with Action Chunking",
     "page_count": 29,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117499.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117499.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117499.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117499.json"
   },
   {
     "paper_id": "NeurIPS2025_118635",
     "venue": "NeurIPS2025",
     "title": "Ground-Compose-Reinforce: Grounding Language in Agentic Behaviours using Limited Data",
     "page_count": 36,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118635.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118635.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118635.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118635.json"
   },
   {
     "paper_id": "NeurIPS2025_119355",
     "venue": "NeurIPS2025",
     "title": "GoalLadder: Incremental Goal Discovery with Vision-Language Models",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119355.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119355.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119355.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119355.json"
   },
   {
     "paper_id": "NeurIPS2025_117949",
     "venue": "NeurIPS2025",
     "title": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
     "page_count": 15,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117949.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117949.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117949.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117949.json"
   },
   {
     "paper_id": "NeurIPS2025_116908",
     "venue": "NeurIPS2025",
     "title": "OSVI-WM: One-Shot Visual Imitation for Unseen Tasks using World-Model-Guided Trajectory Generation",
     "page_count": 24,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116908.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116908.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116908.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116908.json"
   },
   {
     "paper_id": "NeurIPS2025_120127",
     "venue": "NeurIPS2025",
     "title": "$\\textit{HiMaCon:}$ Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data",
     "page_count": 38,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_120127.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_120127.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_120127.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_120127.json"
   },
   {
     "paper_id": "NeurIPS2025_117673",
     "venue": "NeurIPS2025",
     "title": "Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning",
     "page_count": 25,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117673.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117673.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117673.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117673.json"
   },
   {
     "paper_id": "NeurIPS2025_118407",
     "venue": "NeurIPS2025",
     "title": "FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens",
     "page_count": 34,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118407.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118407.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118407.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118407.json"
   },
   {
     "paper_id": "NeurIPS2025_119507",
     "venue": "NeurIPS2025",
     "title": "Text-to-Decision Agent: Offline Meta-Reinforcement Learning from Natural Language Supervision",
     "page_count": 32,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119507.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119507.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119507.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119507.json"
   },
   {
     "paper_id": "NeurIPS2025_115408",
     "venue": "NeurIPS2025",
     "title": "OWMM-Agent: Open World Mobile Manipulation With Multi-modal Agentic Data Synthesis",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115408.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115408.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_115408.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_115408.json"
   },
   {
     "paper_id": "NeurIPS2025_121645",
     "venue": "NeurIPS2025",
     "title": "SonoGym: High Performance Simulation for Challenging Surgical Tasks with Robotic Ultrasound",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_121645.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_121645.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_121645.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_121645.json"
   }
 ]

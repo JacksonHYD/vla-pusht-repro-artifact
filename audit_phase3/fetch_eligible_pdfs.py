@@ -23,7 +23,7 @@ import xml.etree.ElementTree as ET
 
 import fitz  # PyMuPDF
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent
 POOL_CSV = ROOT / "data" / "stage2_eligible_pool.csv"
 MANIFEST_JSON = ROOT / "data" / "pdf_download_manifest.json"
 MANIFEST_CSV = ROOT / "data" / "pdf_download_manifest.csv"

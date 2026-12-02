@@ -17,7 +17,7 @@ import subprocess
 import urllib.error
 import urllib.request
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent
 SRC_DIR = ROOT / "sources"
 SRC_DIR.mkdir(parents=True, exist_ok=True)
 

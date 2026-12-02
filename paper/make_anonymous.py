@@ -90,19 +90,22 @@ def main() -> None:
                 raise SystemExit("pdflatex compilation failed for anonymous build")
 
         out_tmp = tmp / "main.pdf"
-        # Scan compiled PDF text and metadata for leaks via PyMuPDF if available
+        # Scan compiled PDF text and metadata for leaks via PyMuPDF (mandatory)
         try:
             import fitz
-            doc = fitz.open(out_tmp)
-            meta_txt = " ".join(str(v) for v in (doc.metadata or {}).values())
-            body_txt = "\n".join(pg.get_text("text") for pg in doc)
-            doc.close()
-            full_lower = (meta_txt + "\n" + body_txt).casefold()
-            pdf_leaks = [k for k in LEAKS if k in full_lower]
-            if pdf_leaks:
-                raise SystemExit(f"Compiled PDF leak detected: {', '.join(pdf_leaks)}")
-        except ImportError:
-            pass
+        except ImportError as exc:
+            raise SystemExit(
+                "PyMuPDF (fitz) is required to audit compiled PDF text/metadata for anonymity leaks."
+            ) from exc
+
+        doc = fitz.open(out_tmp)
+        meta_txt = " ".join(str(v) for v in (doc.metadata or {}).values())
+        body_txt = "\n".join(pg.get_text("text") for pg in doc)
+        doc.close()
+        full_lower = (meta_txt + "\n" + body_txt).casefold()
+        pdf_leaks = [k for k in LEAKS if k in full_lower]
+        if pdf_leaks:
+            raise SystemExit(f"Compiled PDF leak detected: {', '.join(pdf_leaks)}")
 
         shutil.copy2(out_tmp, OUT_PDF)
         print(f"Replaced {hits} items; compiled {OUT_PDF.name}; source & PDF leak audit PASSED.")

@@ -4,119 +4,119 @@
     "venue": "NeurIPS2025",
     "title": "Meta-World+: An Improved, Standardized, RL Benchmark",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_121865.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_121865.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_121865.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_121865.json"
   },
   {
     "paper_id": "NeurIPS2025_120169",
     "venue": "NeurIPS2025",
     "title": "ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_120169.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_120169.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_120169.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_120169.json"
   },
   {
     "paper_id": "NeurIPS2025_119931",
     "venue": "NeurIPS2025",
     "title": "Fast-in-Slow: A Dual-System VLA Model Unifying Fast Manipulation within Slow Reasoning",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119931.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119931.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119931.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119931.json"
   },
   {
     "paper_id": "NeurIPS2025_119348",
     "venue": "NeurIPS2025",
     "title": "GenPO: Generative Diffusion Models Meet On-Policy Reinforcement Learning",
     "page_count": 32,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119348.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119348.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119348.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119348.json"
   },
   {
     "paper_id": "NeurIPS2025_119019",
     "venue": "NeurIPS2025",
     "title": "Learning Parameterized Skills from Demonstrations",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119019.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119019.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119019.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119019.json"
   },
   {
     "paper_id": "NeurIPS2025_118955",
     "venue": "NeurIPS2025",
     "title": "Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118955.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118955.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118955.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118955.json"
   },
   {
     "paper_id": "NeurIPS2025_118213",
     "venue": "NeurIPS2025",
     "title": "Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies",
     "page_count": 36,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118213.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118213.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118213.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118213.json"
   },
   {
     "paper_id": "NeurIPS2025_118121",
     "venue": "NeurIPS2025",
     "title": "VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118121.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118121.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118121.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118121.json"
   },
   {
     "paper_id": "NeurIPS2025_117811",
     "venue": "NeurIPS2025",
     "title": "Enhancing Tactile-based Reinforcement Learning for Robotic Control",
     "page_count": 28,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117811.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117811.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117811.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117811.json"
   },
   {
     "paper_id": "NeurIPS2025_117653",
     "venue": "NeurIPS2025",
     "title": "Coarse-to-fine Q-Network with Action Sequence for Data-Efficient Reinforcement Learning",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117653.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117653.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117653.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117653.json"
   },
   {
     "paper_id": "NeurIPS2025_117411",
     "venue": "NeurIPS2025",
     "title": "Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117411.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117411.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117411.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117411.json"
   },
   {
     "paper_id": "NeurIPS2025_117358",
     "venue": "NeurIPS2025",
     "title": "PointMapPolicy: Structured Point Cloud Processing for Multi-Modal Imitation Learning",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117358.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117358.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117358.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117358.json"
   },
   {
     "paper_id": "NeurIPS2025_119747",
     "venue": "NeurIPS2025",
     "title": "ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119747.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119747.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119747.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119747.json"
   },
   {
     "paper_id": "NeurIPS2025_117079",
     "venue": "NeurIPS2025",
     "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117079.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117079.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117079.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117079.json"
   },
   {
     "paper_id": "NeurIPS2025_117587",
     "venue": "NeurIPS2025",
     "title": "Touch in the Wild: Learning Fine-Grained Manipulation with a Portable Visuo-Tactile Gripper",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117587.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117587.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117587.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117587.json"
   }
 ]

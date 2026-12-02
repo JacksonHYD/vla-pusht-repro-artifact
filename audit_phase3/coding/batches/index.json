@@ -7,8 +7,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_01.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_01.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_01.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_01.jsonl",
       "paper_ids": [
         "NeurIPS2025_116644",
         "NeurIPS2025_121865",
@@ -37,8 +37,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_02.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_02.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_02.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_02.jsonl",
       "paper_ids": [
         "NeurIPS2025_117411",
         "NeurIPS2025_117358",
@@ -66,8 +66,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_03.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_03.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_03.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_03.jsonl",
       "paper_ids": [
         "NeurIPS2025_116674",
         "NeurIPS2025_116620",
@@ -95,8 +95,8 @@
       "venues": [
         "NeurIPS2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_04.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_04.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_04.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_04.jsonl",
       "paper_ids": [
         "NeurIPS2025_119023",
         "NeurIPS2025_117261",
@@ -124,8 +124,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_05.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_05.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_05.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_05.jsonl",
       "paper_ids": [
         "CoRL2025_001",
         "CoRL2025_002",
@@ -156,8 +156,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_06.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_06.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_06.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_06.jsonl",
       "paper_ids": [
         "CoRL2025_039",
         "CoRL2025_040",
@@ -188,8 +188,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_07.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_07.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_07.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_07.jsonl",
       "paper_ids": [
         "CoRL2025_095",
         "CoRL2025_096",
@@ -220,8 +220,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_08.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_08.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_08.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_08.jsonl",
       "paper_ids": [
         "CoRL2025_132",
         "CoRL2025_135",
@@ -252,8 +252,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_09.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_09.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_09.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_09.jsonl",
       "paper_ids": [
         "CoRL2025_171",
         "CoRL2025_173",
@@ -284,8 +284,8 @@
       "venues": [
         "CoRL2025"
       ],
-      "batch_file": "F:\\VLA\\audit_phase3\\coding\\batches\\batch_10.json",
-      "output_jsonl": "F:\\VLA\\audit_phase3\\coding\\astra\\batch_10.jsonl",
+      "batch_file": "audit_phase3/coding\\batches\\batch_10.json",
+      "output_jsonl": "audit_phase3/coding\\astra\\batch_10.jsonl",
       "paper_ids": [
         "CoRL2025_221",
         "CoRL2025_228",

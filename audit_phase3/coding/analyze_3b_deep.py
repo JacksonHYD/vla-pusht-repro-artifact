@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 import fitz  # PyMuPDF
 from scipy.stats import fisher_exact
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 CODING_DIR = ROOT / "coding"
 PDF_TEXT_DIR = ROOT / "pdf_text"
 

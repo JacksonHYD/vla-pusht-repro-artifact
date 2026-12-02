@@ -6,7 +6,7 @@ from __future__ import annotations
 import json
 import pathlib
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 MANIFEST_JSON = ROOT / "data" / "pdf_download_manifest.json"
 CODING_DIR = ROOT / "coding"
 BATCH_DIR = CODING_DIR / "batches"

@@ -4,167 +4,167 @@
     "venue": "CoRL2025",
     "title": "Data Retrieval with Importance Weights for Few-Shot Imitation Learning",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_001.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_001.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_001.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_001.json"
   },
   {
     "paper_id": "CoRL2025_002",
     "venue": "CoRL2025",
     "title": "$\\pi_0.5$: a Vision-Language-Action Model with Open-World Generalization",
     "page_count": 24,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_002.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_002.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_002.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_002.json"
   },
   {
     "paper_id": "CoRL2025_005",
     "venue": "CoRL2025",
     "title": "Reactive In-Air Clothing Manipulation with Confidence-Aware Dense Correspondence and Visuotactile Affordance",
     "page_count": 12,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_005.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_005.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_005.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_005.json"
   },
   {
     "paper_id": "CoRL2025_006",
     "venue": "CoRL2025",
     "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_006.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_006.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_006.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_006.json"
   },
   {
     "paper_id": "CoRL2025_010",
     "venue": "CoRL2025",
     "title": "AirExo-2: Scaling up Generalizable Robotic Imitation Learning with Low-Cost Exoskeletons",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_010.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_010.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_010.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_010.json"
   },
   {
     "paper_id": "CoRL2025_012",
     "venue": "CoRL2025",
     "title": "Streaming Flow Policy: Simplifying diffusion/flow-matching policies by treating action trajectories as flow trajectories",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_012.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_012.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_012.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_012.json"
   },
   {
     "paper_id": "CoRL2025_013",
     "venue": "CoRL2025",
     "title": "Steering Your Diffusion Policy with Latent Space Reinforcement Learning",
     "page_count": 25,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_013.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_013.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_013.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_013.json"
   },
   {
     "paper_id": "CoRL2025_016",
     "venue": "CoRL2025",
     "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
     "page_count": 29,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_016.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_016.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_016.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_016.json"
   },
   {
     "paper_id": "CoRL2025_017",
     "venue": "CoRL2025",
     "title": "Training Strategies for Efficient Embodied Reasoning",
     "page_count": 27,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_017.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_017.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_017.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_017.json"
   },
   {
     "paper_id": "CoRL2025_018",
     "venue": "CoRL2025",
     "title": "Latent Theory of Mind: A Decentralized Diffusion Architecture for Cooperative Manipulation",
     "page_count": 14,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_018.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_018.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_018.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_018.json"
   },
   {
     "paper_id": "CoRL2025_019",
     "venue": "CoRL2025",
     "title": "Fabrica: Dual-Arm Assembly of General Multi-Part Objects via Integrated Planning and Learning",
     "page_count": 14,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_019.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_019.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_019.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_019.json"
   },
   {
     "paper_id": "CoRL2025_020",
     "venue": "CoRL2025",
     "title": "The Sound of Simulation: Learning Multimodal Sim-to-Real Robot Policies with Generative Audio",
     "page_count": 17,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_020.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_020.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_020.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_020.json"
   },
   {
     "paper_id": "CoRL2025_021",
     "venue": "CoRL2025",
     "title": "DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_021.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_021.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_021.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_021.json"
   },
   {
     "paper_id": "CoRL2025_022",
     "venue": "CoRL2025",
     "title": "ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations",
     "page_count": 29,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_022.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_022.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_022.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_022.json"
   },
   {
     "paper_id": "CoRL2025_023",
     "venue": "CoRL2025",
     "title": "Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement",
     "page_count": 24,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_023.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_023.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_023.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_023.json"
   },
   {
     "paper_id": "CoRL2025_024",
     "venue": "CoRL2025",
     "title": "SAVOR: Skill Affordance Learning from Visuo-Haptic Perception for Robot-Assisted Bite Acquisition",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_024.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_024.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_024.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_024.json"
   },
   {
     "paper_id": "CoRL2025_026",
     "venue": "CoRL2025",
     "title": "Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware",
     "page_count": 31,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_026.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_026.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_026.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_026.json"
   },
   {
     "paper_id": "CoRL2025_028",
     "venue": "CoRL2025",
     "title": "DemoSpeedup: Accelerating Visuomotor Policies via Entropy-Guided Demonstration Acceleration",
     "page_count": 11,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_028.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_028.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_028.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_028.json"
   },
   {
     "paper_id": "CoRL2025_029",
     "venue": "CoRL2025",
     "title": "Versatile Loco-Manipulation through Flexible Interlimb Coordination",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_029.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_029.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_029.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_029.json"
   },
   {
     "paper_id": "CoRL2025_035",
     "venue": "CoRL2025",
     "title": "SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies",
     "page_count": 29,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_035.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_035.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_035.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_035.json"
   },
   {
     "paper_id": "CoRL2025_037",
     "venue": "CoRL2025",
     "title": "DexSkin: High-Coverage Conformable Robotic Skin for Learning Contact-Rich Manipulation",
     "page_count": 25,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_037.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_037.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_037.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_037.json"
   }
 ]

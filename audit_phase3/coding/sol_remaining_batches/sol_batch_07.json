@@ -4,119 +4,119 @@
     "venue": "NeurIPS2025",
     "title": "Human-assisted Robotic Policy Refinement via Action Preference Optimization",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116985.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116985.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116985.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116985.json"
   },
   {
     "paper_id": "NeurIPS2025_116531",
     "venue": "NeurIPS2025",
     "title": "EnerVerse: Envisioning Embodied Future Space for Robotics Manipulation",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116531.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116531.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116531.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116531.json"
   },
   {
     "paper_id": "NeurIPS2025_116350",
     "venue": "NeurIPS2025",
     "title": "SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation",
     "page_count": 46,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116350.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116350.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116350.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116350.json"
   },
   {
     "paper_id": "NeurIPS2025_115132",
     "venue": "NeurIPS2025",
     "title": "Temporal Representation Alignment: Successor Features Enable Emergent Compositionality in Robot Instruction Following",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115132.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115132.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_115132.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_115132.json"
   },
   {
     "paper_id": "NeurIPS2025_115968",
     "venue": "NeurIPS2025",
     "title": "Conditioning Matters:  Training Diffusion Policies is Faster Than You Think",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115968.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115968.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_115968.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_115968.json"
   },
   {
     "paper_id": "NeurIPS2025_115843",
     "venue": "NeurIPS2025",
     "title": "AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115843.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115843.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_115843.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_115843.json"
   },
   {
     "paper_id": "NeurIPS2025_118438",
     "venue": "NeurIPS2025",
     "title": "HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning",
     "page_count": 41,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118438.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118438.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118438.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118438.json"
   },
   {
     "paper_id": "NeurIPS2025_119049",
     "venue": "NeurIPS2025",
     "title": "EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119049.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119049.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119049.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119049.json"
   },
   {
     "paper_id": "NeurIPS2025_116674",
     "venue": "NeurIPS2025",
     "title": "Exploring the Limits of Vision-Language-Action Manipulation in Cross-task Generalization",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_116674.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_116674.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_116674.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_116674.json"
   },
   {
     "paper_id": "NeurIPS2025_115166",
     "venue": "NeurIPS2025",
     "title": "4D-VLA:  Spatiotemporal Vision-Language-Action Pretraining with Cross-Scene Calibration",
     "page_count": 17,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115166.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115166.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_115166.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_115166.json"
   },
   {
     "paper_id": "NeurIPS2025_115042",
     "venue": "NeurIPS2025",
     "title": "RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_115042.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_115042.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_115042.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_115042.json"
   },
   {
     "paper_id": "NeurIPS2025_117303",
     "venue": "NeurIPS2025",
     "title": "DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_117303.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_117303.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_117303.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_117303.json"
   },
   {
     "paper_id": "NeurIPS2025_119092",
     "venue": "NeurIPS2025",
     "title": "Predictive Preference Learning from Human Interventions",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_119092.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_119092.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_119092.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_119092.json"
   },
   {
     "paper_id": "NeurIPS2025_121650",
     "venue": "NeurIPS2025",
     "title": "SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_121650.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_121650.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_121650.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_121650.json"
   },
   {
     "paper_id": "NeurIPS2025_118226",
     "venue": "NeurIPS2025",
     "title": "DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge",
     "page_count": 30,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\NeurIPS2025_118226.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\NeurIPS2025_118226.json"
+    "packet_path": "audit_phase3/evidence_packets\\NeurIPS2025_118226.txt",
+    "text_json_path": "audit_phase3/pdf_text\\NeurIPS2025_118226.json"
   }
 ]

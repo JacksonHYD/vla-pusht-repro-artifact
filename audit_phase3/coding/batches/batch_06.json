@@ -4,167 +4,167 @@
     "venue": "CoRL2025",
     "title": "X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_039.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_039.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_039.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_039.json"
   },
   {
     "paper_id": "CoRL2025_040",
     "venue": "CoRL2025",
     "title": "ImMimic: Cross-Domain Imitation from Human Videos via Mapping and Interpolation",
     "page_count": 25,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_040.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_040.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_040.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_040.json"
   },
   {
     "paper_id": "CoRL2025_041",
     "venue": "CoRL2025",
     "title": "FetchBot: Learning Generalizable Object Fetching in Cluttered Scenes via Zero-Shot Sim2Real",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_041.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_041.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_041.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_041.json"
   },
   {
     "paper_id": "CoRL2025_042",
     "venue": "CoRL2025",
     "title": "ClutterDexGrasp: A Sim-to-Real System for General Dexterous Grasping in Cluttered Scenes",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_042.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_042.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_042.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_042.json"
   },
   {
     "paper_id": "CoRL2025_047",
     "venue": "CoRL2025",
     "title": "Merging and Disentangling Views in Visual Reinforcement Learning for Robotic Manipulation",
     "page_count": 23,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_047.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_047.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_047.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_047.json"
   },
   {
     "paper_id": "CoRL2025_048",
     "venue": "CoRL2025",
     "title": "GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_048.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_048.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_048.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_048.json"
   },
   {
     "paper_id": "CoRL2025_050",
     "venue": "CoRL2025",
     "title": "Ensuring Force Safety in Vision-Guided Robotic Manipulation via Implicit Tactile Calibration",
     "page_count": 14,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_050.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_050.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_050.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_050.json"
   },
   {
     "paper_id": "CoRL2025_051",
     "venue": "CoRL2025",
     "title": "Learning Long-Horizon Robot Manipulation Skills via Privileged Action",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_051.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_051.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_051.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_051.json"
   },
   {
     "paper_id": "CoRL2025_053",
     "venue": "CoRL2025",
     "title": "COMBO-Grasp: Learning Constraint-Based Manipulation for Bimanual Occluded Grasping",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_053.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_053.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_053.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_053.json"
   },
   {
     "paper_id": "CoRL2025_056",
     "venue": "CoRL2025",
     "title": "Robot Operating Home Appliances by Reading User Manuals",
     "page_count": 48,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_056.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_056.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_056.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_056.json"
   },
   {
     "paper_id": "CoRL2025_057",
     "venue": "CoRL2025",
     "title": "KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection",
     "page_count": 15,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_057.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_057.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_057.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_057.json"
   },
   {
     "paper_id": "CoRL2025_059",
     "venue": "CoRL2025",
     "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
     "page_count": 36,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_059.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_059.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_059.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_059.json"
   },
   {
     "paper_id": "CoRL2025_060",
     "venue": "CoRL2025",
     "title": "TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies",
     "page_count": 29,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_060.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_060.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_060.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_060.json"
   },
   {
     "paper_id": "CoRL2025_061",
     "venue": "CoRL2025",
     "title": "$\\textttSPIN$: distilling $\\textttSkill-RRT$ for long-horizon prehensile and non-prehensile manipulation",
     "page_count": 41,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_061.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_061.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_061.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_061.json"
   },
   {
     "paper_id": "CoRL2025_065",
     "venue": "CoRL2025",
     "title": "CHD: Coupled Hierarchical Diffusion for Long-Horizon Tasks",
     "page_count": 32,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_065.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_065.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_065.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_065.json"
   },
   {
     "paper_id": "CoRL2025_068",
     "venue": "CoRL2025",
     "title": "Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning",
     "page_count": 29,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_068.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_068.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_068.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_068.json"
   },
   {
     "paper_id": "CoRL2025_081",
     "venue": "CoRL2025",
     "title": "LaDi-WM: A Latent Diffusion-Based World Model for Predictive Manipulation",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_081.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_081.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_081.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_081.json"
   },
   {
     "paper_id": "CoRL2025_082",
     "venue": "CoRL2025",
     "title": "Learning Long-Context Diffusion Policies via Past-Token Prediction",
     "page_count": 12,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_082.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_082.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_082.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_082.json"
   },
   {
     "paper_id": "CoRL2025_087",
     "venue": "CoRL2025",
     "title": "Point Policy: Unifying Observations and Actions with Key Points for Robot Manipulation",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_087.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_087.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_087.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_087.json"
   },
   {
     "paper_id": "CoRL2025_090",
     "venue": "CoRL2025",
     "title": "ControlVLA: Few-shot Object-centric Adaptation for Pre-trained Vision-Language-Action Models",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_090.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_090.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_090.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_090.json"
   },
   {
     "paper_id": "CoRL2025_093",
     "venue": "CoRL2025",
     "title": "Morphologically Symmetric Reinforcement Learning for Ambidextrous Bimanual Manipulation",
     "page_count": 22,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_093.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_093.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_093.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_093.json"
   }
 ]

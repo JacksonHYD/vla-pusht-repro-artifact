@@ -8,7 +8,7 @@ import csv
 import json
 import pathlib
 
-ROOT = pathlib.Path(r"F:\VLA\audit_phase3")
+ROOT = pathlib.Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 BATCH_DIR = DATA_DIR / "triage_batches"
 STAGE1_CSV = DATA_DIR / "candidates_stage1.csv"

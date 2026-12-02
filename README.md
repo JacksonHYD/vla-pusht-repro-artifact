@@ -107,7 +107,7 @@ pip install -e .
 Then, from the root of this artifact:
 
 ```bash
-# the 2x2 (five seeds per cell, one script call per cell)
+# primary 2x2 factorial (seed=100000); replicate across seeds 200k-600k by overriding --seed (see scripts/train_seed200k.sh)
 bash scripts/train_ablation_2x2.sh
 
 # 200-episode evaluation of every cell (~80 min per cell on a 4060)
@@ -118,7 +118,7 @@ bash scripts/train_dose.sh
 bash scripts/eval_dose_200ep.sh
 ```
 
-`scripts/seeds_summary.py` reads `outputs/eval/*/eval_info.json` and prints the
+`scripts/seeds_summary.py` reads `outputs/eval/*/eval_info.json` (archived flat under `results/eval/` in this repository) and prints the
 2x2 with seed means, standard deviations, main effects and the seed-bootstrap
 interval for the interaction.
 

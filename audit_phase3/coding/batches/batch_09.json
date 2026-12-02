@@ -4,167 +4,167 @@
     "venue": "CoRL2025",
     "title": "Eye, Robot: Learning to Look to Act with a BC-RL Perception-Action Loop",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_171.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_171.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_171.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_171.json"
   },
   {
     "paper_id": "CoRL2025_173",
     "venue": "CoRL2025",
     "title": "Agreement Volatility: A Second-Order Metric for Uncertainty Quantification in Surgical Robot Learning",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_173.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_173.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_173.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_173.json"
   },
   {
     "paper_id": "CoRL2025_176",
     "venue": "CoRL2025",
     "title": "FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Flow Models",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_176.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_176.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_176.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_176.json"
   },
   {
     "paper_id": "CoRL2025_182",
     "venue": "CoRL2025",
     "title": "Focusing on What Matters: Object-Agent-centric Tokenization for Vision Language Action models",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_182.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_182.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_182.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_182.json"
   },
   {
     "paper_id": "CoRL2025_183",
     "venue": "CoRL2025",
     "title": "In-Context Iterative Policy Improvement for Dynamic Manipulation",
     "page_count": 14,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_183.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_183.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_183.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_183.json"
   },
   {
     "paper_id": "CoRL2025_184",
     "venue": "CoRL2025",
     "title": "One Demo is Worth a Thousand Trajectories: Action-View Augmentation for Visuomotor Policies",
     "page_count": 13,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_184.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_184.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_184.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_184.json"
   },
   {
     "paper_id": "CoRL2025_186",
     "venue": "CoRL2025",
     "title": "Gen2Act: Human Video Generation in Novel Scenarios enables Generalizable Robot Manipulation",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_186.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_186.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_186.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_186.json"
   },
   {
     "paper_id": "CoRL2025_187",
     "venue": "CoRL2025",
     "title": "FLARE: Robot Learning with Implicit World Modeling",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_187.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_187.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_187.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_187.json"
   },
   {
     "paper_id": "CoRL2025_189",
     "venue": "CoRL2025",
     "title": "Extracting Visual Plans from Unlabeled Videos via Symbolic Guidance",
     "page_count": 24,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_189.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_189.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_189.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_189.json"
   },
   {
     "paper_id": "CoRL2025_190",
     "venue": "CoRL2025",
     "title": "Elucidating the Design Space of Torque-aware Vision-Language-Action Models",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_190.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_190.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_190.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_190.json"
   },
   {
     "paper_id": "CoRL2025_193",
     "venue": "CoRL2025",
     "title": "RobotxR1: Enabling Embodied Robotic Intelligence on Large Language Models through Closed-Loop Reinforcement Learning",
     "page_count": 19,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_193.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_193.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_193.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_193.json"
   },
   {
     "paper_id": "CoRL2025_196",
     "venue": "CoRL2025",
     "title": "KineDex: Learning Tactile-Informed Visuomotor Policies via Kinesthetic Teaching for Dexterous Manipulation",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_196.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_196.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_196.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_196.json"
   },
   {
     "paper_id": "CoRL2025_199",
     "venue": "CoRL2025",
     "title": "CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_199.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_199.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_199.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_199.json"
   },
   {
     "paper_id": "CoRL2025_201",
     "venue": "CoRL2025",
     "title": "Robot Learning from Any Images",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_201.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_201.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_201.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_201.json"
   },
   {
     "paper_id": "CoRL2025_203",
     "venue": "CoRL2025",
     "title": "UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations",
     "page_count": 26,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_203.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_203.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_203.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_203.json"
   },
   {
     "paper_id": "CoRL2025_207",
     "venue": "CoRL2025",
     "title": "Action-Free Reasoning for Policy Generalization",
     "page_count": 16,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_207.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_207.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_207.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_207.json"
   },
   {
     "paper_id": "CoRL2025_211",
     "venue": "CoRL2025",
     "title": "Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration",
     "page_count": 24,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_211.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_211.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_211.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_211.json"
   },
   {
     "paper_id": "CoRL2025_213",
     "venue": "CoRL2025",
     "title": "MimicFunc: Imitating Tool Manipulation from a Single Human Video via Functional Correspondence",
     "page_count": 20,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_213.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_213.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_213.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_213.json"
   },
   {
     "paper_id": "CoRL2025_216",
     "venue": "CoRL2025",
     "title": "HyperTASR: Hypernetwork-Driven Task-Aware Scene Representations for Robust Manipulation",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_216.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_216.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_216.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_216.json"
   },
   {
     "paper_id": "CoRL2025_217",
     "venue": "CoRL2025",
     "title": "Phantom: Training Robots Without Robots Using Only Human Videos",
     "page_count": 21,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_217.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_217.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_217.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_217.json"
   },
   {
     "paper_id": "CoRL2025_220",
     "venue": "CoRL2025",
     "title": "COLLAGE: Adaptive Fusion-based Retrieval for Augmented Policy Learning",
     "page_count": 18,
-    "packet_path": "F:\\VLA\\audit_phase3\\evidence_packets\\CoRL2025_220.txt",
-    "text_json_path": "F:\\VLA\\audit_phase3\\pdf_text\\CoRL2025_220.json"
+    "packet_path": "audit_phase3/evidence_packets\\CoRL2025_220.txt",
+    "text_json_path": "audit_phase3/pdf_text\\CoRL2025_220.json"
   }
 ]

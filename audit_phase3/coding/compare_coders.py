@@ -112,7 +112,10 @@ def main() -> None:
     ordered_ids: list[str] = []
     title_map: dict[str, str] = {}
     for b in idx["batches"]:
-        items = json.loads(pathlib.Path(b["batch_file"]).read_text(encoding="utf-8"))
+        bf = pathlib.Path(b["batch_file"])
+        if not bf.is_absolute():
+            bf = CODING_DIR.parent.parent / bf
+        items = json.loads(bf.read_text(encoding="utf-8"))
         for it in items:
             ordered_ids.append(it["paper_id"])
             title_map[it["paper_id"]] = it["title"]
